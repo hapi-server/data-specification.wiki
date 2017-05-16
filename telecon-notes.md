@@ -31,7 +31,7 @@ re-arrangement of top level documents:
 ***
 
 * Todd: create PDF stamp of version 1.1.0 and put in repository
-* Jon: update main spec document to indicate that the live version at the tip of the master branch - list of released versions; probably use a different name for the key spec document and put more general explanation in the README.md
+* Jon and others?: update main spec document to indicate that the live version at the tip of the master branch - list of released versions; probably use a different name for the key spec document and put more general explanation in the README.md
 * Jon: issues to add:
   * extension to endpoints
   * supporting for https; Let's Encrypt offers free certificates
