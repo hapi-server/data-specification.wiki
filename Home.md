@@ -1,4 +1,4 @@
-HAPI data specification Wiki
+# HAPI data specification Wiki
 
 Discussion topics that are more broad or longer lived than [issues](https://github.com/hapi-server/data-specification/issues).
 
