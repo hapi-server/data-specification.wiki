@@ -57,6 +57,15 @@ Create documentation and workshops for people who want to
 2. write a client to access existing HAPI server data
 3. use a HAPI client to do analysis
 
+Keep the SPASE crowd up to date on latest versions.
+
+At the beginning, work with specific individuals to bring adoption to key datasets and agencies, like our inclusion of LASP. The SPEDAS developers would also be helpful. Perhaps existing instrument teams, and other data centers.
+
+Also, an EOS article about the Heliophysics Data Environment (HPDE) could describe HAPI and SPASE, and other data infrastructure items.
+
+A separate HAPI paper my be publishable in a methods paper in JGR.
+
+
 ## Activity 3: create multiple clients
 
 Have client developers coordinate so that the native client APIs all look the same.
