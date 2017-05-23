@@ -4,7 +4,7 @@ started by Jon Vandegriff, Jeremy Faden and Bob Weigel on 2016-12-19 and modifie
 
 The following activities describe some of the next steps that the HDMC can take to foster more interoperable data access using the newly developed Heliophysics Application Programmer's Interface (HAPI) specification.
 
-## Spec updates
+## Spec updates ("Activity 0")
 
 Changes to the spec: 
 
@@ -15,7 +15,7 @@ Changes to the spec:
 * Support for static datasets? (would require relaxing some basic requirements). Maybe support this by having a pass-through server that can take static content and re-expose it dynamically?
 ability to request individual array elements in a data parameter request (like parameters=protons[2])
 
-## Make many datasets available through the HAPI interface
+## Make many datasets available through the HAPI interface ("Activity 1")
 
 Create full production implementations of HAPI servers at the institutions listed below.  (Note: it would be best if each team made their code available as open source or at least easily obtainable by other teams so that additional data providers can use it as examples.)
 
@@ -48,7 +48,7 @@ Create full production implementations of HAPI servers at the institutions liste
 - it just delivers well understood functions (sine wave, simple spectrograms, etc)
 - open source code so people can see how to emit HAPI data
 
-## Advertising the HAPI mechanism at multiple venues
+## Advertising the HAPI mechanism at multiple venues ("Activity 2")
 
 EGU meetings?  
 MOP meeting in June  
@@ -67,7 +67,7 @@ Also, an EOS article about the Heliophysics Data Environment (HPDE) could descri
 
 A separate HAPI paper may be publishable in a methods paper in JGR.
 
-## Create multiple clients
+## Create multiple clients ("Activity 3")
 
 Have client developers coordinate so that the native client APIs all look the same. (I.e., the IDL and the Python calls to get HAPI data look similar – same order for arguments, same time formats, same names for key functions)
 
@@ -78,7 +78,7 @@ Generate the native client APIs first, then have people fill that out (?).
 - client that is also another HAPI server and offers more advanced data processing capabilities, such as (averaging, spike removal, merging of datasets, etc) **RSW: For most languages this would be easy - just link to autoplot.jar.  Has been done in Python, MATLAB, and IDL already.**
 - create a client that can create a local set of files (hourly, daily, monthly, yearly, or custom list of times) from any HAPI server.  **RSW: This is a lot of code that would need to be written for many languages.  Better approach is to link into jar file that does this.**
 
-## Create a drop-in server other providers can adapt/use to serve data
+## Create a drop-in server other providers can adapt/use to serve data ("Activity 4")
 
 **RSW: TSDS is already a drop-in server in the sense that if you have a set of files that follow the http://tsds.org/uri_templates specification, you can serve data provided that you form a template.  TSDS then provides a web selection interface, many plotting options, data inspection option, filtering (averaging/mean/min/max over time interval), auto-generation of download scripts and links to more information about the data and how to cite it.  To provide HAPI metadata, extra information is needed in a configuration file.  If we want a second full-featured drop-in server, I suggest building on the Autoplot codebase.  All of the back-end code is already written.**
 
@@ -120,7 +120,7 @@ The last stage of the interview process should be to run a test client that trie
 
 Need some testers to try out initial drop-in servers: Darren De Zeeuw (?), CCMC (Justin, Chiu)
 
-## HAPI Registry Development
+## HAPI Registry Development ("Activity 5")
 
 Options for a registry:
 1. none
@@ -136,19 +136,19 @@ Question: where to add the 'name' attribute?
 
 Also create a mechanism that polls everything in the registry to see which HAPI servers are actually live. Make the live-ness test history available online.
 
-## HAPI/SPASE connections:
+## HAPI/SPASE connections ( ("Activity 8")
 1. access URL to hapi root or maybe the info endpoint?
   * AccessURL "http://hapi-server.org/hapi/info?id=DATASET_ID" 
 2. name of dataset in HAPI catalog
 
-## Security
+## Security ("Activity 6")
 
 - need to think through various security scenarios – think about possible exploit pathways for the server
 - any differences for https?
 - just use http usernames and passwords
 - develop a test client to probe the security robustness of a new server
 
-## Longer-Term Development
+## Longer-Term Development ("Activity 7")
 
 - get active SOCs to use this for instrument team support on current and future missions: MMS, Van Allen Probes, JUNO, STEREO
 - get instrument teams to use this inside their existing tools (having HAPI client libraries would help with this!)
