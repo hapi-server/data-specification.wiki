@@ -1,3 +1,57 @@
+# 2017-05-23
+
+topics discussed:
+
+public versus private data served by HAPI: we won't make usernames and passwords part of the spec, but will have a part of the wiki devoted to implementation guidelines, where we can describe how to best serve data that has both private and public regimes.
+
+Issue: citations - data providers will not like that HAPI obscures the source of the data; data providers won't get credit for serving their data, the won't know who is using it, and the appropriate reference wont' get cited
+Temporary resolution: will add an official issue to capture the need to address this concern; for now, the SPASE record that a HAPI dataset can point to can contain a citation; ultimately, it would be great to have a DOI associated with each HAPI dataset. Also, the resourceURL or the resourceID (or both) can serve as substitutes for a more robust citation.
+
+
+
+how many different server implementations are needed? The only viable way for lots of data to stay accessible through HAPI is if the providers who install the HAPI servers also maintain them.  Unused services will fall into disrepair (liek OPeNDAP services at CDAWeb, which got little use.)
+
+Instead of creating an implementation that anyone can use (via a possibly hard-to-design interview process), maybe we focus on getting key providers to have an implementation, and we focus our energy and funding on a team that can help them understand the spec and get a sustainable HAPI installation going.
+
+Multiple groups are working on servers that could be installed by 3rd party users, so this would give users a choice of HAPI server implementations.
+
+We listed organizations that we hope would be interested in providing this kind of common access via a HAPI mechanism:
+* CCMC/iSWA
+* NOAA - National Weather Service (older:SWPC);  Howard Singer
+* NGDC -> NCEI (Spyder, now retired; Rob Redmond potentially interested)
+* USGS (Jeff Love)
+* Madrigal (MIT/Haystack)
+* CDAWeb - Nand Lal working on updating his server to HAPI 1.1
+* other SPDF data
+* PDS PPI Node (Todd King)
+* LASP (Doug Lindholm) LISIRD2 / Lattice Evolution to 3rd party use
+* GMU / ViRBO / TSDS
+* Univ. of Iowa  - Heliophysics and planetary missions
+* APL - Heliophysics and planetary missions
+* SuperMAG
+* other ground-based magnetometers
+* European groups:  VESPA, AMDA (Baptiste Cecconi), other ESA projects (Daniel Heynderickx) 
+* software/tool providers:
+  * SpacePy - Steve Morely, also John Niehof
+  * SPEDAS - Vassilis Angelopoulus (?)
+
+
+For now, we will focus on working with the set of these groups that are more internal (to the existing HAPI community), such as PDS, CDAWeb, LASP, and CCMC. After we hace some success here, we can branch out to groups like NOAA, USGS, SuperMAG, and the Europeans.
+
+Also, we need client libraries first, before HAPI becomes a compelling option, so several people will start working on those.
+
+
+Action Items:
+* Bob: email several people to ask about their interest in and potential use of the HAPI spec for their data serving interface
+* Bob: work on basic Matlab HAPI client
+* Bob: email SpacePy people about HAPI client development and status of SpacePy
+* Jeremy: work on rudimentary server checking mechanism
+* Bernie, Bobby: report back with status from Nand about his updating of the CDAWeb HAPI server to meet the 1.1 spec
+* Jon, Todd - start a collaborative effort to create a Python client in association with the SpacePy people
+* Jon: email Daniel Heynderickx about newly release version 1.1
+* Aaron: update the CCMC people with news about version 1.1
+* Scott: commit IDL client to Github area
+
 # 2017-05-16
 
 Agenda:
