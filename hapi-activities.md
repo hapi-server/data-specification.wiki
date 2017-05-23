@@ -74,15 +74,15 @@ Have client developers coordinate so that the native client APIs all look the sa
 Generate the native client APIs first, then have people fill that out (?).
 
 - create the basic "fill my array" client for multiple languages: IDL, Python, Java, MATLAB, others (Perl?, C/C++).
-- web-app client for simple plotting <span style="background-color: #FFFF00">TSDS already has this for generating plots using Autoplot back-end.  Jeremy is developing a thin Autoplot client that allows one to zoom in on a png and then it fetches another png from server.  Probably also want a native Javascript option like Doug has implemented for visualizing LiSIRD data (uses plot.ly or similar).</span>
-- client that is also another HAPI server and offers more advanced data processing capabilities, such as (averaging, spike removal, merging of datasets, etc) <span style="background-color: #FFFF00">RSW: For most languages this would be easy - just link to autoplot.jar.  Has been done in Python, MATLAB, and IDL already.</span>
-- create a client that can create a local set of files (hourly, daily, monthly, yearly, or custom list of times) from any HAPI server.  <span style="background-color: #FFFF00">RSW: This is a lot of code that would need to be written for many languages.  Better approach is to link into jar file that does this.</span>
+- web-app client for simple plotting **TSDS already has this for generating plots using Autoplot back-end.  Jeremy is developing a thin Autoplot client that allows one to zoom in on a png and then it fetches another png from server.  Probably also want a native Javascript option like Doug has implemented for visualizing LiSIRD data (uses plot.ly or similar).**
+- client that is also another HAPI server and offers more advanced data processing capabilities, such as (averaging, spike removal, merging of datasets, etc) **RSW: For most languages this would be easy - just link to autoplot.jar.  Has been done in Python, MATLAB, and IDL already.**
+- create a client that can create a local set of files (hourly, daily, monthly, yearly, or custom list of times) from any HAPI server.  **RSW: This is a lot of code that would need to be written for many languages.  Better approach is to link into jar file that does this.**
 
 ## Create a drop-in server other providers can adapt/use to serve data
 
-<div style="background-color: #FFFF00">RSW: TSDS is already a drop-in server in the sense that if you have a set of files that follow the http://tsds.org/uri_templates specification, you can serve data provided that you form a template.  TSDS then provides a web selection interface, many plotting options, data inspection option, filtering (averaging/mean/min/max over time interval), auto-generation of download scripts and links to more information about the data and how to cite it.  To provide HAPI metadata, extra information is needed in a configuration file.  If we want a second full-featured drop-in server, I suggest building on the Autoplot codebase.  All of the back-end code is already written.</div>
+**RSW: TSDS is already a drop-in server in the sense that if you have a set of files that follow the http://tsds.org/uri_templates specification, you can serve data provided that you form a template.  TSDS then provides a web selection interface, many plotting options, data inspection option, filtering (averaging/mean/min/max over time interval), auto-generation of download scripts and links to more information about the data and how to cite it.  To provide HAPI metadata, extra information is needed in a configuration file.  If we want a second full-featured drop-in server, I suggest building on the Autoplot codebase.  All of the back-end code is already written.**
 
-<div style="background-color: #FFFF00">I think that this activity should be split into two parts: (1) Drop-in full-featured and (2) Basic implementations. The basic implementations should just be "Sample Data Servers" that parse and validate the URL and serve only test data.  The idea is that if a user wanted to work on back-end server development, they would have the option of using TSDS or Autoplot or starting with something simple.</div>
+**RSW: I think that this activity should be split into two parts: (1) Drop-in full-featured and (2) Basic implementations. The basic implementations should just be "Sample Data Servers" that parse and validate the URL and serve only test data.  The idea is that if a user wanted to work on back-end server development, they would have the option of using TSDS or Autoplot or starting with something simple.**
 
 Have several types of servers that data providers can choose from to drop in over their data to easily make it available in a HAPI-compliant way.
 
@@ -92,7 +92,7 @@ Have several types of servers that data providers can choose from to drop in ove
 
 The ultimate goal is to have several options for various levels of users, but for non-experts, to have at least one option that guides users through the installation process with an interview-like process that installs the HAPI server and connects existing data to the server.  
 
-<div style="background-color: #FFFF00">RSW: This interview process would require a significant amount of developement for a very small community.  To connect a new set of files or to use TSDS to convert from one API to HAPI takes about 1 day of effort.  We could spend months getting an interview process right that would be used by ~10 groups</div>
+**RSW: This interview process would require a significant amount of developement for a very small community.  To connect a new set of files or to use TSDS to convert from one API to HAPI takes about 1 day of effort.  We could spend months getting an interview process right that would be used by ~10 groups.**
 
 Key elements to the drop-in server include:
 1. a solid reference implementation of the URI Template specification
