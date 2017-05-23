@@ -98,7 +98,23 @@ Key elements to the drop-in server include:
 1. a solid reference implementation of the URI Template specification
 2. configurable file readers for CDF, ASCII / CSV, binary files (like PDS binaries)
 
-Consider creating a SPASE-driven reader for the cases where the SPASE records are good enough to prime the reader. This will likely require lots of small tweaks to SPASE records if they start getting used this way. Many difficulties with this approach.
+Consider creating a SPASE-driven reader for the cases where the SPASE records are good enough to prime the reader. This will likely require lots of small tweaks to SPASE records if they start getting used this way. 
+
+**RSW: 
+
+Many difficulties with this approach.  
+
+This idea that we can "just" use SPASE has been floating around for a long time.  If one researches implementation in any depth you will quickly realize that "small tweaks" to SPASE records is not realistic. 
+
+Some notes from a recent attempt to do this with TSDS reading SSCWeb SPASE records (see also Bernie's notes on using SPASE for CDAWeb holdings):
+
+The Parameter information section highlights some issues with using SPASE to "prime" (Jon V.'s word) a reader.  The parameter information is specific to the CDF output and is not correct in some cases for the ASCII output from the SSCWeb web services.  For example, time is given in the number of milliseconds since 0000 in the SPASE record, but in ASCII it is something else.  The Region parameter is indicated as an integer in the SPASE record, but the web service puts out a string.
+
+yyyy ddd hh:mm:ss      X          Y          Z       Region  
+
+2000 200 00:00:00    -121.34     191.68     101.59 Intpl_Med 
+2000 200 00:12:00    -121.36     191.67     101.59 Intpl_Med 
+**
 
 The last stage of the interview process should be to run a test client that tries the newly deployed server and executes basic queries for the catalog and info and data.
 
