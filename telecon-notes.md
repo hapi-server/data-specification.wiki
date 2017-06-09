@@ -1,3 +1,39 @@
+# 2017-06-06
+
+Discussion 1: clarity needed for multi-dimensional data when one or more dimensions does not have any 'bins' associated with it; right now, the spec pretty much says you have to have bins for all dimensions; 
+
+We settled on adding a single line to the spec: If a dimension does not represent binned data, this dimension must still be present in the 'bins' array for each dimension, but that dimension should have '"centers": null' to indicate the lack of binned elements.
+
+Discussion 2: we need a place on the wiki to describe a common set of routines and calling parameters so that all the scripting languages can use the same names for the various types of calls.
+
+Progress on action items from last time:
+* Scott added the IDL client to GitHub
+* Jeremy started a Java checking client
+* most of the people to be contacted have not been yet - we need more to advertise first...
+
+Bob created basic Python and Matlab clients, creating areas for them at the top level of GitHub; these are ready for others to mess around with and add/augment as a kind of joint development.
+
+Jeremy has a Java API checking app (verifier) also at the top level in GitHub, and also open for joint development.
+
+
+
+
+
+Action Items:
+* Bob: email several people to ask about their interest in and potential use of the HAPI spec for their data serving interface
+* Bob: still working on basic Matlab HAPI client
+* Bob: email SpacePy people about HAPI client development and status of SpacePy
+* Jeremy: work on rudimentary server checking mechanism
+* Jon: add code to the verifier and see how it could be migrated to be or at least use a generic Java client
+* Bernie, Bobby, Nand - CDAWeb server is progressing but not done
+* Jon, Todd - start a collaborative effort to create a Python client in association with the SpacePy people
+* Jon: waiting to hear back from Daniel Heynderickx about newly release version 1.1
+* Aaron: update the CCMC people with news about version 1.1
+
+
+
+
+
 # 2017-05-23
 
 topics discussed:
