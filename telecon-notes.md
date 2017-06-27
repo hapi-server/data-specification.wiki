@@ -1,3 +1,27 @@
+# 2017-06-27
+
+## Bob's Updates
+* MATLAB client:
+** `hapi.m` is feature complete from my perspective except for some minor changes for the binary read code.
+** `hapiplot.m` is feature complete from my perspective.
+** [`hapi.m` and `hapiplot.m` work using data from four different HAPI servers](https://github.com/hapi-server/client-matlab/blob/master/hapi_demo.md)
+** Neither of the scripts have been systematically tested on invalid HAPI responses.  Common errors are caught and other errors generally lead to exceptions.  This could be improved and we'll probably add code to catch errors as we find them.
+* Python client:
+** `hapi.py` is feature complete from my perspective.  It handles CSV and binary.
+** `hapiplot.py` has far fewer features than `hapiplot.m`. I am now certain that I don't like `matplotlib`.
+** Both scripts work on `dataset1` from http://mag.gmu.edu/TestData/hapi, which includes many possible types of parameters.  I have not tested on data from Jon's, Nand's, and Jeremy's server.
+* There are some issues that we'll need to discuss about the clients that are related to whether there is a difference between a parameter has no `size` vs. `size=[1]`.  See also [a question about size](https://github.com/hapi-server/data-specification/issues/43) on the issue tracker.
+* Verifier
+** Mostly feature complete and I still need to post the schema that I am using at https://github.com/hapi-server/data-specification I have a few questions for Todd about encoding conditional requirements.
+** I added a few new checks and emailed Jeremy, Nand, and Jon warning them to expect new errors and warnings.
+* Issues
+** Hopefully I am done posting issues and questions ...
+* Specification document
+** I made several editorial changes to the [HAPI-1.2-dev document](https://github.com/hapi-server/data-specification/blob/master/HAPI-data-access-spec-1.2-dev.md)
+* Outreach
+** Tried to do a phone call with Redmon last week.  Will try again next week as I am out after Wed of this week.
+** Looked of SpacePy and figured I would wait till `hapi.py` was complete before I emailed Morley.  Will email him next week. 
+
 # 2017-06-06
 
 Discussion 1: clarity needed for multi-dimensional data when one or more dimensions does not have any 'bins' associated with it; right now, the spec pretty much says you have to have bins for all dimensions; 
