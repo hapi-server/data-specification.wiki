@@ -1,4 +1,13 @@
 
+# 2017-09-11
+
+How to incorporate HAPI URL into SPASE?
+* Give an info URL like this `http://datashop.elasticbeanstalk.com/hapi/info?id=WEYGAND_GEOTAIL_MAG_GSM` and let software figure out how to parse it
+* Just give a URL to the top of the HAPI server, and assume the SPASE ID (product key) is the dataset name in HAPI
+* Give the URL to the top of the HAPI server, but also give the HAPI dataset name (in case HAPI data server names things differently)
+* What about a data request? `http://datashop.elasticbeanstalk.com/hapi/data?id=WEYGAND_GEOTAIL_MAG_GSM&time.min=1994-09-30T23:59:59.000&time.max=1994-10-01T23:59:59.000`
+
+Nand's request: need clarifying use case.  
 
 
 
