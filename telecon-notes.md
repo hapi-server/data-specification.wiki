@@ -9,7 +9,10 @@ How to incorporate HAPI URL into SPASE?
 
 Nand's request: need clarifying use case.  
 
-
+Two other Nand suggestions:
+1. We should always provide the header; original reason was to be able concatenate subsequent requests; value of always having header is that data self-identifies when you save it.
+Discussion: communicating just the numbers is sometimes useful; the API already emphasizes a division between the header and the data; importing just the numbers with no header might be important (in Excel, for instance, or IDL using its CSVread mechanism); Conclusion: keep the option to leave off the header
+2. Precision in general and about time values. Conclusion: let the server decide. Good practice is to limit the output to the precision you (the server) actually have.
 
 # 2017-06-27
 
