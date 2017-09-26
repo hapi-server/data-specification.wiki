@@ -1,3 +1,33 @@
+# 2017-09-25
+
+* The SPASE group has been told about our preferred way to indicate
+the availability of a HAPI server within a SPASE record. There can
+just be an AccessURL pointing to the "info" endpoint for a particular
+dataset.
+
+
+* Bob showed the Matlab and Python clients he has.
+
+* Action items:
+  - Jon:
+     - rename current development version to release version
+     - add updated Table of Contents
+     - release version 2.0
+  - Bob:
+     - fix problem with JSON schema (centers and/or ranges)
+     - look over the file arrangement before 2.0 is released
+     - update the verifier to the latest spec (use a separate branch of the verifier code for each version?)
+
+In subsequently looking over the HAPI specification Github page,'
+I think we need to prepare it for
+long-term stability with multiple releases. The standard approach is to have
+one directory for each release, and then have a landing page that
+points to the most recent release, as well as the development version.
+
+Jon is setting up a separate telecon later this week to propose, tweak,
+and settle on a directory arrangement scheme for this and subsequent
+releases.
+
 
 # 2017-09-11
 
