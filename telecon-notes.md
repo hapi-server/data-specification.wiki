@@ -1,5 +1,20 @@
 # 2017-09-25
 
+call with Jon V and Bob Weigel
+
+
+* We are planning on redoing the web site to make it more coherent for visitors.
+Landing page not be the Github page, but just the README.md, and modify the README to have not hyperlink to a release, but just to the markdown and the PDF and HTML, as well as to the JSON schema.
+
+* Use GitHub pages mechanism for the web site, possibly using Jeremy's domain "hapi-server.org" so that this points to the README.
+
+* Get rid of the "versions" directory (in the structure branch) using a more flat arrangement.
+
+* Not expose Github tags to people, since that would lead them to download the whole repository (with all older versions of the spec).
+
+
+# 2017-09-25
+
 * The SPASE group has been told about our preferred way to indicate
 the availability of a HAPI server within a SPASE record. There can
 just be an AccessURL pointing to the "info" endpoint for a particular
