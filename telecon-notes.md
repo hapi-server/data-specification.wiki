@@ -1,3 +1,10 @@
+# 2017-10-02
+
+add section numbers to TOC?
+
+next meeting: Monday, Oct 9, 1pm: status of implementations
+
+
 # 2017-09-27
 
 call with Jon V and Bob Weigel
