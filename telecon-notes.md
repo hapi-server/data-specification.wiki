@@ -1,3 +1,39 @@
+# 2017-10-09
+
+a. implementation status
+
+Chris Piker has the current spec worked into UIowa's das2 server and JEremy has questions about CSV from him:
+
+Question: why NaN for CSV fill?<br/>
+Answer: keeps it consistent with binary
+
+Question: why no comments allowed in CSV?<br/>
+Answer: makes readers more complex and slow
+
+Question: how to handle progress info between client and server?<br/>
+Possible Answers: two-way communication? use multiple connections to the server, one of which is for tracking progress; maybe see web-workers mechanism;<br/>
+a clever option: track rough progress using the time tags in the data, since the overall time range is known!
+
+Question: How well defined is the CSV spec?
+Answer: not sure what we decided on this; Jeremy was going to look at cleaning it up?
+
+b. Todd mentioned on the SPASE call last week about the PDS/PPI plans for HAPI servers
+
+c. Aaron is hoping to have an HDMC meeting at some point to solidify plans
+
+d. the Github web site has still not been changed
+
+e. I heard back from Daniel Heynderickx, who works with data servers at ESA and wants to use HAPI
+
+f. update from Doug Lindholm:  LASP white paper sent to Aaron; Lattice extensions to implement the HAPI spec; also, a HAPI client reader implementation so Lattice could ingest data form other HAPI servers and re-serve it via a Lattice API
+
+g. Jeremy reports that the SPEDAS group looking at Scott Boardsen's IDL implementation<br/>
+ he's hoping to convince them to expose data that's been read via SPEDAS through an IDL HAPI server (so Autoplot could read it from the server); MMS has LEvel 2 products only available via the IDL routines in SPEDAS
+
+
+
+
+
 # 2017-10-02
 
 add section numbers to TOC?
