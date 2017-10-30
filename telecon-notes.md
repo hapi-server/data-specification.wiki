@@ -4,6 +4,7 @@ The web site is finally transitioned to show version 2.0 as the latest version. 
 
 The issue of mixed units was discussed again. With Todd present, we revisited the use of unitsArray and labelArray, and have decided not to add those attributes. Instead the `units` attributes (which is required) and the `label` attribute (optional) will be allowed to have two meanings. A scalar value must be used for a scalar parameter, but for array parameters, you can use either a scalar or an array. The scalar means that all array elements have the same units, and the array means you have to specify a units value for each element in the array (so the array must have the same shape as given by the `size` attribute). The spec will be updated so people can see if they like that. This is also very backwards compatible.
 
+Jeremy said the regular expression he mentioned in issue #54 (which some people tried and did not work) does indeed have a problem (with interpreting colons?) and he's looking into it.
 
 CCMC attendees: Chiu Weygand and (I think?) Richard Mullinix
 * they showed the beginnings of a HAPI server for ISWA data at the CCMC, namely this one: 
@@ -16,6 +17,12 @@ Questions from the discussion with the CCMC people:
 * they wanted to know about subsetting the catalog and how to arrange their server URLs
 
 We will try to have a HAPI dinner at the AGU on Tuesday, Wednesday or Thursday night. Doodle poll will be taken soon.
+
+
+actions:
+* Jon: update dev spec with new definitions of parameter attributes `units` and `label`
+* Jon: Doodle poll for AGU dinner
+* Jon and Bob: figure out how best to arrange the main GitHub site and GitHub Pages site to avoid duplication
 
 
 # 2017-10-23
