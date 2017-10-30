@@ -1,3 +1,28 @@
+# 2017-10-23
+
+discussion about mixed units for arrays: we decided to try a `unitsArray` attribute on parameters to capture different units for each array dimension
+
+also decided to add an optional `label` attribute for parameters, with a corresponding `labelArray`
+
+Jeremy has new regular expressions for checking date format compliance - see issue #54
+
+Add Jeremy's regular expressions (for Java (uses named field)  and others) to validate allowed ISO8601 date formats.
+
+
+
+Client and Server updates:
+* any 2.0 servers?  not yet
+* ask Nand about status of CDAWeb HAPI server (Aaron)
+* alternate CDAWeb approach: Bob's server
+* datashop - eventaully get Cassini APL data
+* Iowa HAPI server - Chris has it in non-public beta
+* CCMC - still working on it
+* SPEDAS - aware of and interested in; not urget yet?
+* idl client - update from Scott imminent
+
+
+
+
 # 2017-10-09
 
 a. implementation status
