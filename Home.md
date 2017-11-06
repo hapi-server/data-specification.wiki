@@ -5,3 +5,5 @@ Discussion topics that are more broad or longer lived than [issues](https://gith
 [[Development Plan and Community Activities|hapi-activities]]
 
 [[Telecon Notes|telecon-notes]]
+
+[[Extension Requests and Ideas|extension-notes]]
