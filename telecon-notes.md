@@ -1,3 +1,89 @@
+# 2017-11-06
+
+Bob showed a simplified version of the website that removed duplicate info on the GitHub developer page and the GitHub Pages web site page. He's attempting to link index.md to README.md to go even farther in avoiding duplication.
+
+We still need a novice friendly landing page at https://hapi-server.github.io
+
+We reviewed modification to the `units` and `label` attributes within the Parameter definition in the spec. They need some tweaks:
+* add to each "In the later case," to clarify about array values.
+* instead of referring to the one unit or label string as a scalar, just call it "a single string" since scalar sounds too numeric
+
+
+Lots of discussion about Extensions to HAPI - it is captured here as we discussed it.
+
+
+maybe have an area where new endpoints can appear:
+* `http://hapi-server.org/hapi/ext/data`
+* this could serve as both "extensions" and "experimental" in that people can try out new things
+
+Doug: dap2 - does not define extensions; it has simple query mechanism for index-based selection of data
+
+in the CAPABILITIES description, need to capture the fact that the extension exist:
+
+<pre>
+"extensions": [ "average", "decimate" ]
+</pre>
+
+Or, maybe we define some higher level functionality as part of the spec (for the `data` endpoint), and just make it optional.
+
+<pre>
+"options": [
+    {
+      "data": ["average","filter", "interpolate"]
+    }
+]
+</pre>
+
+Bob: needs examples to help us see how it works: easy one would be decimation (only include every Nth point)
+
+Lots of different ideas:
+* `http://hapi-server.org/hapi/ext/data?id=ACE_MAG&decimate=10`
+* `http://hapi-server.org/hapi/ext/decimate?id=ACE_MAG&everyN=10`
+*  this does not work well since you will want to do more than decimate - it needs to be a request parameter
+* Doug: could use function syntax: id(ACE_MAG)&stride(10)&average(60)
+* this is similar enough to regular request syntax that it is probably better to stick with one syntax
+
+For constraints on data, recall that we are using time.min and time.max with an eye for extending this to data
+* `http://hapi-server.org/hapi/ext/data?id=ACE_MAG&everyN=10&param.min=X&param.max=Y`
+
+We could have users stuff all their extended capability into one additional parameter (with CSV function calls with parameters to the functions)
+* `http://hapi-server.org/hapi/ext/data?id=ACE_MAG&extensions=average(30),stride(10)`
+* `http://hapi-server.org/hapi/data?id=ACE_MAG&extensions=x_average(30),x_stride(10)`
+
+Most people liked having extension right on the data endpoint, but with the `x_` prefix to indicate they are extensions and experimental.
+* `http://hapi-server.org/hapi/data?id=ACE_MAG&x_average=30&x_stride=10`
+* These could be advertised in the `capabilities` endpoint like this:
+<pre>
+"extensions": [
+    {
+      "data": 
+          { "name": "x_UIOWA_average",
+            "description": "mid-western averages",
+            "URL": "http://sample.org/hapi_extensions/average_info.html"
+           },
+      "x_stride" :
+           {}
+    }
+]
+</pre>
+
+Todd: we are talking about two things:
+1. additional processing done by the data endpoint (averaging, etc)
+2. different endpoints (listing coverage intervals for a dataset)
+
+Aaron: maybe moving too fast with extensions - let's get a solid base working first
+
+Nand had a question about mixed time resolution - he's going to ask it via email.
+
+Add a SUPPORT email link to the main HAPI page!
+* try to use GitHub mechanism for listserv to keep track of asked questions
+* we should use the hapi-server.org domain for listserv options
+
+
+
+
+
+
 # 2017-10-30
 
 The web site is finally transitioned to show version 2.0 as the latest version. Note that this version was finalized a while ago.
