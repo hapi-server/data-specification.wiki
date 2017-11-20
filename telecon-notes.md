@@ -1,3 +1,13 @@
+# 2017-11-13
+
+action items:
+* review Bob's list of 1.0 to 2.0 changes (Jon)
+* add example to clarify the single string or array of strings for parameter units and labels (Jon)
+* update the spec document to clarify what the data stream should look like for 2D arrays when streaming JSON formatted data; the JSON mechanism of arrays of arrays is what the spec calls for
+* look into mailing list options (Jon and Jeremy)
+* keep working on implementations (everyone)
+
+
 # 2017-11-06
 
 Bob showed a simplified version of the website that removed duplicate info on the GitHub developer page and the GitHub Pages web site page. He's attempting to link index.md to README.md to go even farther in avoiding duplication.
