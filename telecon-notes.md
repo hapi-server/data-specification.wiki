@@ -1,3 +1,7 @@
+# 2017-11-20
+* update spec: error if you mix date format within an info header
+* next week: Bernie illustrates last-modified in info header or catalog?
+
 # 2017-11-13
 
 action items:
