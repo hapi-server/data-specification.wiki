@@ -1,3 +1,12 @@
+# 2-17-11-27
+* Bernie demonstrated a way for servers to indicate that data has not changed since last requested; servers emit a last-modified header value, and clients and include a if-modified-since header, to which servers can give a 403 "Not Modified" if nothing has changed; this is harder for a service-based approach, since these header values are supposed to relate to the actuat content of the response (rather than the underlying data used to construct the response).
+* There is already an optional attribute in the HAPI info header for `modificationDate` and clients can look at this and just not issue a request for data if nothing has changed (rhather than issue a request and look for the 403)
+* It would take a lot of work for all servers to implement an accurate `modificationDate` since there could be a lot of granules to examine; for static datasets, it is easier since it does not change
+* So for now, we will not make any changes to the spec.
+
+AGU plans - still need to choose a night for the HAPI dinner - Wed. is current winner on doodle poll
+
+
 # 2017-11-20
 * update spec: error if you mix date format within an info header
 * next week: Bernie illustrates last-modified in info header or catalog?
