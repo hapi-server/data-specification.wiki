@@ -1,4 +1,55 @@
-# 2-17-11-27
+# 2017-12-18
+
+Action items:
+* Jon: Draft note for SPA email newsletter. Request for comments on HAPI 2.0.0; emphasize good lowest common denominator
+* Aaron: start talking with ESA; get names of telecon people
+* Todd, Jeremy, Jon: get listserv email set up at hapi-server.org; Todd will look
+* all: keep working on implmentations
+* Bobby: send AGU notes
+* all: what standards group to join or become: SPASE, Apache, IVOA, COSPAR
+
+Request:
+
+* Nand wants someone to check the JSON output of his CDAWeb server; Bob says the verifier will eventually do a cross comparison between the CSV and JSON and binary data
+
+
+Discussion:
+
+Topic 1: how to capture start and stop times
+
+Write-up proposals for handling start and stop times:
+option 1: reserved keywords for the start time column and stop time column
+option 2: keywords that refer to the names of the start time column and stop time columns
+option 3: delta +/-; use units on the column to capture a duration
+
+suggestions:
+accumulationTimeStart
+accumulationTimeStop
+
+accumulationStartReference
+accumulationStopReference
+
+accumulationStartTimes -> name start time column
+accumulationStopTimes -> name of stop time column
+
+comments:  accumulation is too specific
+
+measurementStartTimes
+measurementStopTimes
+
+
+Topic 2: what about extended request keywords?
+lots of issues:
+in capabilities (server-wide) or in info (dataset specific)?
+
+Need a document to capture topics we've discussed and not put in the spec,
+but need to remember.
+
+next meeting: Jan. 8
+
+
+
+# 2017-11-27
 * Bernie demonstrated a way for servers to indicate that data has not changed since last requested; servers emit a last-modified header value, and clients and include a if-modified-since header, to which servers can give a 403 "Not Modified" if nothing has changed; this is harder for a service-based approach, since these header values are supposed to relate to the actuat content of the response (rather than the underlying data used to construct the response).
 * There is already an optional attribute in the HAPI info header for `modificationDate` and clients can look at this and just not issue a request for data if nothing has changed (rhather than issue a request and look for the 403)
 * It would take a lot of work for all servers to implement an accurate `modificationDate` since there could be a lot of granules to examine; for static datasets, it is easier since it does not change
