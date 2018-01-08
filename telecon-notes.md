@@ -1,3 +1,36 @@
+# 2018-01-08
+
+Agenda
+------------------------
+related topic of interest: Open Code / Source white papers
+* NASA is serious about it's commitment to encourage / require open code.
+* people are encouraged to submit short statements with support or opposition or suggestions of pitfalls to avoid, etc.
+* some comments about streamlining the legal / formal release process; also documentation is time consuming
+* difference between open source project (lots of global developers contributing) versus open code (source code available, but not necessarily supporting active, joint development)
+* overlap with SPASE descriptions for publicly available resources
+
+
+HAPI email list now set up
+
+Web site improvements: minor improvements only, add dates to releases; mention the news listserv and how to subscribe; current telecon members have post capability - new members are moderated starting off; others listen only; eventually have a hapi-help@hapi-server.org; add all the logos fro supporting organizations
+
+Lessons from the AGU:
+* discussion with Arnaud Masson (Aaron's counterpart at EGU); Aaron will set up a meeting about interoperability at the right level of formality, using HAPI as an example case
+* feedback from Hayes: OK to proceed with some HAPI development
+
+plans for the year
+
+
+conference presence this year?
+ EGU - joint abstract with Baptiste (ask about collaborators) and Arnaud and LASP group (Tom, etc) supporting the presentation of the material at the meeting; Jon will write tomorrow
+ TESS in June - abstracts due in February (AGU-based site)
+
+* Jeremy: update from SPEDAS group - re-writing client for latest version
+* need to get feedback from CCMC on their server?
+* Bob: working on generic HAPI front-end server to manage HAPI requests; if a provider has a command-line way to stream data, it can be connected to the front end to make data available via HAPI; updates in a few weeks; (this would be run on existing servers at the provider site); includes validation mechanism internally
+
+Next telecon is Jan. 22.
+
 # 2017-12-18
 
 Action items:
