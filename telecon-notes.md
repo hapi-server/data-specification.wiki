@@ -1,3 +1,19 @@
+# 2018-02-05
+
+discussion about streaming implication of timeouts - need statement in the spec about servers needing to meet reasonable timeout assumptions for clients; current typical values are around 2 minutes; we need to check these; must specify for time-to-first-byte and time-between-bytes
+
+Bob's verifier currently has multiple tiers of checks; it will be switched to allow the timeout to be an input
+
+also need to clarify expectations about multiple simultaneous requests (do servers need to be multi-threaded?); CDAWeb limits simultaneous connections for  security reasons; Apache has settings to limit connections; does Tomcat?
+
+how to clarify any confusion about streaming? record variance is the fastest changing item
+
+make sure the spec mentions that servers can respond with "too much data" which is especially relevant if delivering data in any of the column-based formats were considering as optional output format
+
+
+Discussion about current JSON format - there was a question about the validity of records with different types in the array for one record; JSON Lint parses this fine, claiming mixed values are OK; JSON Spec RFC7519 agrees;
+
+
 # 2018-01-08
 
 Agenda
