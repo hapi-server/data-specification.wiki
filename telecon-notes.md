@@ -1,3 +1,31 @@
+# 2018-02-12
+
+CDAWeb - JSON update still in progress
+
+Bob and Jeremy - working on generic server and developer documentation;
+
+the HAPI verifier - up to 2.0! ability to check JSON and binary is still in progress; ability to set timeout will be added soon
+
+discussion about error codes: the spec points out that when no JSON is requested, only the HTTP status response is available; Bob and Nand already implemented mechanisms that do more than this, and they suggest we add to the spec so that it recommends the following for HAPI server error responses:
+1. modify the HTTP response text (not the code number) to include the HAPI-specific error code and message
+2. even for error conditions that report "not found" still return JSON content to describe the error message
+
+Note: These are all small enough changes (and are just recommendations) so that they only trigger a version number increase to 2.0.1
+
+Before adding it to the spec, we need to see which servers can do this, and which clients can utilize this information. We expect it is not a problem, but want to be sure. What we know already about servers: Tomcat (yes), node.js (yes), Perl(?), Python(?).  About clients: curl (yes), wget (no)
+
+Next week: Eric Grimes - will demo IDL HAPI client and SPEDAS crib sheet
+
+
+action items:
+
+study the following server capabilities to implement 1 and 2 above; Jeremy (Python and Perl servers)
+
+see how proxies affect the transmission of the JSON content when there is an HTTP 404 error; was this going to be Bob or Jeremy?
+
+clarify the error handling section in the spec to describe the new recommendations (Jon)
+
+
 # 2018-02-05
 
 discussion about streaming implication of timeouts - need statement in the spec about servers needing to meet reasonable timeout assumptions for clients; current typical values are around 2 minutes; we need to check these; must specify for time-to-first-byte and time-between-bytes
