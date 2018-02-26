@@ -1,3 +1,24 @@
+# 2018-02026
+
+Agenda
+* demo by Eric of HAPI support in SPEDAS
+* touch base on other development efforts underway
+* mention upcoming meetings:
+  1. EGU, April 8-13, Vienna, Austria, https://www.egu2018.eu/
+  1. TESS, May 20-24, Leesburg, VA, https://connect.agu.org/tess2018/home
+  1. COSPAR, July 14-22, Pasadena, CA, http://cospar2018.org/
+
+Updates:
+* PDS PPI node - server update in progress; works in development; being pushed into Git repo for move to production environment; available for PDS4 datasets (MAVEN and LADEE now; soon Cassini and MESSENGER; migration of everything else underway too)
+* Jeremy and Bob - more generic servers; Jeremy: multi-threaded Python; Bob: node.js server in dev.
+* GSFC HAPI server - Nand has new version; also has API for HAPI input stream and output stream
+* could be some interest in making data from active missions jointly usable; stay tuned for senior review report
+
+Switch to every 2 weeks - next telecon in March 12.
+
+Next time - MIDL demo.
+
+
 # 2018-02-12
 
 CDAWeb - JSON update still in progress
