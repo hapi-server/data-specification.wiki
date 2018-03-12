@@ -1,3 +1,24 @@
+# 2018-03-12
+
+updates:
+* HAPI error codes - spec document update almost done - needs example still
+* HAPI caching in Autoplot - few small bugs before production; structured so that the cached content could be used by other clients in other languages; detection of stale cache is via the optional modification date (which is not granular) or just age in cache; maybe flesh out a common set of refresh rules on this telecon?
+* modification dates and HTTP status codes - Bob, Jeremy and Jon to talk at next week's time slot
+* CDAWeb HAPI server; Nand's is running at proto.hapistream.org/hapi ; add this to servers.txt (Jon); being migrated inside CDAWeb
+* LASP - getting set up soon
+* SPEDAS - bug fixes and time format handling updates (will use regex from Github to handle YYYY-DOY formats); the validator (by Bob Weigel) may have a better tested way to parse times -- see the verifier code here: https://github.com/hapi-server/verifier-nodejs/blob/master/schemas/HAPI-data-access-schema-2.0.json  (needs leap seconds updates); also SPEDAS accepts parameter restrictions; also handles first time column OK
+* demo by Larry about MIDL4 HAPI client
+* Aaron - need long term organization mechanism
+* Jeremy, Bob, Jon to use next week's 1pm slot to talk about modification times and expiration dates
+* next telecon: March 26
+
+Action Items:
+* HAPI web page (https://hapi-server.github.io/) needs to mention SPEDAS!  (Jon)
+* discussion about posting a Java client to Github main page (Jeremy and Larry)
+
+
+
+
 # 2018-02-26
 
 Agenda
