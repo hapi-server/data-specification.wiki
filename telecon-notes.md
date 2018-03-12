@@ -1,4 +1,4 @@
-# 2018-02026
+# 2018-02-26
 
 Agenda
 * demo by Eric of HAPI support in SPEDAS
