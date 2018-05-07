@@ -1,3 +1,10 @@
+# 2018-05-07
+
+Today's discussion: PDS HAPI server is up and running. Send issues to Todd. The rest of today's discussion was mostly about how to handle data with unusual bins, such as 3D data that in addition to a regular grid of bins along each dimension, somehow also has a separate grid of bin values that applies to a specific slice or face of the data. This is a MAVEN dataset, and Todd will be sending around more info about it for next week.
+
+We will have another telecon next week, May 14, and then take off the week of the 21st, since that is the TESS meeting week.
+
+
 # 2018-04-09
 
 * upcoming meetings:
