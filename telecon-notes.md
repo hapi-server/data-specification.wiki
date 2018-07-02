@@ -1,3 +1,26 @@
+# 2018-07-02
+
+AGENDA
+1. news from Bob on updates to the verifier
+
+hapi-server.org/verify  is link to new verifier; it just is a pass-through to his own site at GMU
+
+2. also from Bob - update on the generic server
+Bob - few tweaks to docs and ready to start advertising about in 2 weeks;
+
+3. transitioning hapi-server.org to actually serve HAPI content
+
+Jeremy: change documentation so that it points to working examples on hapi-server.org
+
+4. feedback about Jeremy's proposal for constant parameters
+
+Jeremy's proposal for constant elements in the header or data:
+https://github.com/hapi-server/data-specification/issues/71
+
+Lots of discussion about exactly how to arrange references in the header. Should there be a more generic way to link variables - i.e., treat even the constant elements as a kind of parameter, and then just have them linked in the header, like CDF does. Or should we keep header variables different than time-varying data parameters?
+
+
+
 # 2018-05-07
 
 Today's discussion: PDS HAPI server is up and running. Send issues to Todd. The rest of today's discussion was mostly about how to handle data with unusual bins, such as 3D data that in addition to a regular grid of bins along each dimension, somehow also has a separate grid of bin values that applies to a specific slice or face of the data. This is a MAVEN dataset, and Todd will be sending around more info about it for next week.
