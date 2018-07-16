@@ -1,3 +1,45 @@
+# 2018-07-16
+
+_Note: next telecon is in one week (July 23) in order to have a short tag-up on AGU abstract submissions._
+
+## The two action items from today are:
+
+A. peruse the AGU session list and think about what HAPI abstracts we can submit. There are multiple options:
+--------------------
+1. multiple posters: a poster on the Spec, one on clients, one on servers
+2. one poster on all of these (spec, clients, servers)
+3. other permutations: one on the spec and servers; then one more for clients
+
+There's a session by Baptiste Cecconi:
+https://agu.confex.com/agu/fm18/prelim.cgi/Session/46558
+
+There's also a Heliophysics Python session by Alex DeWolfe:
+https://agu.confex.com/agu/fm18/prelim.cgi/Session/46412
+
+B. take a look at issue 71 - it's about how to handle constant parameters or references in the header and in the data.
+---------------------
+URL is:  https://github.com/hapi-server/data-specification/issues/71
+
+Be ready to talk about this at the next telecon
+
+
+Server updates:
+The CDAWeb HAPI server is going to use Nand's approach for the foreseeable future:
+    https://cdaweb.gsfc.nasa.gov/hapi
+(We did not talk about this, but it uses https (encrypted), which has to be considered when mixing with regular http (non-encrypted) sites.)
+
+CCMC - Aaron can check with them soon to see how they're doing
+
+PDS - Todd not on the call (COSPAR); will get an update next time
+
+LASP - Doug says funding all set up and work is starting / progressing
+
+**Client updates**
+* Autoplot and the MIDL HAPI client were presented at the MOP meeting last week. 20- people attended the tutorial. A few scientists are starting to see the value of having one access method across data centers.
+* SPEDAS tutorial held at GEM meeting. Another planned for Sunday evening after mini-GEM at AGU. A part of this will be about HAPI, so Eric was fine with a HAPI representative helping out with or being present for that part of the annual SPEDAS tutorial. We hope to have CCMC and PDS and maybe LAP online with HAPI by then!
+* At APL, some interns are going to attempt a fully Excel-based HAPI client, or at least some mechanism that can produce more regularized CSV files that can be opened easily in Excel.
+
+
 # 2018-07-02
 
 AGENDA
