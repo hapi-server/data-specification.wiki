@@ -19,6 +19,8 @@ Jon will put a HAPI specification poster in this session:
 
 Bobby and Bernie will not create a HAPI-specific poster, but can support a CDAWeb description on another HAPI poster, which should also include Nand.
 
+Doug will present the HAPI-fied version of LaTiS at the AGU as well, session is still TBD.
+
 **Next telecon will be July 30**  
 topics to include issue 71: https://github.com/hapi-server/data-specification/issues/71
 
