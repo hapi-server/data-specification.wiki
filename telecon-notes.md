@@ -1,7 +1,26 @@
 # 2018-07-23
 
-COSPAR summary - news from Todd: SPASE and HAPI put forward in resolutions recommending their use as standards
-AGU submission possibilities:
+### COSPAR summary - news from Todd
+SPASE and HAPI put forward in resolutions recommending their use as standards
+
+### AGU submission possibilities
+
+Jeremy will submit to this session by Baptiste Cecconi:  
+ IN044: Interoperable tools and databases in Planetary Sciences and Heliophysics  
+ https://agu.confex.com/agu/fm18/prelim.cgi/Session/46558
+
+Bob is thinking about this session:  
+ IN007: ASCII Data for Public Access  
+ https://agu.confex.com/agu/fm18/prelim.cgi/Session/49978  
+
+Jon will put a HAPI specification poster in this session:
+ IN042: Integrating Data and Services in the Earth, Space and Environmental Sciences across Community, National and International Boundaries  
+ https://agu.confex.com/agu/fm18/prelim.cgi/Session/50270  
+
+Bobby and Bernie will not create a HAPI-specific poster, but can support a CDAWeb description on another HAPI poster, which should also include Nand.
+
+**Next telecon will be July 30**  
+topics to include issue 71: https://github.com/hapi-server/data-specification/issues/71
 
 
 # 2018-07-16
