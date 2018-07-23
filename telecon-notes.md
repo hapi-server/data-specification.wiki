@@ -1,3 +1,9 @@
+# 2018-07-23
+
+COSPAR summary - news from Todd: SPASE and HAPI put forward in resolutions recommending their use as standards
+AGU submission possibilities:
+
+
 # 2018-07-16
 
 _Note: next telecon is in one week (July 23) in order to have a short tag-up on AGU abstract submissions._
