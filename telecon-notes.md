@@ -22,8 +22,9 @@ Bobby and Bernie will not create a HAPI-specific poster, but can support a CDAWe
 Doug will present the HAPI-fied version of LaTiS at the AGU as well, session is still TBD.
 
 **Next telecon will be July 30**  
-topics to include issue 71: https://github.com/hapi-server/data-specification/issues/71
-
+topics to include:  
+ issue 71: https://github.com/hapi-server/data-specification/issues/71  
+ updates from various servers (CDAWeb, PDS/PPI, GMU, UIowa, APL, LASP, and maybe the CCMC developers)
 
 # 2018-07-16
 
