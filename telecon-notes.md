@@ -1,3 +1,15 @@
+# 2018-07-30
+
+AGU sessions - planning for multiple sessions; SPEDAS training after Mini-GEM (and poster in Cecconi's session)
+
+Oct 2,3,4 Python for Space Physics at LASP; presentations on existing capabilities; architecture discussion and layout; Alex DeWolfe coordinating; she also has mailing list and telecons every other Friday
+
+Actions:  
+Jon - send Alex D. a note about Python integration of HAPI; jump in on upcoming Python telecon  
+Jon - write up summary of discussion on reference variables and include in issue 71, then notify eeryone
+
+next telecon: August 20
+
 # 2018-07-23
 
 ### COSPAR summary - news from Todd
