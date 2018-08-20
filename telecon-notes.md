@@ -1,3 +1,34 @@
+# 2018-08-20
+
+## topics covered
+**linking parameters in the header** this relates to issue 71; there has not been much work on this yet; issue 71 now has a write-up of some options; Jeremy will explore some options in the next few days  
+
+**email lists** for now, we will just use the hapi-dev list for most communications; we can use hapi-news occasionally, but that should include instructions for getting on the hapi-dev list, since that is still going to be the priority list for a while
+
+**NOAA data** would it make sense to have NOAA data via a pass-through HAPI server (written outside of NOAA)?  we should interact with NOAA some, especially at next year's Space Weather Week, when developers and scientists are all available
+
+**server updates:**  
+APL: JUNO data going to be put behind a HAPI server  
+Iowa: Autoplot bug fixes; das2 server codebase is shared with hapi server codebase, and a setting determines if the das2 server is also a hapi server; decided dataset by dataset within a das2 server  
+LASP: development underway for HAPI server, which will be part of the LATiS version 3 effort; work is all being done on Github and so the codebase will be usable by others interested in serving data via HAPI or LATiS  
+PDS/PPI: server is up and running; CAPS data available - more testing needed; any dataset in PDS4 can be easily added to the HAPI server  
+CDAWeb: Nand's server still running OK; saw some accesses from APL; problematic variables being removed
+
+**client updates:**  
+Nand is working on Java client - this could be coordinated with Jeremy and Larry Brown  
+VisualBasic client for MS Excel is going slowly at APL; high school intern will continue this fall
+
+## action items
+Todd - send Jon and Aaron the email addresses on the hapi-news and hapi-dev distribution lists  
+Jon - send something to HAPI-news occasionally to keep people up to date on development  
+Jon - test the hapi-dev list using the WebEx meeting setup tool to see if everyone will get the WebEx invite  
+Jon - email Alex DeWolfe about adding more data formatting discussion to this Friday's Python telecon  
+Jon - work with Aaron to touch base with the CCMC people for a status update on their server and we're especially interested in any feedback they have regarding the specification  
+Jeremy - work on implementing something for linking variables and/or header items  
+Jeremy and Bob - remove time library dependence from Python client; look into Jupyter notebook as a demo for how to use Python client to interact with a HAPI server
+
+
+
 # 2018-07-30
 
 AGU sessions - planning for multiple sessions; SPEDAS training after Mini-GEM (and poster in Cecconi's session)
@@ -6,7 +37,7 @@ Oct 2,3,4 Python for Space Physics at LASP; presentations on existing capabiliti
 
 Actions:  
 Jon - send Alex D. a note about Python integration of HAPI; jump in on upcoming Python telecon  
-Jon - write up summary of discussion on reference variables and include in issue 71, then notify eeryone
+Jon - write up summary of discussion on reference variables and include in issue 71, then notify everyone
 
 next telecon: August 20
 
