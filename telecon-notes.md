@@ -1,3 +1,21 @@
+# 2018-10-01
+
+## topics covered:
+
+Upcoming meetings:
+1. Python meeting in Boulder: Aaron and Bob Bob attending; Aaron (with Alex DeWolfe) is coordinating Python library development for Heliophysics
+1. Astrophysics Data Analysis conference in College Park, MD
+1. NSF EarthCube RCN meeting at NJIT: Jon going; let Aaron know if you want to be invited attend
+
+Python client: Bob has a basic package installer working and a Jupyter notebook; 
+
+Specification updates:  Jeremy and Jon presented ideas for dealing with issue:71 about constants in the header and about time-varying header elements; suggestion from Todd and Bob: use native JSON reference capability; possibly also have our own reference syntax when using a parameter value as time-varying bin values
+
+Action items:
+1. Jon and Jeremy - revise the suggestion for issue 71 to use native JSON refs
+1. Bob and everyone - find more Python helpers
+
+
 # 2018-08-20
 
 ## topics covered
