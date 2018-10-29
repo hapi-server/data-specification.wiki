@@ -1,3 +1,13 @@
+# 2018-10-29
+
+1. report on International Heliophysics Data Environment Alliance (IHDEA) - meeting as ESAC (archive for all ESA missions); Arnoud Masson; enabling cross-agency interoperability; public site is at ihdea.net with dev and info mailing lists
+1. upcoming meetings: HASA HQ Data and Computing across all SMD, IVOA (Nov 7-9), Python Meeting at LASP, ADASS, EarthCube
+1. connection with NOAA being sought (Bob Weigel working this with Aaron); need to prime the discussion with the right NOAA people before Space Weather Week (April 1-5, 2019 in Boulder)
+1. Update from LASP (Doug Linholm) - code for scala-based somewhat modularized HAPI server available at https://github.com/lasp/hapi-server which might be demonstrated next time
+1. Update on Python client - able to push data directly to Autoplot; lots of other features for a demo next time
+1. next telecon - Nov. 19; topics include more on Python client and possibly some on the LASP HAPI server
+
+
 # 2018-10-01
 
 ## topics covered:
