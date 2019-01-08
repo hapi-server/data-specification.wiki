@@ -3,13 +3,13 @@
 attendees: Jon, Jeremy, Todd, Chris, Eric
 
 1. Happy New year everyone; we are missing our NASA colleagues and hoping they can get back in there soon
-1. check on meeting time; will do a poll later to see if this time is OK
-1. EGU - abstracts due Thursday; Tom is going from LASP; no session identified for data environment topics
-1. iSWA HAPI Server is doing well; Jon to ask CCMC to advertise it more on their main page
-1. at CCMC, Masha mentioned at the AGU that HAPI was approved by COSPAR and that we should for a group about it before the next COSPAR meeting in March; Jon to follow up with her about this, since it was a hurried conversation in the poster hall; SPASE is still in process pending some clarifications, possibly related to how SPASE and HAPI interact
+1. is this meeting time OK for the upcoming year? will do a poll later to see if this time is OK
+1. EGU - abstracts due Thursday; Tom is going from LASP; no session identified for data environment topics; no one else likely to go
+1. iSWA HAPI Server is up and Jeremy reports that it performs well; Jon to ask CCMC to advertise it more on their main page
+1. Masha from the CCMC mentioned at the AGU that HAPI was approved by COSPAR and that we should form a group about it before the next COSPAR meeting in March; Jon to follow up with her about this, since it was a hurried conversation in the poster hall; the COSPAR approval of SPASE is still in process pending some clarifications, possibly related to how SPASE and HAPI interact
 1. is the URI template mechanism a part of SPASE? Todd thinks it can be listed in the AccessURL
-1. discussion about creating a "drop-in server"; we need to first define this more clearly; some kind of ready-to run mechanism to support the use case where a provider does not already have a server that can be modified; definitely it should provide proper HAPI parameter parsing and a secure environment; maybe these parts could be done in multiple languages *NodeJS, Python, Java) to give people options. Bob's server is coming along nicely and could be made into something installable via NPM (installer / repository specific to JavaScript); maybe we can start a more official, group project for this effort; there are some datasets at APL to which we could try applying the generic server: TIMED (time series of atmospheric retrievals and images) and also SuperMAG (which has some strict user registration and data usage acknowledgement requirements)
-1. client work - need top keep bolstering the Python client to make sure it is industrial strength Python; Bob is working this - does he need / want help? this will hopeully end up in the Heliophysics Python library
+1. discussion about creating a "drop-in server"; we need to first define this more clearly; some kind of ready-to run mechanism to support the use case where a provider does not already have a server that can be modified; definitely it should provide proper HAPI parameter parsing and a secure environment; maybe these parts could be done in multiple languages (NodeJS, Python, Java) to give people options. Bob's server is coming along nicely and could be made into something installable via NPM (installer / repository specific to JavaScript); maybe we can start a group project for this effort; there are some datasets at APL to which we could try applying the generic server: TIMED data (time series of atmospheric retrievals and images) and also SuperMAG (which has some strict user registration and data usage acknowledgement requirements)
+1. client work - need to keep bolstering the Python client to make sure it is industrial strength Python; Bob is working this - does he need / want help? this will hopefully end up in the Heliophysics Python library
 1. next meeting: Jan. 28 (since 21 is Federal holiday)
 
 
