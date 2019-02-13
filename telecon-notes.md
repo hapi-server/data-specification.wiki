@@ -1,3 +1,36 @@
+# 2019-02-11
+
+Discussion about the generic server Bob W. is creating:
+
+The server has multiple installation methods, one of which is a Docker image.  This option has drawback, since it's hard to edit files inside Docker (you have to ssh into the Docker VM, and then use whatever primitive OS tools are available, like vi or nano). So after someone configures their server, they could build a Docker image, but it might not be too useful like this as a deliver meachanism. Unless-- you could have the server config file be external, and then tell the Docker image about it at startup. Bob will look into allowing the run option for the Docker image to take a URL argument pointing to an external config file.
+
+Volunteers are needed to try out Bob's method and see how easy or hard it is to build the back end components to feed the HAPI front end.
+
+What is also needed is a GUI mechanism for building that back end. This could be a separate open source project to build this part.
+
+NOAA Space weather week is coming up; this is a good time to connect with both the science and operations / developer side of the house at NOAA. Also, the archiving side (NGDC) and the realtime side (NOAA Space Weather Prediction Center) will both be there, and they have separate mandates that don't mix often.  Jon will contact Larry P. and Bob S. to see about connecting with NOAA people about using HAPI for their archive and real-time data
+
+Specification updates
+
+Jon is planning to put some revamped TIMED/GUVI data behind a hAPI server, and one issue is that each measurement needs to be correlated with a lat/lon on the Earth. We need a way to associate data columns with support info columns, like lat/lon.  Also, sometimes, the lat/lon may be fixed, or partly fixed, i.e., changes every few years (when the ground magnetometer station is moved).  Options are:
+1. just have a column that repeats the same value (this is the default now, and probably until HAPI V3)
+1. the header could list all the options for a slowly varying quantity, and also provide labels for each value, and then the data column could reference the label and only repeat that instead of the enire set of values; this is a kind of built-in compression
+
+We should look at how Earth science organizes data products that need lat/lon registration.
+
+Next steps for HAPI - better on-boarding process for people who want to adopt HAPI.  Groups so far that have done this are CCMC and Fundamental Technologies (PDS/PPI sub node in Kansas).
+
+We need to make our documentation have more of a flow or be more organized and cookbook oriented.
+
+There are still a lot of outstanding open issues on the spec document. These need to be cleaned out. Most are documentation clarification, but two are larger issues. The biggest one is handling "mode changes" (bin vluaes that change with time). This is issue 71. Jeremy, Jon and Bob need to meet separately to try their latest approach as outlined in the issue.
+
+
+# 2019-01-28
+
+
+
+
+
 # 2019-01-07
 
 attendees: Jon, Jeremy, Todd, Chris, Eric
