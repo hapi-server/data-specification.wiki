@@ -2,6 +2,8 @@
 
 Discussion topics that are more broad or longer lived than [issues](https://github.com/hapi-server/data-specification/issues).
 
+[[Implementation Notes|implementation-notes]]
+
 [[Development Plan and Community Activities|hapi-activities]]
 
 [[Telecon Notes|telecon-notes]]
