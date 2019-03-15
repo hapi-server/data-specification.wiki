@@ -19,9 +19,9 @@ Consider a parameter composed of measurements in 10 channels with time stamps ty
 
 Suppose these data are to be represented as a grid of colored tiles with the color indicating the value. There is an ambiguity in how wide the tiles should be in the time direction (in the channel direction, the ambiguity can be resolved by specifying bin ranges). If the cadence of the records returned is uniform or given in the metadata, a typical guess is that the time width of the tiles is the cadence. However, there are circumstances in which this is not correct - for example, the hourly measurements could have been made by an average over +/- 10 minutes. Or, a decrease in the cadence could be a result of the instrument requiring more time to record an accumulation - for example, the "missing" value at hour 04 in the above was not caused by a bad record.
 
-To resolve this ambiguity, we recommend the use of a `x_duration` metadata keyword. Metadata keywords prefixed by `x_` are not a part of the standard. If it is found that this is an often used keyword, it will be added to the HAPI specification. This keyword can be used at the parameter or dataset level. If it appears at the dataset level, it applies to all parameters. If it appears at the parameter level, it applies to all parameters and the dataset-level value is ignored.
+To resolve this ambiguity, we recommend the use of a `x_duration` metadata keyword. Metadata key names prefixed by `x_` are not a part of the standard. If it is found that this is an often used key, it will be added to the HAPI specification. This key can be used at the parameter or dataset level. If it appears at the dataset level, it applies to all parameters. If it appears at the parameter level, it applies to all parameters and the dataset-level value is ignored.
 
-Note that if `duration` is time-varying, the same method for specifying time-varying bins can be used (i.e., the value of the `x_duration` field is the name of a parameter with the time-varying duration value).
+Note that if `duration` is time-varying, the same method for specifying time-varying bins can be used (i.e., the `x_duration` key refers to the name of a parameter that provides the time-varying duration values).
 
 ```
 {
