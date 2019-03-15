@@ -7,3 +7,5 @@ Some initial ideas for higher order operations beyond just delivering the data v
 * spike removal
 * interpolation to a different time cadence (possibly of another dataset)
 * merge dataset A with dataset B by giving values from B at the cadence of A
+
+Discussion of this is at https://github.com/hapi-server/data-specification/issues/59
