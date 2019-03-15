@@ -21,7 +21,7 @@ Suppose these data are to be represented as a grid of colored tiles with the col
 
 To resolve this ambiguity, we recommend the use of a `x_duration` metadata keyword. Metadata keywords prefixed by `x_` are not a part of the standard. If it is found that this is an often used keyword, it will be added to the HAPI specification. This keyword can be used at the parameter or dataset level. If it appears at the dataset level, it applies to all parameters. If it appears at the parameter level, it applies to all parameters and the dataset-level value is ignored.
 
-Note that if `duration` is time-varying, the same method for specifying time-varying bins can be used.
+Note that if `duration` is time-varying, the same method for specifying time-varying bins can be used (i.e., the value of the `x_duration` field is the name of a parameter with the time-varying parameter).
 
 ```
 {
