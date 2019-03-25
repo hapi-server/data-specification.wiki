@@ -1,8 +1,48 @@
+# 2019-03-25
+
+## topics discussed
+
+1. Duration (issue #75, now closed) is tied to time-varying bins, so the explanation is not in the spec document, but a separate implementation page until the time-varying bins are figured out.
+1. Need one last look at all changes since last release:
+<https://github.com/hapi-server/data-specification/compare/c5b82826f427e71dafddc708ea112d4e0927ca97..4702968b13439af684d43416b442c534bf569f6c>
+1. Need to make a changelog with diffs for key updates; roll up typos, etc, into one item
+1. Bob looked at timeseries data from earthquakes (including electric field values). He said their standards seems pretty easy to map to HAPI - we have similar elements and a similar approach (of course the details differ); he will send some links
+1. normalizing ids and labels fro version 3.0- (See discussion below)
+1. coordinating efforts on Python HDEE proposals
+
+## Considerations for Normalizing the use of descriptive labels (see below for details)
+
+For parameters:
+  id - machine readable ID with limited characters (no spaces or odd characters); BX_GSE
+  label - short, human readable version of ID; spaces ok, "Bx in GSE coordinates"
+  description - up to a paragraph of information about the parameter or dataset;
+                think figure caption; same level of info from SPASE record
+
+SPASE analogs are: parameter key, name, description
+(the main thing is to have them correspond one-to-one with SPASE, and maybe others?)
+
+Relationship to resourceURL?  If this is present, then 'description' is obtainable there.
+
+
+For catalog entries (each entry is a dataset):
+currently, each dataset has:   id (Required), title (optional)
+Suggestions for 3.0:
+A. each dataset has: id (required), optionals: label, description, start, stop, cadence
+B. have a verbose flag on catalog request that generates a full, parameter-level catalog of all datasets; like this http://datashop.elasticbeanstalk.com/hapi/catalog?all=true
+If present, advertise in capabilities as catalog verbosity
+
+Does this make HAPI too much of a registry? Original idea was to let discovery focus be outside HAPI. It makes HAPI usable in other contexts.
+
+
+
+
+
+
 # 2019-02-11
 
 Discussion about the generic server Bob W. is creating:
 
-The server has multiple installation methods, one of which is a Docker image.  This option has drawback, since it's hard to edit files inside Docker (you have to ssh into the Docker VM, and then use whatever primitive OS tools are available, like vi or nano). So after someone configures their server, they could build a Docker image, but it might not be too useful like this as a deliver meachanism. Unless-- you could have the server config file be external, and then tell the Docker image about it at startup. Bob will look into allowing the run option for the Docker image to take a URL argument pointing to an external config file.
+The server has multiple installation methods, one of which is a Docker image.  This option has drawback, since it's hard to edit files inside Docker (you have to ssh into the Docker VM, and then use whatever primitive OS tools are available, like vi or nano). So after someone configures their server, they could build a Docker image, but it might not be too useful like this as a deliver mechanism. Unless-- you could have the server config file be external, and then tell the Docker image about it at startup. Bob will look into allowing the run option for the Docker image to take a URL argument pointing to an external config file.
 
 Volunteers are needed to try out Bob's method and see how easy or hard it is to build the back end components to feed the HAPI front end.
 
