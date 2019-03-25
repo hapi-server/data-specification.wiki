@@ -6,7 +6,7 @@
 1. Need one last look at all changes since last release:
 <https://github.com/hapi-server/data-specification/compare/c5b82826f427e71dafddc708ea112d4e0927ca97..4702968b13439af684d43416b442c534bf569f6c>
 1. Need to make a changelog with diffs for key updates; roll up typos, etc, into one item
-1. Bob looked at timeseries data from earthquakes (including electric field values). He said their standards seems pretty easy to map to HAPI - we have similar elements and a similar approach (of course the details differ); he will send some links
+1. Bob looked at timeseries data from earthquakes (including electric field values). He said their standards seems pretty easy to map to HAPI - we have similar elements and a similar approach (of course the details differ); he will send some links See http://service.iris.edu/irisws/. The timeseries link is the one for data.
 1. normalizing ids and labels fro version 3.0- (See discussion below)
 1. coordinating efforts on Python HDEE proposals
 
