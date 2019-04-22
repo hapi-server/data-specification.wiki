@@ -1,3 +1,7 @@
+# 2019-04-22
+
+We decided to proceed with the release of 2.1.0.  The one thing left to do is update the spec to reflect the resolution of Issue #69 about how to handle a user request for parameters that are not in the same order as what is in the metadata. We are also adding an additional error code (1411 - out of order or duplicate parmeters).
+
 # 2019-04-15
 
 Suggestions - update the "server" nomenclature in the spec to reflect intent: this is the full server and URL prefix of the top server location / entry point. After the first example (http://server/hapi/data?id=alpha&time.min=2016-07-13)  clarify that "server" includes the hostname and possible prefix path to the HAPI service.
