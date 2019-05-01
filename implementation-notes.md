@@ -44,3 +44,6 @@ Note that if `duration` is time-varying, the same method for specifying time-var
         }
 }
 ```
+
+## Caching 
+HAPI_DATA is the environment variable indicating the root of the HAPI cache.  What is the default?  The default is using the logic of Python's tempfile.
