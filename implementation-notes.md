@@ -86,4 +86,4 @@ hapi_data/
               ...
 ```
 We propose that while this is the typical form which the data take, clients should also check their cache for:
-$Y/$m/$d/$H/$Y$M$DT$H$M.Time.csv for "ultra fine" data and $Y/$Y$m.Time.csv for "ultra coarse" data.  The data's cadence parameter, if found, would be used to pick the form of the cache.  Data with a cadence between 1hr and 1second should be stored in daily files.
+$Y/$m/$d/$H/$Y$M$DT$H$M.Time.csv for "ultra fine" data and $Y/$Y$m.Time.csv for "ultra coarse" data.  The data's cadence parameter, if found, would be used to pick the form of the cache.  Data with a cadence between 1 hour and 1 second should be stored in daily files.
