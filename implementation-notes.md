@@ -46,4 +46,42 @@ Note that if `duration` is time-varying, the same method for specifying time-var
 ```
 
 ## Caching 
-HAPI_DATA is the environment variable indicating the root of the HAPI cache.  The default is using the logic of Python's tempfile module: https://stackoverflow.com/questions/847850/cross-platform-way-of-getting-temp-directory-in-python. The default directory name is `hapi_data`, so a common location will be `/tmp/hapi_data`.
+HAPI_DATA is the environment variable indicating the HAPI cache directory. If not specified, use the logic of Python's tempfile module to get the system temporary directory (https://stackoverflow.com/questions/847850/cross-platform-way-of-getting-temp-directory-in-python) and append `hapi_data`, for example, `/tmp/hapi_data` will be a common default.
+
+While writing file, append .writing to filename then move filename.writing to filename.
+
+```
+hapi_data/
+  # http://hapi-server.org/servers/SSCWeb/hapi
+  http/
+    hapi-server.org/
+      servers/
+        SSCWeb/
+          hapi/
+            capabilities.json
+            catalog.json
+            data/
+            info/
+              
+  # https://cdaweb.gsfc.nasa.gov/hapi
+  https/
+    cdaweb.gsfc.nasa.gov/
+          hapi/
+            capabilities.json
+            catalog.json
+            data/
+              A1_K0_MPA/2008/01/
+                20080103.csv{.gz}         # All parameters   
+                20080103.binary{.gz}      # All parameters       
+                20080103.Time.csv{.gz}    # Single column 
+                20080103.Time.binary{.gz}   
+                20080103.sc_pot.csv{.gz}  # Single column  
+                20080103.sc_pot.binary{.gz} 
+                ...
+              AC_AT_DEF/2009/02/
+              ...              
+            info/
+              A1_K0_MPA.json
+              AC_AT_DEF.json
+              ...
+
