@@ -46,4 +46,4 @@ Note that if `duration` is time-varying, the same method for specifying time-var
 ```
 
 ## Caching 
-HAPI_DATA is the environment variable indicating the root of the HAPI cache.  The default is using the logic of Python's tempfile module: https://stackoverflow.com/questions/847850/cross-platform-way-of-getting-temp-directory-in-python
+HAPI_DATA is the environment variable indicating the root of the HAPI cache.  The default is using the logic of Python's tempfile module: https://stackoverflow.com/questions/847850/cross-platform-way-of-getting-temp-directory-in-python. The default directory name is `hapi_data`, so a common location will be `/tmp/hapi_data`.
