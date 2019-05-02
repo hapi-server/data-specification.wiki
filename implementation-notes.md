@@ -1,7 +1,7 @@
 Notes on suggestions for
 
-* [Durations, cadence, and timeStampLocation](#Durations)
 * [Caching](#Caching)
+* [Durations, cadence, and timeStampLocation](#Durations)
 * Serving public and private datasets
 
 # Caching 
