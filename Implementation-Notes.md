@@ -4,25 +4,26 @@ Notes on suggestions for
 * [Durations, cadence, and timeStampLocation](#Durations)
 * Serving public and private datasets
 
-# Caching 
+# Caching
+
+The following is a description of a recommended directory and file schema for programs that cache HAPI data.
 
 Issues:
-* How to handle the situation when the program crashed but `.writing` file was not deleted? Create a file named `filename.writing.pid`, where `pid` is the process id of the writing program?
 * Questions: should metadata (http headers) be cached as well?  should the scientist be able to lock the cache so that updates will not occur?
 
-`HAPI_DATA` should be the environment variable indicating the HAPI cache directory. If not specified, the [logic of Python's `tempfile` module](https://stackoverflow.com/questions/847850/cross-platform-way-of-getting-temp-directory-in-python) should be used to get the system temporary directory to which `hapi_data` should be appended, e.g., `/tmp/hapi_data` will be a common default.
+* `HAPI_DATA` should be the environment variable indicating the HAPI cache directory. If not specified, the [logic of Python's `tempfile` module](https://stackoverflow.com/questions/847850/cross-platform-way-of-getting-temp-directory-in-python) should be used to get the system temporary directory to which `hapi_data` should be appended, e.g., `/tmp/hapi_data` will be a common default.
 
-While writing a file, a program should append `.writing` to the filename then move `filename.writing` to `filename` when the write is complete.
-
-Subdirectory and file names. We propose that while this is the typical form which the data take, clients should also check their cache for: `$Y/$m/$d/$H/$Y$M$DT$H$M.Time.csv` for "ultra fine" data and `$Y/$Y$m.Time.csv` for "ultra coarse" data.  The data's cadence parameter, if found, would be used to pick the form of the cache.  Data with a cadence between 1 hour and 1 second should be stored in daily files.
+* While writing a file, a program should append `.writing.pid`, where `pid` is the writing programs process id, to the filename then move `filename.writing.pid` to `filename` when the write is complete.
 
 If `cadence` is given
 
-* `cadence < PT1S` - files should contain 1 hour of data and be in subdirectory `YYYY/MM/DD/`. File names should be `YYYYMMDDTHH.VARIABLE.EXT`.
-* `PT1S <= cadence <= PT1H` - files should contain 1 day of data and be in subdirectory `YYYY/MM/`. File names should be `YYYYMMDD.VARIABLE.EXT`.
-* `cadence > PT1H` - files should contain 1 month of data of data and be in subdirectory of `YYYY/`. File names should be `YYYYMM.VARIABLE.EXT`.
+* `cadence < PT1S` - files should contain 1 hour of data and be in subdirectory `DATASET_ID/$Y/$m/$d/`. File names should be `$Y$m$dT$H.VARIABLE.EXT`.
+* `PT1S <= cadence <= PT1H` - files should contain 1 day of data and be in subdirectory `DATASET_ID/$Y/$m/`. File names should be `$Y$m$d.VARIABLE.EXT`.
+* `cadence > PT1H` - files should contain 1 month of data of data and be in a subdirectory of `DATASET_ID/$Y/`. File names should be `$Y$m.VARIABLE.EXT`.
 
-Example directory structure for `PT1S <= cadence <= PT1H`:
+* Files should contain only data for the parameter, e.g., `19991201.Time.csv` will contain a single column with just the timestamps that are common to all parameters in the dataset. The file `19991201.Parameter1.csv` would not contain timestamps.
+
+Directory structure for `PT1S <= cadence <= PT1H`:
 
 ```
 hapi_data/
