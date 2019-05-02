@@ -1,10 +1,12 @@
 Notes on suggestions for
 
-* Durations, cadence, and timeStampLocation
+* [Durations, cadence, and timeStampLocation](#Durations_Cadence_and_timeStampLocation)
 * Caching
 * Serving public and private datasets
 
-## Duration
+<a href="Durations_Cadence_and_timeStampLocation"></a>
+
+# Duration
 
 The HAPI specification allows metadata for `cadence` and `timeStampLocation` for a dataset that applies to all parameters in the dataset. The cadence is to be interpreted as the nominal time difference between records.
 
@@ -44,48 +46,3 @@ Note that if `duration` is time-varying, the same method for specifying time-var
         }
 }
 ```
-
-## Caching 
-HAPI_DATA is the environment variable indicating the HAPI cache directory. If not specified, use the logic of Python's tempfile module to get the system temporary directory (https://stackoverflow.com/questions/847850/cross-platform-way-of-getting-temp-directory-in-python) and append `hapi_data`, for example, `/tmp/hapi_data` will be a common default.
-
-While writing file, append .writing to filename then move filename.writing to filename.
-
-```
-hapi_data/
-  # http://hapi-server.org/servers/SSCWeb/hapi
-  http/
-    hapi-server.org/
-      servers/
-        SSCWeb/
-          hapi/
-            capabilities.json
-            catalog.json
-            data/
-            info/
-              
-  # https://cdaweb.gsfc.nasa.gov/hapi
-  https/
-    cdaweb.gsfc.nasa.gov/
-          hapi/
-            capabilities.json
-            catalog.json
-            data/
-              A1_K0_MPA/2008/01/
-                20080103.csv{.gz}         # All parameters   
-                20080103.binary{.gz}      # All parameters       
-                20080103.Time.csv{.gz}    # Single column 
-                20080103.Time.binary{.gz}   
-                20080103.sc_pot.csv{.gz}  # Single column  
-                20080103.sc_pot.binary{.gz} 
-                ...
-              AC_AT_DEF/2009/02/
-              ...              
-            info/
-              A1_K0_MPA.json
-              AC_AT_DEF.json
-              ...
-```
-We propose that while this is the typical form which the data take, clients should also check their cache for:
-$Y/$m/$d/$H/$Y$M$DT$H$M.Time.csv for "ultra fine" data and $Y/$Y$m.Time.csv for "ultra coarse" data.  The data's cadence parameter, if found, would be used to pick the form of the cache.  Data with a cadence between 1 hour and 1 second should be stored in daily files.
-
-Questions: should metadata (http headers) be cached as well?  should the scientist be able to lock the cache so that updates will not occur?
