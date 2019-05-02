@@ -1,13 +1,28 @@
 Notes on suggestions for
 
-* [Durations, cadence, and timeStampLocation](#Durations_Cadence_and_timeStampLocation)
+* [Durations, cadence, and timeStampLocation](#Durations)
 * [Caching](#Caching)
 * Serving public and private datasets
 
 # Caching 
-HAPI_DATA is the environment variable indicating the HAPI cache directory. If not specified, use the logic of Python's tempfile module to get the system temporary directory (https://stackoverflow.com/questions/847850/cross-platform-way-of-getting-temp-directory-in-python) and append `hapi_data`, for example, `/tmp/hapi_data` will be a common default.
 
-While writing file, append .writing to filename then move filename.writing to filename.
+Issues:
+* How to handle the situation when the program crashed but `.writing` file was not deleted? Create a file named `filename.writing.pid`, where `pid` is the process id of the writing program?
+* Questions: should metadata (http headers) be cached as well?  should the scientist be able to lock the cache so that updates will not occur?
+
+`HAPI_DATA` should be the environment variable indicating the HAPI cache directory. If not specified, the [logic of Python's `tempfile` module](https://stackoverflow.com/questions/847850/cross-platform-way-of-getting-temp-directory-in-python) should be used to get the system temporary directory to which `hapi_data` should be appended, e.g., `/tmp/hapi_data` will be a common default.
+
+While writing a file, a program should append `.writing` to the filename then move `filename.writing` to `filename` when the write is complete.
+
+Subdirectory and file names. We propose that while this is the typical form which the data take, clients should also check their cache for: `$Y/$m/$d/$H/$Y$M$DT$H$M.Time.csv` for "ultra fine" data and `$Y/$Y$m.Time.csv` for "ultra coarse" data.  The data's cadence parameter, if found, would be used to pick the form of the cache.  Data with a cadence between 1 hour and 1 second should be stored in daily files.
+
+If `cadence` is given
+
+* `cadence < PT1S` - files should contain 1 hour of data and be in subdirectory `YYYY/MM/DD/`. File names should be `YYYYMMDDTHH.VARIABLE.EXT`.
+* `PT1S <= cadence <= PT1H` - files should contain 1 day of data and be in subdirectory `YYYY/MM/`. File names should be `YYYYMMDD.VARIABLE.EXT`.
+* `cadence > PT1H` - files should contain 1 month of data of data and be in subdirectory of `YYYY/`. File names should be `YYYYMM.VARIABLE.EXT`.
+
+Example directory structure for `PT1S <= cadence <= PT1H`:
 
 ```
 hapi_data/
@@ -33,8 +48,8 @@ hapi_data/
                 20080103.csv{.gz}         # All parameters   
                 20080103.binary{.gz}      # All parameters       
                 20080103.Time.csv{.gz}    # Single column 
-                20080103.Time.binary{.gz}   
-                20080103.sc_pot.csv{.gz}  # Single column  
+                20080103.Time.binary{.gz}
+                20080103.sc_pot.csv{.gz}  # Single column 
                 20080103.sc_pot.binary{.gz} 
                 ...
               AC_AT_DEF/2009/02/
@@ -44,12 +59,8 @@ hapi_data/
               AC_AT_DEF.json
               ...
 ```
-We propose that while this is the typical form which the data take, clients should also check their cache for:
-$Y/$m/$d/$H/$Y$M$DT$H$M.Time.csv for "ultra fine" data and $Y/$Y$m.Time.csv for "ultra coarse" data.  The data's cadence parameter, if found, would be used to pick the form of the cache.  Data with a cadence between 1 hour and 1 second should be stored in daily files.
 
-Questions: should metadata (http headers) be cached as well?  should the scientist be able to lock the cache so that updates will not occur?
-
-# Duration
+# Durations
 
 The HAPI specification allows metadata for `cadence` and `timeStampLocation` for a dataset that applies to all parameters in the dataset. The cadence is to be interpreted as the nominal time difference between records.
 
