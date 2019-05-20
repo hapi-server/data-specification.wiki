@@ -1,3 +1,25 @@
+# 2019-05-20
+
+agenda:
+* discuss release notes
+* organizing efforts for the next release - which issues to work on and who
+* plan for getting servers updated to the latest spec
+* getting the word out: documentation, posters at meetings, training sessions at meetings, training videos
+* news: Python meeting tomorrow in Boulder and via telecon:   http://lasp.colorado.edu/home/pyhc-meeting/
+* Python meeting agenda: https://docs.google.com/spreadsheets/d/1npXsRis0lD_mtM94E3W0TkJfuCe0na60rzoYqH_mmhA/edit#gid=1845898482
+ 
+Focus for the future:
+* more complete example package showing people how to access typical dataset using multiple clients
+* paper describing HAPI - Bob W. to send around draft; options: JGR, Space Phys. Rev
+
+Actions:
+* Bob: send around client test suggestions
+* all test clients per Bob's directions
+* Jon: check with Nand and Doug about server status
+* Jeremy: prepare demo of Das2 dataset options management (only retrieve finest resolution, etc)
+* Jon: straw-man examples of binning, interpolation and de-spiking
+* all: bring servers up to new spec
+
 # 2019-04-22
 
 We decided to proceed with the release of 2.1.0.  The one thing left to do is update the spec to reflect the resolution of Issue #69 about how to handle a user request for parameters that are not in the same order as what is in the metadata. We are also adding an additional error code (1411 - out of order or duplicate parmeters).
