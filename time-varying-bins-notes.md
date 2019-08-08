@@ -12,6 +12,24 @@ set up time for virtual hack-a-thon for implementations (this is likely to be a 
 
 
 discussion points:
+
 5th use case:  ability to handle changing number of bins; spec really only handles fixed number of bins; need impl. note to explain how to work around this using FILL for bin ranges to indicate absence of bin (given that the max number of bins was specified initially)
+
+about option 3: a value in the data stream is replaced by a constant value in the header.
+
+This is an optimization that allows bin ranges that don't change very often to be indicated as a non-varying, time varying parameter; it has lots of implications (for caching, etc) and the re-sending of the same bin ranges might not be too bad (because of automated server-side compression), so perhaps we can deal with this one later, after talking with Jeremy on implications
+
+consider a setting that could be sent to the server to indicate wether the server should do all de-referencing; default would be to do all de-refs on server, and clients could indicate if they want a more sophisticated server could indicate in the capabilities if could take a request to leave references as is (with no dereferencing)
+
+use case 4 - this would allow linking uncertainties to their value parameters; not likely to collide with solution of 1-3, so also deal with this one later; other possible linkage - quality flags; linking these together would be beneficial so that when subsetting, the support variables would get subsetted in the same way
+
+use cases 1 and 2 are the focus; 3 is questionable; 4 is defered
+
+implementation ideas:
+use case 1: $ref mechanism in JSON is sufficient, possibly with some arrangement constraints to keep un-dereferenced JSON headers clean and/or uniform; emphasize that is is just for header substitution, not assembly of complex structures / objects with linkages, etc.
+
+use case 2: might need special syntax to capture how to associate parameter values with time-varying bin values, but we should stay close to or reuse existing $ref syntax as much as possible - don't re-invent unnecessarily!
+
+The most pressing issue is case 2, and this is not solvable with $ref techniques alone. There are implications for the client data model, that now must manage time-varying bins.
 
 
