@@ -32,4 +32,17 @@ use case 2: might need special syntax to capture how to associate parameter valu
 
 The most pressing issue is case 2, and this is not solvable with $ref techniques alone. There are implications for the client data model, that now must manage time-varying bins.
 
+Follow-up:
+=========================================================
+We will have a follow-up virtual hack-a-thon session on Thursday, August 15, from 11am to 1pm, Eastern.
+
+The focus of the hack-a-thon session will be to discuss implementation options for supporting use cases 1 and 2.
+use case 1:  create a way to re-use values in the header via some kind of reference mechanism
+use case 2:  allow for the bin centers and/or ranges to be time varying and therefore not be present in the header, but have the header indicate which parameter columns to use for determining the bin ranges and/or centers at each time step
+use case 3 was deferred. This involves allowing what Bob called "ghost parameters" that appear in the header as constants, and are assumed to be present on every row, but are not repeated in the stream since they are constant over the time range requested.  This is an optimization, and could be added later.
+use case 4 seems separate and is also deferred -- this option would allow uncertainty parameters to be explicitly linked to their value parameters
+
+The reference mechanism for use case 1 should re-use as fully as possible the $ref mechanism already possible for JSON content. Whether the HAPI spec needs to constrain this $ref capability with additional guidelines is something to be determined. Perhaps we require all values to be referenced to appear inside a "constants" block in the header just to keep the reference values from appearing in random places.
+
+Please come to the hack-a-thon with existing, preliminary proposals for what to do -- starting points for our discussion. We will explore the suggested implementations and hopefully come up with something we all can agree on moving forward.
 
