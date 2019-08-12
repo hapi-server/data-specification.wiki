@@ -1,3 +1,10 @@
+# 2019-08-12
+
+* Eric will send Bob a note to update the HAPI main web page about the IDL client in SPEDAS.
+* Time-varying bins virtual hack-a-thon is this Thursday; iron out spec changes and implications
+* upcoming meetings: AGU (PySPEDAS poster will mention HAPI, Jeremy is in Python session, Jon has 2 abstracts on HAPI),  also the IHDEA meeting in October - present time-varying bins update to ESA contingent
+
+
 # 2019-06-03
 
 agenda: Jeremy's presentation on Das2 server options
