@@ -1,6 +1,8 @@
 This wiki page is for discussion of https://github.com/hapi-server/data-specification/issues/71
 
-2019-08-08
+# 2019-08-08 Telecon Notes
+
+consider a setting that could be sent to the server to indicate whether the server should do all de-referencing; default would be to do all de-refs on server, and clients could indicate if they want a more sophisticated server could indicate in the capabilities if could take a request to leave references as is (with no dereferencing)
 
 agenda
  
@@ -34,8 +36,8 @@ use case 2: might need special syntax to capture how to associate parameter valu
 
 The most pressing issue is case 2, and this is not solvable with $ref techniques alone. There are implications for the client data model, that now must manage time-varying bins.
 
-Follow-up:
-=========================================================
+# Follow-up:
+
 We will have a follow-up virtual hack-a-thon session on Thursday, August 15, from 11am to 1pm, Eastern.
 
 The focus of the hack-a-thon session will be to discuss implementation options for supporting use cases 1 and 2.
@@ -48,3 +50,152 @@ The reference mechanism for use case 1 should re-use as fully as possible the $r
 
 Please come to the hack-a-thon with existing, preliminary proposals for what to do -- starting points for our discussion. We will explore the suggested implementations and hopefully come up with something we all can agree on moving forward.
 
+# New problem statement and proposals 
+
+There are 3 types of references:
+
+## 1. Referencing the value of another element in the header
+
+Motivation: One or more parameters have bin ranges that are identical to another parameter. Referencing can reduce the metadata size, simplify its maintenance, and reduce the "diff" size when metadata changes.
+
+Proposal:
+
+Use a constrained version of [JSON schema](https://json-schema.org/understanding-json-schema/structuring.html). JSON schema parsers will work and the constraints are such that a custom parser could also be created. If we relax the constraints so that custom parsers become difficult, JSON schema parsers can be used.
+
+Use the `$ref` notation but constrain:
+
+1. anything referenced must appear in a node called `definitions`,
+2. the `definitions` node may not contain references,
+3. do not allow referencing by `id`, and
+4. `size` may not be a reference
+5. By default, a server resolves these references unless the request includes `resolve=false`.
+
+```
+{
+    "HAPI": "3.0",
+    "status": {"code": 1200, "message": "OK"},
+    "startDate": "2016-01-01T00:00:00.000Z",
+    "stopDate": "2016-01-31T24:00:00.000Z",
+    "definitions": {
+        "spectrum_units": "particles/(sec ster cm^2 keV)",
+        "spectrum_centers": [ 15, 25, 35 ],
+        "spectrum_bins": {
+            "$id": "spectrum_bins_id", // Not allowed by constraint 3.
+            "name": "energy",
+            "units": "keV",
+            "centers": [ 15, 25, 35 ],
+            "centers": {"#ref": "#/definitions/centers"} // Not allowed by constraint 2.
+        }
+    },
+    "parameters":
+        [
+           { 
+                "name": "Time",
+                "type": "isotime",
+                "units": "UTC",
+                "fill": null,
+                "length": 24
+            },
+            {
+                "name": "proton_spectrum",
+                "type": "double",
+                "size": [16],
+                "units": {"$ref": "#/definitions/spectrum_units"},
+                "fill": "-1e31",
+                "bins":
+                        [
+                            {
+                                "name": "energy",
+                                "units": "keV",
+                                "centers": {"$ref": "#/definitions/spectrum_centers"},
+                            }
+                        ]
+            },
+            {
+                "name": "proton_spectrum2",
+                "type": "double",
+                "size": [16],
+                "units": {"$ref": "#/definitions/spectrum_units"},
+                "fill": "-1e31",
+                "fill": {"$ref": "#/parameters/proton_spectrum/fill"}, // Not allowed by constraint 1.
+                "bins": [ {"$ref": "#/definitions/spectrum_bins"} ],
+                "bins": [ {"$ref": "#spectrum_bins_id"} ] // Not allowed by constraint 3.
+            }
+        ]
+}
+```
+
+## 2. A header element references one or more columns in the data response
+
+Motivation: Bin centers and/or ranges vary with time. The HAPI 2 schema requires their values to be specified in the header. If their values change with time, one would either need to create new parameters (if they only change a few times) or specify nominal bin centers and/or ranges.
+
+Note that previously there was a fourth type of reference "a value present in one variable's definition is actually another variable in the data". I have removed this as a type of reference we need to consider because it is not independent of this (2nd) type of reference. 
+
+A related issue is how to handle the case where the number of columns (the `size`) for a parameter changes with time. That is an instrument switches between making measurements in 16 energy channels to 64 energy channels. In this case, the `size` of the variable is time-dependent. This is complicated and gets more complicated if we implement reference type 3.
+
+Proposal:
+
+Define a `$paramref` that refers to one or more columns. Use the `#/` notation to emphasize that the reference is to a parameter in this dataset (in HTML/XML, `#/` is used to refer to a location or section in the current document).
+
+Constraints
+
+1. Only certain entities may use it (`centers` and `ranges`)
+2. A `$paramref`ed parameter may not have a fill value
+3. A `$paramref`ed parameter must exist in the dataset
+
+Example:
+
+```
+{
+    "HAPI": "3.0",
+    "status": {"code": 1200, "message": "OK"},
+    "startDate": "2016-01-01T00:00:00.000Z",
+    "stopDate": "2016-01-31T24:00:00.000Z",
+    "parameters": 
+        [
+             { 
+                "name": "Time",
+                "type": "isotime",
+                "units": "UTC",
+                "fill": null,
+                "length": 24
+            },
+            {
+                "name": "proton_spectrum",
+                "type": "double",
+                "size": [16],
+                "units": "particles/(sec ster cm^2 keV)",
+                "fill": "-1e31",
+                "bins":
+                        [
+                            {
+                                "name": "energy",
+                                "units": "keV",
+                                "centers": {"$paramref": "#/proton_spectrum_centers"},
+                                "ranges": {"$paramref": "#/proton_spectrum_ranges"}
+                            }
+                        ]
+            },
+            {
+                "name": "proton_spectrum_centers",
+                "type": "double",
+                "size": [16], // Must match product of elements in #/proton_spectrum/size
+                "units": "keV", // Must match #/proton_spectrum/units
+                "fill": "-1e31" // Not allowed
+            }
+            {
+                "name": "proton_spectrum_ranges",
+                "type": "double",
+                "size": [32], // Must match 2 x (product of elements in #/proton_spectrum/size)
+                "units": "keV", // Must match #/proton_spectrum/units
+                "fill": "-1e31" // Not allowed
+            }
+        ]
+}
+```
+
+## 3. One or more columns in data response are implied by a value in the header
+
+Motivation: An instrument has bin ranges that vary with time (but rarely change) so that reference mechanism 2. must be used to provide the bin ranges. For most data requests, the columns associated with the bin ranges will be time-invariant. To reduce data volume, the header could indicate that, for the selected time range, the bin ranges are constant and so the bin columns are not provided in the data response. 
+
+This is an optimization and has many implications to consider (for referencing proposed in 2., caching, client- and server-complexity). In addition, the benefit of the optimization needs to have been shown with real datasets.
