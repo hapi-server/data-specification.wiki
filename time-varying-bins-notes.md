@@ -1,3 +1,5 @@
+This wiki page is for discussion of https://github.com/hapi-server/data-specification/issues/71
+
 2019-08-08
 
 agenda
