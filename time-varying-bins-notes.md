@@ -54,7 +54,13 @@ Please come to the hack-a-thon with existing, preliminary proposals for what to 
 
 There are 3 types of references:
 
-## 1. Referencing the value of another element in the header
+1. A header value is a reference to another element's value in the header
+2. A header value is a reference to one or more columns in the data response
+3. One or more columns in data response are implied by a value in the header
+
+As noted below in the type 2 discussion below, the previously discussed type 4. should be considered as a part of type 2 and the type 5 mentioned in the telecon notes above ("5th use case") is not independent of type 2.
+
+## 1. A header value is a reference to another element's value in the header
 
 Motivation: One or more parameters have bin ranges that are identical to another parameter. Referencing can reduce the metadata size, simplify its maintenance, and reduce the "diff" size when metadata changes.
 
@@ -125,7 +131,7 @@ Use the `$ref` notation but constrain:
 }
 ```
 
-## 2. A header element references one or more columns in the data response
+## 2. A header value is a reference to one or more columns in the data response
 
 Motivation: Bin centers and/or ranges vary with time. The HAPI 2 schema requires their values to be specified in the header. If their values change with time, one would either need to create new parameters (if they only change a few times) or specify nominal bin centers and/or ranges.
 
