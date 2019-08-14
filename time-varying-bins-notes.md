@@ -205,3 +205,14 @@ Example:
 Motivation: An instrument has bin ranges that vary with time (but rarely change) so that reference mechanism 2. must be used to provide the bin ranges. For most data requests, the columns associated with the bin ranges will be time-invariant. To reduce data volume, the header could indicate that, for the selected time range, the bin ranges are constant and so the bin columns are not provided in the data response. 
 
 This is an optimization and has many implications to consider (for referencing proposed in 2., caching, client- and server-complexity). In addition, the benefit of the optimization needs to have been shown with real datasets.
+
+= 2019-08-14 Notes from Jon and Jeremy's meeting (written by Jeremy) =
+I missed last week's meeting, so I met with Jon to go over things, and we went through Bob's document above.  This captures that meeting.
+
+Regarding (1) [https://github.com/hapi-server/data-specification/wiki/time-varying-bins-notes#1-a-header-value-is-a-reference-to-another-elements-value-in-the-header], this all looks good, but regarding (2) [https://github.com/hapi-server/data-specification/wiki/time-varying-bins-notes#2-a-header-value-is-a-reference-to-one-or-more-columns-in-the-data-response], $paramref should not be used because it confuses things with JSON macros.  We control the name space where $paramref is used, so just "paramref" (or something similar) should be used for this case.  Likewise its value need not be prefixed with #/, though I'm not sure what this refers to and there may be some reason for it.  The assertion is that the value must match the name of another parameter, so I assume this would be a semantic check.
+
+Regarding (3) [https://github.com/hapi-server/data-specification/wiki/time-varying-bins-notes#3-one-or-more-columns-in-data-response-are-implied-by-a-value-in-the-header], we spoke a bit about having a header which might be included in all responses, data with or without the header, which would indicate that constants should be used for what could be time-varying values.  This would be of non-JSON syntax so that it could follow the info part of the data response.  
+
+I proposed "maxim 1" (maybe it should be "axiom 1") that the info response is non-time-varying.  I also proposed "maxim 2" which is that the info part of the data response is a subset of the info response, for example describing just three of five parameters.
+
+
