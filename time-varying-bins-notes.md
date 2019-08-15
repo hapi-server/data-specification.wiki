@@ -148,6 +148,8 @@ print("---")
 pprint(JsonRef.replace_refs(data))
 ```
 
+`a.json`
+
 ```
 {
     "HAPI": "3.0",
