@@ -76,6 +76,8 @@ Use the `$ref` notation but constrain:
 4. `size` may not be a reference
 5. By default, a server resolves these references unless the request includes `resolve=false`.
 
+Note the following code block is not valid JSON because it includes comments and duplicate elements. A valid version is given below this code block.
+
 ```
 {
     "HAPI": "3.0",
@@ -128,6 +130,78 @@ Use the `$ref` notation but constrain:
                 "bins": [ {"$ref": "#spectrum_bins_id"} ] // Not allowed by constraint 3.
             }
         ]
+}
+```
+
+Valid JSON for testing given below. To test in Python, save as `a.json` and then use
+
+```
+from pprint import pprint
+from jsonref import JsonRef
+import json
+
+with open('a.json') as json_file:
+    data = json.load(json_file)
+
+pprint(data)
+print("---")
+pprint(JsonRef.replace_refs(data))
+```
+
+```
+{
+    "HAPI": "3.0",
+    "status": {
+        "code": 1200,
+        "message": "OK"
+    },
+    "startDate": "2016-01-01T00:00:00.000Z",
+    "stopDate": "2016-01-31T24:00:00.000Z",
+    "definitions": {
+        "spectrum_units": "particles/(sec ster cm^2 keV)",
+        "spectrum_centers": [15, 25, 35],
+        "spectrum_bins": {
+            "$id": "spectrum_bins_id",
+            "name": "energy",
+            "units": "keV",
+            "centers": [15, 25, 35]
+        }
+    },
+    "parameters": [{
+            "name": "Time",
+            "type": "isotime",
+            "units": "UTC",
+            "fill": null,
+            "length": 24
+        },
+        {
+            "name": "proton_spectrum",
+            "type": "double",
+            "size": [16],
+            "units": {
+                "$ref": "#/definitions/spectrum_units"
+            },
+            "fill": "-1e31",
+            "bins": [{
+                "name": "energy",
+                "units": "keV",
+                "centers": {
+                    "$ref": "#/definitions/spectrum_centers"
+                }
+            }]
+        },
+        {
+            "name": "proton_spectrum2",
+            "type": "double",
+            "size": [16],
+            "units": {
+                "$ref": "#/definitions/spectrum_units"
+            },
+            "bins": [{
+                "$ref": "#/definitions/spectrum_bins"
+            }]
+        }
+    ]
 }
 ```
 
