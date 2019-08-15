@@ -66,7 +66,7 @@ Motivation: One or more parameters have bin ranges that are identical to another
 
 Proposal:
 
-Use a constrained version of [JSON schema](https://json-schema.org/understanding-json-schema/structuring.html) instead of developing our own. JSON schema parsers will work. (However, the constraints are such that it would not be hard for us to write our own parser.)  If we later end up using more of the full features of JSON references, a custom parser would be harder, but since we are just using JSON syntax, we could then use regular JSON schema parsers.
+Use a constrained version of [JSON schema](https://json-schema.org/understanding-json-schema/structuring.html) instead of developing our own referencing syntax. Ordinary JSON schema parsers will work with our syntax, since our syntax is a subset of regular JSON. However, the constraints are such that it would not be hard for us to write our own parser.  Also, if we later end up using more of the complex features of JSON reference syntax, a custom parser would be harder, but since we plan to stick with standard JSON syntax, we could then use regular JSON schema parsers to handle the complex features.
 
 Use the `$ref` notation but constrain:
 
