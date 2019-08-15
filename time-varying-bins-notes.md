@@ -298,3 +298,100 @@ I proposed "maxim 1" (maybe it should be "axiom 1") that the info response is no
 In terms of allowing what Bob has called "ghost parameters" (present only in the header and having a constant value, so not present in the stream, since they would just be repeated each time), I agree with Jeremy's "axiom 1" that the full info header should really be a fixed entity that does not change with time.  So if we want to completely disconnect the header references mechanism (and indeed the entire header) from any attempt to optimize the stream (by not sending values that are constant), this means that any "ghost parameter" mechanism would be only a property of the data stream. In other words, the data stream istelf would need to have some kind of leading directive indicating the presence (and column position and value) of a non-time-varying parameter. This greatly simplifies many issues. It would be an optional server capability (can this server compress the stream by not repeating columns that are constant over time), it keeps the info header as fixed for a dataset, and if data is requested without the header, all info needed to interpret that data is still present (since it's embedded as directives at the start of the data stream).  Jeremy suggests that we not use JSON syntax for these directives, but the main requirement I think is that they be separate from (and certainly after) any info header that may be present with the data.
 
 This is a lot of discussion for a feature for which we are deferring implementation.
+
+
+
+
+# 2019-08-15 Notes from discuss-a-thon
+
+all refs must be within a "definitions" block
+(otherwise a generic reference might be to a part of the header that is not present when a subset of parameters is requested)
+
+
+by default, servers do the dereferencing
+resolve_references=true  (this is compatible with previous versions of HAPI that did not have refs in headers)
+
+To get the more complex info header that contains references:
+resolve_references=false
+
+
+
+Presence and content of "definitions"
+1. if everything is already derferenced, do not include the "definitions" block
+2. the definitions block should only contain references to entities that are used in the info request for all parameters. If a subset of parameters is requested, the definitions block can still contain the full set of definitions, although servers are allowed to reduce the definitions block to the minimum items needed for fulfilling all references.
+This implies that there are no user-defined entities allowed in the definitions block
+3. most items in the header can be replaced with references, except for "size" and "name."
+
+
+
+
+
+Case 2.
+
+constraints:
+1. only for being used centers and ranges
+2. The centers and ranges pointed to by a parameter references can contain FILL to indicate absence of a bin at a given time step
+3. paramater references must point to a parameter existing within the same dataset
+
+Note: the size for the "ranges" must be [2,N] where N is the size of bins in the given dimension.
+
+
+Do we want nominal values that can be static in the header?
+Risk of misuse of is high if defaults are present.
+One option (to consider for the future):  allow on any parameter
+
+
+```
+ {
+                "name": "proton_spectrum",
+                "type": "double",
+                "size": [16,3],
+                "units": "particles/(sec ster cm^2 keV)",
+                "fill": "-1e31",
+                "bins":
+                        [
+                            {
+                                "name": "energy",
+                                "units": "keV",
+                                "centers": "proton_d1_energy_centers",
+                                "ranges": "proton_d1_energy_ranges"
+                            },
+                            {
+                                "name": "PA",
+                                "units": "degrees",
+                                "centers": "proton_d2_pitchangle_centers",
+                                "ranges": "proton_d2_pitchangle_ranges"
+                            }
+                        ]
+            },
+            {
+                "name": "proton_d1_energy_centers",
+                "type": "double",
+                "size": [16], // Must match product of elements in #/proton_spectrum/size
+                "units": "keV", // Must match #/proton_spectrum/units
+                "fill": "-1e31" // Not allowed
+            }
+            {
+                "name": "proton_d1_energy_ranges",
+                "type": "double",
+                "size": [2,16], // Must match 2 x (product of elements in #/proton_spectrum/size)
+                "units": "keV", // Must match #/proton_spectrum/units
+                "fill": "-1e31" // Not allowed
+            }
+
+            {
+                "name": "proton_d2_pitchangle_centers",
+                "type": "double",
+                "size": [3], // Must match product of elements in #/proton_spectrum/size
+                "units": "degrees", // Must match #/proton_spectrum/units
+                "fill": "-1e31" // Not allowed
+            }
+            {
+                "name": "proton_d1_pitchangle_ranges",
+                "type": "double",
+                "size": [2,3], // Must match 2 x (product of elements in #/proton_spectrum/size)
+                "units": "degrees", // Must match #/proton_spectrum/units
+                "fill": "-1e31" // Not allowed
+            }
+```
+
