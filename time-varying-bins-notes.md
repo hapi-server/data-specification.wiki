@@ -66,7 +66,7 @@ Motivation: One or more parameters have bin ranges that are identical to another
 
 Proposal:
 
-Use a constrained version of [JSON schema](https://json-schema.org/understanding-json-schema/structuring.html). JSON schema parsers will work and the constraints are such that a custom parser could also be created. If we relax the constraints so that custom parsers become difficult, JSON schema parsers can be used.
+Use a constrained version of [JSON schema](https://json-schema.org/understanding-json-schema/structuring.html) instead of developing our own. JSON schema parsers will work. (However, the constraints are such that it would not be hard for us to write our own parser.)  If we later end up using more of the full features of JSON references, a custom parser would be harder, but since we are just using JSON syntax, we could then use regular JSON schema parsers.
 
 Use the `$ref` notation but constrain:
 
@@ -92,7 +92,7 @@ Note the following code block is not valid JSON because it includes comments and
             "name": "energy",
             "units": "keV",
             "centers": [ 15, 25, 35 ],
-            "centers": {"#ref": "#/definitions/centers"} // Not allowed by constraint 2.
+            "centers": {"$ref": "#/definitions/centers"} // Not allowed by constraint 2.
         }
     },
     "parameters":
