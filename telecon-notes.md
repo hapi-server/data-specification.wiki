@@ -1,3 +1,9 @@
+# 2019-09-09
+
+This call was to give a quick status update from the sub-group working on references and time-varying parameters.  A few suggestions were logged in Ticket 82.
+
+Aaron also commented about maintaining a focus on implementations, and having something ready for people who want to implement a HAPI server but want to just drop is a pre-existing, generic server that can districtue their data using HAPI. We also talked about future connections to NSF efforts, such as we hope to bolster using the SuperMAG effort that is underway. Madrigal would also be a useful connection to make.
+
 # 2019-08-12
 
 * Eric will send Bob a note to update the HAPI main web page about the IDL client in SPEDAS.
