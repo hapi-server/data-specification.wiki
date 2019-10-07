@@ -1,3 +1,18 @@
+# 2019-10-07
+
+
+1. The two new features (time-varying bins and references in the info header) have both been tried on live demo servers, and seem to be working well.  See Ticket #83.  These are ready to be written up in version 3 of the spec.
+1. units - For HAPI 3.0, we would also like to add an optional "unitsSchema" as an optional Dataset Attribute. This would allow data providers to specify what convention is to be used for interpreting the units strings in the metadata (i.e., info header).  As mentioned in Ticket #81, which is about this topic, conventions like UDUNITS2 are suitable for this, and they satisfy case 1 and case 2 that are described in Ticket #83. There needs to also be a way to specify which version of the schema is in play, and we decided to start with a rough version identifier, such as "udunits2" rather than being very specific like "udunits2.2.26" since that would be harder for clients to manage when there are minor version changes. The other example are the units from AstroPy, which are apparently part of the core AstroPy package, which is now at version 3.2.1 so that using AstroPy-comnpliant units in HAPI metadata could be indicated using a "unitsSchema" of "astropy3".  Rather than force people to choose a units schema from a list, we will describe the ones commonly in use and provide recommendations for how to come up with the appropriate schema name.  If clients do not recognize the unitsSchema, they will just ignore it. Note that each dataset specifies it's own unitsSchema (but not individual parameters).
+1. other news:  WHPI (Whole Heliosphere and Planetary Interactions, see https://whpi.hao.ucar.edu) is attempting to make plasma data from all relevant Heliophysics missions and models accessible. There's a meeting next September and ideas are floating around now to help make this happen. HAO has money to work on this. This would be a great chance to point out that HAPI was designed exactly for this problem, and try to get some traction with and support from this group.
+1. other news: Cluster data is going to be mirrored at CDAWeb, where the default option is to present it in it's converted CDF form (ISTP-compliant) and serve it via the usual CDAWeb conventions, including HAPI.
+1. upcoming meetings:
+   1. Aaron headed to Big Data meeting for NAS - he is looking for ideas and slides
+   1. IHDEA - Jon to will present the latest updates to HAPI
+   1. PyHC meeting; Aaron and Jon to attend; Bobby attending remotely and has ideas ha wants advanced
+   1. AGU - relevant sessions are Monday (IN11E - Tools and Databases in Solar and Planetary Big Data) and Thursday (SH41C - Python for Solar and Space Physics)
+
+
+
 # 2019-09-09
 
 This call was to give a quick status update from the sub-group working on references and time-varying parameters.  A few suggestions were logged in Ticket 82.
