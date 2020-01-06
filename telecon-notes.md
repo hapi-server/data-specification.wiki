@@ -1,3 +1,30 @@
+# 2020-01-06
+
+1. Discussion about CDAWeb server's approach to ordering of parameters in the request; can CDAWeb be 2.1 compliant? Nand to consider this soon.
+1. In looking at CHANGELOG:
+need to clarify changes in CHANGELOG: add numbers; categorize as to effect on servers
+1. AGU updates: Amazon lambdas could be useful
+
+Plans for this year:
+1.  get spec ready for 3.0 release; Jon to come up with a reading list for the "what to put in 3.0" discussion on Jan 27
+1. check up on PDS server - Jon to visit UCLA in January - Jeremy participating via telecon?
+1. Python client - spruce up docs and packaging; make sure other libraries use this as lower layer elements
+1. training for scientists - tutorials at meetings; tutorial telecon captured as video and crib sheets - borrow this technique form Eric Grimes (Jon to ask for assistance)!
+1. status and continuity of LASP server
+1. paper out on the 3.0 spec; Bob has an early draft he will send around
+
+Discussion about data and DOIs; CDAWeb will acquire DOIs via SPASE; can retrieve data now using DOI or CDAWeb ID or SPASE ID; waiting for missions to coordinate DOI assignment; should HAPI offer a more generic data query capability for other IDs?
+Question about versioning and provenance? HAPI will use this standard when it comes avaialble.
+
+Next meeting: Jan 27 to decide about issues to include for HAPI 3.0
+
+
+
+
+
+
+
+
 # 2019-10-21
 
 
