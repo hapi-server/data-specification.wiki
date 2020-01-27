@@ -5,6 +5,33 @@ meeting agenda
 1. going through outstanding issues identified by Bob: PDF problem, nulls in bin ranges, null in labels
 1. next meeting: Feb. 10
 
+Notes: for UCLA HAPI server: what about using VOTable tools already used; leverage Eric on different floor! also some PDS3 to CDF tools at CDAWeb! Jeremy to work with In Sook - possibly loop Jon in for a few discussions
+
+MAVEN SWEA (Solar Wind Electro Analyzer) data is in CDAWeb too; the elevations vary for the first 8 energies only, and then are fixed for the remaining 56 energies; HAPI could capture these elevations as a separate variable in the header;
+
+Action: Jon to find out how the team views this data; PI at LASP is listed in metadata
+
+Action: explore how image pixel references could also be captured using these bins
+
+Action: remake HAPI 2.1.0 PDF and see if it fixed the Github renderer; ask around - is this broken?
+
+Action: add phrase about bins content that having both centers and ranges is also OK.
+
+Action: need more bins examples since this is one of the most complex parts of the spec
+
+Action: Bob to write up description about allowing a null ranges if there are bins with centers but no ranges (for just some bins - if there are no ranges then just don't have a ranges object); Jon will review the writeup
+
+Action: for integral channels, explain that you still need to put a (very high, but just high enough) bin boundary
+
+Action: add-write-up for time-varying bins and for header references
+
+Action: Jeremy to meet with In Sook Moon at UCLA to help along the HAPI effort there; see above too
+
+Action: fix time string length for datashop Cassini MAG dataset (Bob noticed this)
+
+Action: Doodle poll on new meeting time (and alternate meeting week of Feb 10)
+
+
 # 2020-01-06
 
 1. Discussion about CDAWeb server's approach to ordering of parameters in the request; can CDAWeb be 2.1 compliant? Nand to consider this soon.
