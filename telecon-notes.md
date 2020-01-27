@@ -1,3 +1,10 @@
+# 2020-01-27
+
+meeting agenda
+1. brief report on Jon's UCLA visit - I will tag-up with In Sook a few more times via phone call over the next few months; she had some fairly complex data and had some issues fitting it into HAPI; the PDS group there needs help converting PDS3 data into CDF
+1. going through outstanding issues identified by Bob: PDF problem, nulls in bin ranges, null in labels
+1. next meeting: Feb. 10
+
 # 2020-01-06
 
 1. Discussion about CDAWeb server's approach to ordering of parameters in the request; can CDAWeb be 2.1 compliant? Nand to consider this soon.
