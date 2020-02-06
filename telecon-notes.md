@@ -3,7 +3,7 @@
 meeting agenda
 1. brief report on Jon's UCLA visit - I will tag-up with In Sook a few more times via phone call over the next few months; she had some fairly complex data and had some issues fitting it into HAPI; the PDS group there needs help converting PDS3 data into CDF
 1. going through outstanding issues identified by Bob: PDF problem, nulls in bin ranges, null in labels
-1. next meeting: Feb. 10
+1. next telecon meeting: Feb. 12, 1pm
 
 Notes: for UCLA HAPI server: what about using VOTable tools already used; leverage Eric on different floor! also some PDS3 to CDF tools at CDAWeb! Jeremy to work with In Sook - possibly loop Jon in for a few discussions
 
