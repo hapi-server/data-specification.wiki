@@ -1,3 +1,86 @@
+# 2020-02-12
+1. in 2.1.0, need an update now about labels and units so the verifier can be updated
+1. we need a 2.1.0 official release (at the right time point - to allow proper differencing)
+1. changelog entries need to link to individual commits or diffs
+1. examples need to be added to clarify units and labels:
+
+```
+The spec doesn't describe very well what to do for the label (or for the units) of multi-dimensional arrays.
+ 
+For a 1-D array, it seems clear enough: the label (or units) can be a scalar (that applies to all elements
+in the array) or an array of values with one string per data element  (and the length must match the size
+of the 1-D array).
+"name": "Hplus_velocity",
+"description": "velocity vector for H+ plasma",
+"type" :"double",
+"size": [3],
+"label": "plasma_velocity"
+"units" :"km/s"
+ 
+ 
+ 
+For a two-dimensional (or higher) array, we should allow for the units and the label to be a scalar that
+can then apply to the entire multi-dimensional object:
+"name": "velocities",
+"description": "two velocity vectors for different plasma species",
+"type" :"double",
+"size": [2,3],
+"label": "plasma_velocity"
+"units" :"km/s"
+ 
+The idea of having an array parameter is that all these elements have a strong "sameness" about them,
+so expecting the units to be the same is reasonable.
+Note: for an array of two vector velocities, the size should be [2,3] instead of [3,2] since the
+fastest changing index is at the end of the array.
+Note that the ordering is not ambiguous for things like a [2,2] because the spec indicates that the
+later size elements are the fastest changing.
+See this:
+```
+https://github.com/hapi-server/data-specification/blob/master/hapi-2.1.0/HAPI-data-access-spec-2.1.0.md#the-size-attribute
+```
+ 
+ 
+ 
+You could also give a label for each dimension:
+"name": "velocities",
+"description": "two velocity vectors measured from different look directions",
+"type" :"double",
+"size": [2,3],
+"label": [ ["species index"], ["vector component"]],
+"units" :"km/s"
+ 
+Each label in this case applies to the entire dimension.
+But the values still all have the same units.  It's hard to think of a case where the units would be
+different - otherwise, why is it an array?
+ 
+You could also label each vector component:
+"name": "velocities",
+"description": "two velocity vectors measured from different look directions",
+"type" :"double",
+"size": [2,3],
+"label": [["species index"], ["Vx", "Vy", "Vz"] ],
+"units" :"km/s"
+ 
+Or, you might want to label everything:
+"name": "velocities",
+"description": "two velocity vectors measured from different look directions",
+"type" :"double",
+"size": [2,3],
+"label": [["H+ velocity ", "O+ velocity"], ["Vx", "Vy", "Vz"] ],
+"units" :"km/s"
+
+
+The units behave in a similar way, in that a scalar unit string is broadcast to all elements in its dimension,
+but an array of string values are applied to each element in the array. One use cse for this would be for
+vectors specified as R, theta, phi values.
+add example with different units (R, theta, phi, for example)
+```
+
+
+
+
+
+
 # 2020-01-27
 
 meeting agenda
