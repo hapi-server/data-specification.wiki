@@ -1,3 +1,7 @@
+# 2020-03-02
+1. Jeremy has been working with In-Sook with the UCLA server.
+1. Bob Weigel has been working to have the verifier check on version numbers.
+
 # 2020-02-12
 1. in 2.1.0, need an update now about labels and units so the verifier can be updated
 1. we need a 2.1.0 official release (at the right time point - to allow proper differencing)
