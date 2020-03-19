@@ -1,6 +1,9 @@
 # next meeting
 1. "Time Series Data" vs "Time Ordered Data".  Shing says that Time Series Data implies F(T) where F is an array of scalars.
 
+# 2020-03-16
+1. meeting was planned but was cancelled.
+
 # 2020-03-02
 1. Jeremy has been working with In-Sook with the UCLA server.
 1. Bob Weigel has been working to have the verifier check on version numbers.
