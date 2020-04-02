@@ -2,7 +2,7 @@
 1. "Time Series Data" vs "Time Ordered Data".  Shing says that Time Series Data implies F(T) where F is an array of scalars.
 
 # 2020-03-23
-1. Chris from LASP presented their HAPI server, and plans for the next version.
+1. Chris L from LASP presented their HAPI server, and plans for the next version.
 
 # 2020-03-16
 1. meeting was planned but was cancelled.
