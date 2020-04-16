@@ -1,5 +1,5 @@
 # 2020-04-13
-1. I'm starting a Java client, mostly coded and looking for people I could work with.
+1. Jeremy is starting a Java client, mostly coded and looking for people he could work with.
 2. talked a bit about client identities, to support Super Mag server Bob Weigel is working on.
 
 # next meeting
