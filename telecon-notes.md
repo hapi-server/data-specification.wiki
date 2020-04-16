@@ -1,3 +1,7 @@
+# 2020-04-13
+1. I'm starting a Java client, mostly coded and looking for people I could work with.
+2. talked a bit about client identities, to support Super Mag server Bob Weigel is working on.
+
 # next meeting
 1. "Time Series Data" vs "Time Ordered Data".  Shing says that Time Series Data implies F(T) where F is an array of scalars.
 
