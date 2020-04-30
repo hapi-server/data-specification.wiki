@@ -1,3 +1,7 @@
+# 2020-04-27
+1. Looked over issues.
+1. Jeremy will present Java client next time.
+
 # 2020-04-13
 1. Jeremy is starting a Java client, mostly coded and looking for people he could work with.
 2. talked a bit about client identities, to support Super Mag server Bob Weigel is working on.
