@@ -1,5 +1,6 @@
 # 2020-04-27
 1. Looked over issues.
+1. Jon will present at the Python meeting on Wednesday.
 1. Jeremy will present Java client next time.
 
 # 2020-04-13
