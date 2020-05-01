@@ -1,7 +1,9 @@
 # 2020-04-27
-1. Looked over issues.
+1. Looked over issues
+1. talked briefly about availability info; some tickets related to this already
 1. Jon will present at the Python meeting on Wednesday.
-1. Jeremy will present Java client next time.
+1. Jeremy will present Java client next time: May 11
+1. presentation / discussion of SuperMAG HAPI interface targeted for June 1.
 
 # 2020-04-13
 1. Jeremy is starting a Java client, mostly coded and looking for people he could work with.
