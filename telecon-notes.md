@@ -1,3 +1,7 @@
+# 2020-05-11
+1. walk-through of Jeremy's stand-alone Java client (no dependency on Autoplot); currently offers low level access to an iterator of records as they stream in; server oriented methods are static methods; very low level options expose the JSON content of the response; higher level methods allow conceptual access that isolates you from the actual JSON content (which also insulates users from potential changes in the JSON)
+2. discussion of issue #77 on some naming changes to remove a few quirks - see the issue for details
+
 # 2020-04-27
 1. Looked over issues
 1. talked briefly about availability info; some tickets related to this already
