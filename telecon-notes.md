@@ -1,3 +1,23 @@
+# 2020-06-22
+Today's call was a review of tasks needed to focus on pushing HAPI forward. Here is what we came up with, in order of importance.
+1. finish spec updates
+1. get SuperMAG HAPI server up and running
+1. get PDS HAPI server up and running
+1. finish and publish Bob's paper on HAPI - the spec and it's uses, showing wide adoption in Heliophysics and also at the PDS/PPI node
+1. status dashboard for existing servers
+1. integration with SpacePy
+1. continued and even more coordination with PyHC projects
+
+For the next few months, we will try month telecons of 30 minutes to keep momentum going. The link to these notes will be included in the weekly telecon notice.
+
+Action items from today:
+1. Bob to email Rob about SuperMAG (done)
+1. Bob to send link to paper (done)
+1. Jeremy to contact InSook
+1. Jon - get busy with those spec updates!
+
+
+
 # 2020-05-11
 1. walk-through of Jeremy's stand-alone Java client (no dependency on Autoplot); currently offers low level access to an iterator of records as they stream in; server oriented methods are static methods; very low level options expose the JSON content of the response; higher level methods allow conceptual access that isolates you from the actual JSON content (which also insulates users from potential changes in the JSON)
 2. discussion of [issue:77](//github.com/hapi-server/data-specification/issues/77) on some naming changes to remove a few quirks - see the issue for details
