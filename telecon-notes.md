@@ -1,3 +1,13 @@
+# 2020-06-29
+
+Actions
+1. read Bob's draft paper - see his email dated 2020-06-22
+https://docs.google.com/document/d/1CyA_rFHv8nEMZLjCCexaVl7g5B3xYQ-vI10t2ZtbJlg/edit
+1. see previous action items
+1. optional: read the recent SunPy paper: https://iopscience.iop.org/article/10.3847/1538-4357/ab4f7a
+1. side issue: move URI template wiki and effort to spearate GitHub project; make more useful by implementing in more languages -- translate JavaCC file to antlr, then to other languages? Summer of Code Project? find JAvaCC code for URI template parsing (Jon)
+
+
 # 2020-06-22
 Today's call was a review of tasks needed to focus on pushing HAPI forward. Here is what we came up with, in order of importance.
 1. finish spec updates
