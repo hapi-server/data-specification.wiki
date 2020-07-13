@@ -1,4 +1,22 @@
 # 2020-06-29
+Agenda:
+1. release discussion: 3 issues (small, clarifications) to go into 2.1.1; then stamp this out; then copy to hapi-dev to begin work for 3.0; make sure there are no version 3.0 issues contaminating the 2.1.1. release.
+1. ISWAT cluster sub team? https://www.iswat-cospar.org/ General agreement to join. Sepearate paper for COSPAR meeting (different than Bob's current draft); include Batiste Cecconi, and Arnaud Masson
+1. HAPI web site improvements needed   http://hapi-server.org/
+    * Other examples:
+    * https://sunpy.org/
+    * https://hpde.gsfc.nasa.gov/
+1. paper: journal is for Space Weather (SPASE is in here), or maybe Space Science Reviews? (same as SPEDAS paper)
+1. Heliophysics 2050 workshop - looking for white papers; need one for Data Environment:
+    * papers due in September 2020
+    * https://solarnews.nso.edu/heliophysics-2050-workshop-new-date-and-call-for-white-papers
+1. around the room - action item updates; new servers:
+    * Arnaud asking for time to meet for ESAC server; Bob's generic server an option
+    * no news from InSook; PPI node needs more support or other project leadership
+
+Remember to do for 2.1.1 release: add leading comments about key clarifications.
+
+# 2020-06-29
 
 Actions
 1. read Bob's draft paper - see his email dated 2020-06-22
