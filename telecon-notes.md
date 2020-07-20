@@ -13,7 +13,11 @@ Agenda
 1. Helio HackWeek - maybe a short presentation about uniform data access to participants?
    * Aug 25-27
    * https://heliohackweek.github.io/
-1. ISWAT sign up - still needs doing
+1. ISWAT sign up - still needs doing:  https://www.iswat-cospar.org
+1. Bob - updating the IDL client - needs installation instructions to be added by Scott; also making https://hapi-server.github.io/ more user friendly; better landing page for list of active servers; schema for server list; Bob to report / demo next week.
+
+
+
 
 # 2020-07-13
 Agenda:
