@@ -13,7 +13,7 @@ Agenda
 1. Helio HackWeek - maybe a short presentation about uniform data access to participants?
    * Aug 25-27
    * https://heliohackweek.github.io/
-
+1. ISWAT sign up - still needs doing
 
 # 2020-07-13
 Agenda:
