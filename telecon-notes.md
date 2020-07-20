@@ -1,4 +1,18 @@
-# 2020-06-29
+# 2020-07-20
+Agenda
+1. release 2.1.1 is pretty much ready to go; procedural questions:
+   * retain a running changelog versus just changes for most recent version (maybe each major release has running changelog);
+   * the use of pull request mechanism works as long as people work on the same branch for modifications; that
+   * need to copy in the contents to the 2.1.1 directory
+1. decide which changes are key for resolving and including in 3.0; see this list: https://github.com/hapi-server/data-specification/milestone/4
+1. meeting this Wednesday 9-11:30am noon with ESAC about HAPI server 
+1. GEM meeting this week
+1. AGU abstracts due July 29; https://agu.confex.com/agu/fm20/prelim.cgi/Home/0 ; some interesting sessions:
+   * PyHC session: https://agu.confex.com/agu/fm20/prelim.cgi/Session/102187
+   * Tools, analytics, etc for Solar and Planetary: https://agu.confex.com/agu/fm20/prelim.cgi/Session/101191
+
+
+# 2020-07-13
 Agenda:
 1. release discussion: 3 issues (small, clarifications) to go into 2.1.1; then stamp this out; then copy to hapi-dev to begin work for 3.0; make sure there are no version 3.0 issues contaminating the 2.1.1. release.
 1. ISWAT cluster sub team? https://www.iswat-cospar.org/ General agreement to join. Sepearate paper for COSPAR meeting (different than Bob's current draft); include Batiste Cecconi, and Arnaud Masson
