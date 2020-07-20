@@ -10,6 +10,9 @@ Agenda
 1. AGU abstracts due July 29; https://agu.confex.com/agu/fm20/prelim.cgi/Home/0 ; some interesting sessions:
    * PyHC session: https://agu.confex.com/agu/fm20/prelim.cgi/Session/102187
    * Tools, analytics, etc for Solar and Planetary: https://agu.confex.com/agu/fm20/prelim.cgi/Session/101191
+1. Helio HackWeek - maybe a short presentation about uniform data access to participants?
+   * Aug 25-27
+   * https://heliohackweek.github.io/
 
 
 # 2020-07-13
