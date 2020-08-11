@@ -10,4 +10,6 @@ Discussion topics that are more broad or longer lived than [issues](https://gith
 
 [[Extension Requests and Ideas|extension-notes]]
 
+[[Cache Specification|cache-specification]]
+
 [[Time-Varying Bins Telecon|time-varying-bins-notes]]
