@@ -1,3 +1,5 @@
+Some code that implements this is located in https://github.com/hapi-server/cache-tools
+
 Issues:
 * Should metadata (http headers) be cached as well?
 * Should the scientist be able to lock the cache so that updates will not occur?
