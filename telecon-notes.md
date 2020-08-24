@@ -1,3 +1,10 @@
+# 2020-08-24
+1. closed issue #95 (should stop=None be interpreted by server to be the stopDate for the dataset?) since this can be handled in client code
+1. action item for all: comment on issue 97 about time error code clarification
+1. Bob presented the case for more complete info about each HAPI server (all.txt is very plain right now). We need a schema for the server list, and it would also be great to have an endpoint whereby servers can emit their own info (presumably using the same schema element). Bob has already created issue #94, and he will use that to come up with a schema for server details.
+1. Bob to update web page on the HAPI main page - hopefully he can talk about recent hapi-server.org web page updates next week
+1. Jeremy gave demo of Sparkline (https://en.wikipedia.org/wiki/Sparkline) capability he has added to his Autoplot-based HAPI server, which can be added to other servers if they want a quick visualization capability
+
 # 2020-07-20
 Agenda
 1. release 2.1.1 is pretty much ready to go; procedural questions:
