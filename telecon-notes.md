@@ -1,3 +1,9 @@
+# 2020-08-31
+1. opened new issues #98 regarding how a server can indicate the ability to handle parallel requests from the same client; note that sometimes, it's hard to tell how many requests are from a single client if you have multiple servers behind a load balancer
+1. AMDA server is using HAPI now based on Bob's node-js front end; no public API could be found yet at AMDA (ask about this!); a new versin of the node-js server is about to be released; the AMDA folks asked about  "HAPI inside" label or logo. Several will look into this (the PyHC group has a logo design process underway). Several responded to Genot's questions.
+1. need to finalize and close issue about HAPI error codes for time ranges
+1. no meeting next week
+
 # 2020-08-24
 1. closed issue #95 (should stop=None be interpreted by server to be the stopDate for the dataset?) since this can be handled in client code
 1. action item for all: comment on issue 97 about time error code clarification
