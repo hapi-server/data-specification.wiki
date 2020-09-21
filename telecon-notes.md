@@ -1,3 +1,13 @@
+# 2020-09-21
+1. for Issue 94 (server info page), we decided to use the example.com/hapi/about endpoint, and added a ```publisherCitation``` optional element. This is ready to go into the spec. Additional items which are more dynamic belong on a different endpoint, discussion of which belongs in another issue.
+1. broken links now fixed on hapi-server.github.io
+1. updates from Bob: generic HAPI server being updated to work on a Windows server. Supported operating systems for this generic server are: Unix, Mac, Windows, Raspberry Pi, Docker
+1. HAPI client being upgraded to chunk up requests for longer time ranges; discussion of caching, which is linked to this capability due to need to
+
+Action: Bob will update spec with new "about" endpoint; others will review his pull request and can make suggestions
+Action: Jon to incorporate time-varying changes into spec (different pull request) ahead of IHDEA meeting in October
+
+
 # 2020-08-31
 1. opened new issues #98 regarding how a server can indicate the ability to handle parallel requests from the same client; note that sometimes, it's hard to tell how many requests are from a single client if you have multiple servers behind a load balancer
 1. AMDA server is using HAPI now based on Bob's node-js front end; no public API could be found yet at AMDA (ask about this!); a new versin of the node-js server is about to be released; the AMDA folks asked about  "HAPI inside" label or logo. Several will look into this (the PyHC group has a logo design process underway). Several responded to Genot's questions.
