@@ -1,3 +1,18 @@
+# 2020-10-05
+
+1. Jon gave summary of meeting with Beatriz Martinez at EASC; HAPI server coming for Cluster Science Archive (CSA), but they are re-doing the server and will be done in January - no changes to metadata schema, so Bob and Jeremy will look at their metadata to see how it maps to SPASE; they are interested in using Bob's server initially as a living (actually used) example and then create their own implementation eventually; they were interested in any Java components we might be able to offer to help
+1. discussion about how best to incorporate HAPI info in the AccessURL of a SPASE record. The info response is not the right thing, since that is very computer-centric, so the current thought is to use the top level URL for the HAPI serer and then reference the dataset ID in the ProductKey element of AccessURL.
+1. Nand asked us if we were really making a difference and suggested it is time to zoom out and ask larger questions about impact and relevance.  We need to push adoption more by getting totorials / quick starts out there. We need to finish the HAPI paper.
+1. IHDEA meeting is 19-22 Oct; agenda still being formed - people need to submit talks now since that's how the agenda will be formed; see this link: https://indico.obspm.fr/event/427/
+
+Actions:
+1. Bob to review CDA metadata with Jeremy ahead of Dec 2 meeting with Beatriz
+1. Jon to look at adding quick start link to HAPI server home page
+1. Jon to look through SPASE records to see which ones would need HAPI access info
+1. Jon to add HAPI access info to agenda of next SPASE meeting (likely to be on Thursday Oct 15)
+1. all: submit your IHDEA talk now
+
+
 # 2020-09-21
 1. for Issue 94 (server info page), we decided to use the example.com/hapi/about endpoint, and added a ```publisherCitation``` optional element. This is ready to go into the spec. Additional items which are more dynamic belong on a different endpoint, discussion of which belongs in another issue.
 1. broken links now fixed on hapi-server.github.io
