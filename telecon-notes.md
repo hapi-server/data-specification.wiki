@@ -1,3 +1,10 @@
+# 2020-10-19
+1. How to describe access to a dataset via HAPI in SPASE via the `<AccessURL>` element?
+
+There was a lot of discussion about this - our solution that we proposed last time much more than I anticipated. SPASE is not clear about the intent about `<AccessURL>` so we debated about responding using HTML versus JSON.
+
+Two tickets are opened after the discussion: 101 (use HTML) and 102 (add links to make HAPI more truly REST-ful)
+
 # 2020-10-05
 
 1. Jon gave summary of meeting with Beatriz Martinez at EASC; HAPI server coming for Cluster Science Archive (CSA), but they are re-doing the server and will be done in January - no changes to metadata schema, so Bob and Jeremy will look at their metadata to see how it maps to SPASE; they are interested in using Bob's server initially as a living (actually used) example and then create their own implementation eventually; they were interested in any Java components we might be able to offer to help
