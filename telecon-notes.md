@@ -1,3 +1,15 @@
+# 2020-11-09
+
+went through all issues to categories by milestone (3.0 or 3.0+)
+
+Action items:
+1. Jon to review pull request for issue #94
+1. Jon to check with Eric on MMS units status 
+1. change units pull request to only have units specs with good online info
+1. Bob to write up spec changes for keyword normalization
+1. all to read related issues #82 #83 and #87 for discussion next week
+
+
 # 2020-10-19
 1. How to describe access to a dataset via HAPI in SPASE via the `<AccessURL>` element?
 
