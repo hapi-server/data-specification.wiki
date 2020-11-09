@@ -8,6 +8,7 @@ Action items:
 1. change units pull request to only have units specs with good online info
 1. Bob to write up spec changes for keyword normalization
 1. all to read related issues #82 #83 and #87 for discussion next week
+1. Jon to ask Jeremy about starting server extensions working group
 
 
 # 2020-10-19
