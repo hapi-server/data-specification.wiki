@@ -1,3 +1,39 @@
+# 2020-11-30
+
+Discussion
+1. ok to close issue #107 (it's attached to the 3.0 release); create new ticket for longer term web site updates
+1. wording discussion for issue #77 on keyword normalization: best to use the latest language in the spec, but include the older style keywords to indicate that they are deprecated; have a block at the start of the 3.0 spec indicating the big changes
+1. how to improve landing pages so that people who don't know anything about HAPI can get started.
+1. COSPAR drafts / updates due Dec 7.
+
+Landing page improvement ideas:
+
+a. better hapi-server.org page
+(The content at hapi-server.org comes form the README.md checked in to the project associated with hapi-server.github.io.
+The actual server is at Amazon, but the landing page gets pulled / reserved from github.
+
+b. improve the user interface of the HAPI Server Explorer" (or whatever Bob wants to call it), running at hapi-server.org/servers
+Ideas: add verb to dropdown menus; add intro paragraph; include name (HAPI Server Explorer, or equivalent)at top of page; create a set of slides to explain the usage, or maybe a video (use Camtasia for making videos, or maybe OBS);
+
+At the Heliophysics Data Portal, maybe have two links for a HAPI-accessible data set: use HAPI data, info about how to HAPI.
+Aaron emphasized the need to let people know that this service is available and how to use it.
+
+
+
+Action items
+
+1. Jon - close issue #107 about (after changing link to hapi-server.org)
+1. Jon - create new ticket for better hapi-server.org intro site - a "Getting Started" page for brand new HAPI users.
+1. Jon - look into updates for the hapi-server.org main page
+1. Bob - continue with spec updates for issue #77 
+1. Bob - revisit / restart the HAPI paper; submit to JGR, Space Science Reviews, Advances in Space Research
+1. Jeremy  - keep thinking about sub-group for server mods
+1. Jon - check with Masha on COSPAR group status
+1. Bobby - maybe include HAPI (and SPASE) on COSPAR presentation
+
+Next meeting is: Dec 7 - this is during AGU, but it keeps us checking up on action items.
+
+
 # 2020-11-09
 
 went through all issues to categories by milestone (3.0 or 3.0+)
