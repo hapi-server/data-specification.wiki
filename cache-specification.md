@@ -1,7 +1,7 @@
 # Recent notes
 
 ## Paper that tests time series databases for IoT: https://arxiv.org/pdf/1901.08304.pdf
-## Comment on caching by jeandet: https://github.com/hapi-server/client-python/issues/3#issuecomment-733990560
+## [Comment on caching by jeandet](https://github.com/hapi-server/client-python/issues/3#issuecomment-733990560)
 
 Some code that implements this is located in https://github.com/hapi-server/cache-tools
 
