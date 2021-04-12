@@ -2,7 +2,7 @@
 
 Discussion topics that are more broad or longer lived than [issues](https://github.com/hapi-server/data-specification/issues).
 
-[[Development Ideas|2021-HAPI-Development-Ideas]]
+[[2021 HAPI Development Ideas|2021-HAPI-Development-Ideas]]
 
 [[Implementation Notes|implementation-notes]]
 
