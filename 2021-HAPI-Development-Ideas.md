@@ -1,7 +1,7 @@
 **A Plan for Further Promulgation and Development of the Heliophysics
 Application Programmer's Interface (HAPI)**
 
-Jon Vandegriff (JHU Applied Physics Lab), Robert Weigel (George Mason University), Jeremy Faden (Cottage Systems)
+Jon Vandegriff (JHU Applied Physics Lab), Bob Weigel (George Mason University), Jeremy Faden (Cottage Systems)
 
 The Heliophysics Application Programmer’s Interface (HAPI) is a data
 serving standard that has the ability to enhance the interoperability of
