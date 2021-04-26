@@ -91,7 +91,7 @@ saving time, the automating of this process offers a stronger guarantee
 that the SPASE information exactly corresponds to the contents of the
 data files and the HAPI server parameters.
 
-Any new promulgation efforts should focus immediately on items a to c,
+Any new promulgation efforts should focus immediately on items a through c,
 and take a longer-term view on the larger issues involved in d.
 
 A dedicated person helping existing teams would also be useful in
