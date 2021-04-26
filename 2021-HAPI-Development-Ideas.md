@@ -31,7 +31,7 @@ instrument team support
 4\. Create higher-level services that build on the uniformity afforded
 by HAPI to provide infrastructure for Machine Learning
 
-5\. Can HAPI be used for serving images?
+5\. Develop examples for serving images
 
 6\. Continued work on HAPI specification evolution and support for core
 software packages
@@ -39,12 +39,12 @@ software packages
 ### 1. Facilitate HAPI adoption by upcoming missions by providing targeted instrument team support
 
 Instrument teams could benefit from using HAPI internally in their own
-analysis tools suites. Even if teams find the new standard useful on
+analysis tool suites. Even if teams find the new standard useful on
 their own, they will still likely need support integrating new software
-into their existing tools. Providing targeted guidance and actual design
+into their existing tools. Providing targeted guidance and the actual design
 and even coding to existing and new instrument teams will offer them a
 path to using HAPI internally. This in turn also helps strengthen HAPI
-as a viable approach. A wider adoption of HAPI would offer these
+as a viable approach. Wider adoption of HAPI would offer these
 benefits to mission-focused teams and the broader Heliophysics
 community:
 
@@ -66,7 +66,7 @@ c\. Using a HAPI-based approach allows the team’s data analysis system
 to seamlessly transition from “data-at-local-team-site” during the main
 mission to “data-at-the-permanent archive” after the mission ends. If a
 team wholeheartedly adopts a HAPI-based approach for their main analysis
-tool set, this seamless transition to using the archive could have a
+toolset, this seamless transition to using the archive could have a
 tremendous effect. Many teams suffer a slow degradation of their tools
 once a mission ends. By using the same tools before and after archiving
 keeps the archive’s central role intact, and also lets teams focus on
@@ -74,7 +74,7 @@ custom tools that will keep working long term.
 
 d\. There are longer-term benefits to having instrument teams use HAPI.
 There is the potential for the creation of ISTP compliant data based on
-the output of a HAPI server. Right now, usually it is the ISTP compliant
+the output of a HAPI server. Right now, it is usually the ISTP compliant
 data that already exists, and is sitting behind the HAPI server, but as
 HAPI becomes a more primary way of serving data, it would be possible to
 create a tool that uses a HAPI stream to generate ISTP compliant CDF
@@ -92,7 +92,7 @@ that the SPASE information exactly corresponds to the contents of the
 data files and the HAPI server parameters.
 
 Any new promulgation efforts should focus immediately on items a to c,
-and take a longer term view on the larger issues involved in d.
+and take a longer-term view on the larger issues involved in d.
 
 A dedicated person helping existing teams would also be useful in
 helping existing HAPI server owners upgrade to the latest version. This
@@ -164,12 +164,12 @@ and some datasets come from CDF files with ISTP metadata, and a generic
 way to view this metadata from multiple servers could be potentially
 useful.
 
-### 4. Create higher level services that build on the uniformity afforded by HAPI to provide infrastructure for Machine Learning
+### 4. Create higher-level services that build on the uniformity afforded by HAPI to provide infrastructure for Machine Learning
 
 The uniformity with which data can be accessed via HAPI allows for
 generic data processing modules to be created that are independent of
 the storage formats of the data. Client codes for HAPI in Python, IDL
-and Matlab can already access any HAPI-compliant repository. Data
+, and Matlab can already access any HAPI-compliant repository. Data
 processing steps that begin with data from a HAPI server would then be
 useful across many different datasets. One area where this would be
 particularly useful is in the area of machine learning.
@@ -183,10 +183,10 @@ all these steps exist, but are often tied to the incoming format.
 Providing a set of these codes that work on HAPI data would provide a
 baseline of generic capabilities for making ML-ready data.
 
-### 5. Can HAPI be used for serving images?
+### 5. Develop examples for serving images
 
 The HAPI specification describes the serving of data of arbitrary
-dimensionality. Two dimensional images, or even spectral or
+dimensionality. Two-dimensional images or even spectral or
 hyperspectral images could potentially be served using HAPI. There are
 existing facilities in Heliophysics for serving image data, most of
 these focused on the Solar Data Analysis Center (SDAC) and the Virtual
@@ -203,7 +203,7 @@ for time series of images as well as tabular data.
 One useful gauge for the relevance of a standard is the “date of last
 activity.” Any project not updated or maintained recently is likely not
 to be trusted. Specification, software, and web pages do not maintain
-themselves, and always deteriorate with age. Similar to the way the
+themselves and always deteriorate with age. Similar to the way the
 SPASE community has maintained a low level of activity to both promote
 and sustain the SPASE metadata model, the HAPI community will need to
 sustain and refresh core areas going forward.
@@ -211,7 +211,7 @@ sustain and refresh core areas going forward.
 The HAPI specification evolves slowly, but a low level of support is
 needed to understand and address new issues as they arise. New
 instruments and measurements may bring new questions about how to
-capture datas in HAPI. Also, as HAPI begins to be implemented or more
+capture data in HAPI. Also, as HAPI begins to be implemented or more
 Heliophysics software frameworks, there may be issues that need changing
 or addressing in the specification. Especially for the next few years,
 HAPI needs active curation to really become a useful standard.
@@ -249,18 +249,18 @@ splinter into multiple standards based on different methods of managing
 constraints.
 
 The web page for describing HAPI to scientists and developers needs to
-be maintained. The current site is plain, and needs to be improved to
+be maintained. The current site is plain and needs to be improved to
 more clearly and rapidly communicate to scientists and developers how to
 take advantage of HAPI datasets. The creation of many examples and
 how-to guides for accessing data would be useful. Further examples on
 how to set up a HAPI server would also be useful. Once set up, these web
-pages and examples need to be maintained, since the computing landscape
+pages and examples need to be maintained since the computing landscape
 and underpinnings are always evolving.
 
 ### 7. Conclusion
 
 There is continued interest in expanding the Heliophysics data
-environment, and HAPI is expected to contribute to this by helping make
+environment and HAPI is expected to contribute to this by helping make
 data access more uniform. The above recommendations provide a framework
 for understanding the areas needed to both promote the HAPI
 specification and also widen and deepen the software capabilities that
