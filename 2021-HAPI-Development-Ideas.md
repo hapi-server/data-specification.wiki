@@ -13,7 +13,7 @@ generic the processes needed to analyze diverse and distributed time
 series data. The next phase of promulgation for HAPI will require a
 shift from the development of the specification to targeted support for
 implementers. Both server and client implementers will benefit from
-guidance and some specific tools to aid with making existing data
+guidance and some specific tools to help make existing data
 available via HAPI and infusing HAPI capability into existing scientific
 workflows.
 
