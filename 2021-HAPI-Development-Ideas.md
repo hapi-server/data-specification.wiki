@@ -3,7 +3,7 @@ Application Programmer's Interface (HAPI)**
 
 Jon Vandegriff (JHU Applied Physics Lab), Bob Weigel (George Mason University), Jeremy Faden (Cottage Systems)
 
-The Heliophysics Application Programmer’s Interface (HAPI) is a data
+The Heliophysics Application Programming Interface (HAPI) is a data
 serving standard that has the ability to enhance the interoperability of
 low-level infrastructure within the Heliophysics Data Environment. The
 standard has been evolving slowly over the past few years, and adoption
@@ -38,12 +38,12 @@ software packages
 
 ### 1. Facilitate HAPI adoption by upcoming missions by providing targeted instrument team support
 
-Instrument teams could benefit from using HAPI internally in their own
+Instrument teams could benefit from using HAPI internally in their 
 analysis tool suites. Even if teams find the new standard useful on
 their own, they will still likely need support integrating new software
 into their existing tools. Having more teams adopt HAPI strengthens it as a standard.
 More importantly, providing targeted guidance in software tool design
-and development will give instrument teams a clearer path to using HAPI internally.
+and development will give instrument teams a more straightforward path to using HAPI internally.
 Wider adoption of HAPI would offer these
 benefits to mission-focused teams and the broader Heliophysics
 community:
@@ -75,15 +75,15 @@ custom tools that will keep working long-term.
 d\. There are longer-term benefits to having instrument teams use HAPI.
 There is the potential for the creation of ISTP compliant data based on
 the output of a HAPI server. Right now, it is usually the ISTP compliant
-data that already exists, and is sitting behind the HAPI server, but as
-HAPI becomes a more primary way of serving data, it would be possible to
-create a tool that uses a HAPI stream to generate ISTP compliant CDF
+data that already exists and is sitting behind the HAPI server, but as
+HAPI becomes a more primary way of serving data, and it would be possible to
+create a tool that uses a HAPI stream to generate ISTP-compliant CDF
 files. (These CDF files then could also be served again via HAPI.) This
 assumes that a team is using HAPI for the very early stages of data
 analysis, even during instrument construction and calibration, and before
 any ISTP metadata exists.
 Automating the creation of ISTP compliant metadata would be a
-significant time-saver for instrument teams as well as archive staff. A
+significant time-saver for instrument teams and archive staff. A
 similar argument could be made for using HAPI to generate SPASE
 metadata. Again, HAPI by itself does not contain enough metadata to fill
 a SPASE record, but it would be possible to create one centralized tool
@@ -104,9 +104,9 @@ newer versions include: CCMC at Goddard, LASP, the PDS / PPI Node, ESAC
 in Madrid, and AMDA in Paris.
 
 Promulgation involves also connecting to other communities -
-ground-based systems like SuperMAG (underway right now), InterMagnet
+ground-based systems like SuperMAG (underway right now), INTERMAGNET
 (also partly done through a wrapped server), radar sites AMISR (they
-have expressed some interest - it's the same folks who do RESEN),
+have expressed some interest),
 and SuperDARN (no contact yet).
 
 ### 2. Create additional HAPI server reference implementations
@@ -114,7 +114,7 @@ and SuperDARN (no contact yet).
 Having a ready-to-use HAPI server in common programming languages
 lowers the barrier to adoption for more data centers. Currently,
 the most complete and generic implementation of a HAPI server
-uses node.js. It is likely that some data centers would prefer
+uses node.js. Some data centers would likely prefer
 to use other languages, such as Python or Java. Many existing
 data reader libraries are being migrated to Python, so having a Python
 HAPI server would support those efforts. Several data centers are using
@@ -129,14 +129,14 @@ these libraries to implement their own servers.
 
 ### 3. Create a meta-server to facilitate an integrated HAPI ecosystem
 
-The HAPI community group is more frequently getting asked questions such as
+The HAPI community group is more frequently being asked questions such as
 “What HAPI servers are out there?” and “What data is available via
 HAPI?” These kinds of larger-scale questions can be addressed with a
 HAPI ecosystem. An overarching framework or meta-server
 (server-of-servers) would let people know about all existing HAPI
 servers and datasets. A central searching mechanism could be developed
-to find which datasets are available, and it would be rather simple to
-create a single unified HAPI server that simply consulted all known HAPI
+to find which datasets are available. It would be rather simple to
+create a single unified HAPI server that queried all known HAPI
 servers for results. This is not necessarily the best approach, but
 having an orchestration layer that organizes all known HAPI servers
 would allow for interesting options like this.
@@ -203,7 +203,7 @@ activity.” Any project not updated or maintained recently is likely not
 to be trusted. Specification, software, and web pages do not maintain
 themselves and always deteriorate with age. Similar to the way the
 SPASE community has maintained a low level of activity to both promote
-and sustain the SPASE metadata model, the HAPI community will need to
+and sustain the SPASE metadata model; the HAPI community will need to
 sustain and refresh core areas going forward.
 
 The HAPI specification evolves slowly, but a low level of support is
@@ -224,7 +224,7 @@ dimension.
 b\. Ways to link together related datasets - some datasets are closely
 related (different calibration levels, selected parameters from multiple
 constituent data sets, etc), and the current HAPI server catalog has no
-way of indicating groupings of or linkings between datasets.
+way of indicating groupings of or links between datasets.
 
 c\. Because the time cadence is of primary importance to HAPI, having a
 way to associate datasets that differ only by time resolution would
@@ -236,7 +236,7 @@ standard representation in HAPI
 
 e\. Create science-based interfaces for specific science data types that
 could convey rich science semantics to plot apps and data fusion apps.
-This would involve adding really another entire semantic layer on top of
+This would involve adding another entire semantic layer on top of
 HAPI.
 
 f\. A way to regularize the ways people may want to extend HAPI servers
