@@ -13,7 +13,10 @@ otherVersions: [
            "url": "http://server.org/data/v3.0/hapi" }
         ]
 ```
-This above approach is possibly non-standard - Bob found reference with 4 methods.
+This above approach is possibly non-standard - Bob found this reference with 4 methods.
+```
+https://www.xmatters.com/blog/devops/blog-four-rest-api-versioning-strategies/
+```
 
 Need an issue for this - not for before 3.1
 
