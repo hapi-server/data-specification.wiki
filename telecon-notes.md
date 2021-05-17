@@ -1,3 +1,29 @@
+# 2021-05-17
+
+1. HAPI 3.0.0 on zenodo: communities are SPA and PyHC
+1. HAPI paper submitted to JGR
+1. Jeremy: what about clients if servers go to 3.0.0?  How do clients negotiate with the server which versino to use?
+
+What about a capabilities object that identifies other versions of the spec:
+```
+otherVersions: [
+         { "version": "2.1",
+           "url": "http://server.org/data/v2.0/hapi" },
+         { "version": "3.0",
+           "url": "http://server.org/data/v3.0/hapi" }
+        ]
+```
+This above approach is possibly non-standard - Bob found reference with 4 methods.
+
+Need an issue for this - not for before 3.1
+
+
+Clients: Python and Matlab: not tested yet against 3.0; SPEDAS - not yet at 3.0; Eric will mention to SPEDAS team
+
+Sample 3.0 data:
+ http://hapi-server.org/servers-dev/#server=TestData3.0&dataset=dataset1
+
+
 # 2020-11-30
 
 Discussion
