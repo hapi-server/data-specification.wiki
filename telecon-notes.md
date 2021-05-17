@@ -18,6 +18,10 @@ This above approach is possibly non-standard - Bob found reference with 4 method
 Need an issue for this - not for before 3.1
 
 
+Note: some things in 3.0 that will be deprecated.
+
+
+
 Clients: Python and Matlab: not tested yet against 3.0; SPEDAS - not yet at 3.0; Eric will mention to SPEDAS team
 
 Sample 3.0 data:
