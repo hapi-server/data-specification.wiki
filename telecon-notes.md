@@ -1,3 +1,19 @@
+# 2021-05-24
+To discuss:
+
+This is ready to be closed after confirmation by Aaron and others at CDAWeb.)
+
+https://github.com/hapi-server/data-specification/issues/56
+
+These are some older tickets with no champion, so we should review those in a regular HAPI meeting and see if anyone wants to revive them, or else they should be closed.
+
+https://github.com/hapi-server/data-specification/issues/101
+
+https://github.com/hapi-server/data-specification/issues/102
+
+
+
+
 # 2021-05-17
 
 1. HAPI 3.0.0 on zenodo: communities are SPA and PyHC
