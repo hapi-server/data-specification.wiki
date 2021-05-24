@@ -1,17 +1,29 @@
 # 2021-05-24
 To discuss:
 
-This is ready to be closed after confirmation by Aaron and others at CDAWeb.)
 
-https://github.com/hapi-server/data-specification/issues/56
+Bob - will make webinar on client usage of HAPI for science users after the paper comes out
 
-These are some older tickets with no champion, so we should review those in a regular HAPI meeting and see if anyone wants to revive them, or else they should be closed.
-
-https://github.com/hapi-server/data-specification/issues/101
-
-https://github.com/hapi-server/data-specification/issues/102
+Eric: "target specific users; scientists versus data providers"
 
 
+
+This is ready to be closed after confirmation by Aaron and others at CDAWeb:
+ https://github.com/hapi-server/data-specification/issues/56
+Closed the ticket on user identity management.
+
+
+
+These are some older tickets with no champion, so we reviewed those to see if anyone wants to revive them, or else they should be closed.
+
+https://github.com/hapi-server/data-specification/issues/101  (servers emit HTML)  --  agreed to close with coments about other solution
+
+
+https://github.com/hapi-server/data-specification/issues/102    (use self-documenting REST style) -- agreed to keep open with low priority for now
+
+Wed 1pm Eastern is next ticket review meeting
+
+Next regular meeting will be June 14.
 
 
 # 2021-05-17
