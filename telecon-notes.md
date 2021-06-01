@@ -1,3 +1,8 @@
+# 2021-06-??
+
+talk about 3.1 issues
+
+
 # 2021-05-24
 To discuss:
 
