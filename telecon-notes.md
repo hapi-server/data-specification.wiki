@@ -1,6 +1,10 @@
 # 2021-06-14
 
-talk about 3.1 issues
+talk about 3.1 issues and priorities
+
+
+# 2021-06-07
+no meeting
 
 
 # 2021-05-24
