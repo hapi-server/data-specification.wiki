@@ -1,3 +1,62 @@
+
+
+# 2021-10-04
+
+Overview of results from the IHDEA meeting:
+1. once per month, we will have a HAPI telecon devoted to IHDEA members as part of our role representing Working Group 5 (devoted to HAPI) within IHDEA. This will be the first Tuesday of the month at 9am Easter time, which is more internationally friendly, at least for Europeans, and it's at least not the middle of sleeping time for Japan.
+1. Jon is now coordinating IHDEA WG 3 on coordinate frames, and that group will try to come up with a schema and instances of coordinate frame definitions; there will be several meeting throughout the year; Jim Lewis already asked for access to all master CDFs at CDAWeb to get started cataloging the frame names in use
+1. there was some talk about adding images to HAPI - this is complex; IHDEA folks expressed interest in keeping HAPI simple, emphasizing that this is one of its main strengths; there is the EPN-TAP protocol and the CSO interface which can server images, so maybe those are enough; IHDEA folks also suggested maybe an IHAPI interface - something separate for images
+
+Update on the HAPI paper - Bob needs edits by Friday; Jon to add COSPAR recommended standard language and reference to COSPAR Space Weather Panel Resolution on Data Access (from 2018):  https://www.iswat-cospar.org/sites/default/files/2019-08/PSW_2018_DataAccess_Resolution_V2.pdf
+
+Referee also wanted update on ability to deal with image data. Bob to just say this is a possibility but is not in there right now.
+
+Discussion of image handling in HAPI
+1. if we don't return number, this should be via another endpoint ('hapi/references' or similar? this needs thought)
+1. could possibly also serve event lists - but those can have repeat events at the same time - this is at odds with HAPI time series data
+1. we need to try this and see if its worth it
+
+
+For coordinate frames, and to support the full machine interpretability of vector data in HAPI, the following changes will be added to the spec:
+1. add a 'coordinateSchema' optional entry so that each dataset can specify a machine readable schema for interpreting coordinate frame names
+1. add an optional item to a parameter to indicate that it is a vector quantity, and this element will indicate the coordinate name (to be interpreted according tot eh 'coordinateSchema') and also a 'componentType' which is an enum of 'cartesian', 'cylindrical' or 'spherical'
+
+
+Discussion on custom parameters:
+possibly add a section to the 'hapi/cpapbilities' section:
+'''
+   capabilities : {
+     optionalParameters : [
+        { name: 'c_avg', restriction: { type: 'double', range:[0,inf],
+               default: 0,
+               description: "average according to the number of seconds given for the value of this parameter" },
+        { name: 'x_subtractBackground', restriction: { type: 'string', enumeration:['yes','no'] },
+               default: "yes',
+               description: "subtract the background from the data?"},
+        { name: 'c_qualityFlagFilter', restriction: { type: 'int', range[0,4] },
+               default: 0,
+               description: "quality level to accept, with 0=best quality, 4 = worst" },
+     ]
+   }
+'''
+
+Discussion on SuperMAG - might be good to get something working soon, rather than fit SuperMAG intricacies into HAPI mechanisms
+
+
+
+# 2021-09-27
+
+demo of test site for SuperMAG HAPI interface by Sandy Antunes; several options for SuperMAG data (baseline subtraction or not, etc); different ways to handle this - possibly use different prefixes, but danger is proliferation of HAPI Server URLs with confusion about which one is for what data; alternately could be done with additional request parameters, possibly non-standard ones
+
+There is likely a need for HAPI to support additional request parameters.
+
+There are two types of new request parameters that might be needed.
+1. parameters that any server might want to support, but do require some effort to implement; examples: time averaging filter; spike removal filter; possibly a parameter value constraint option, although this is getting really complex! These parameters would have a prefix to indicate that they are optional, additional parameters, but if servers want to implement them, they should use the existing names and syntax and meaning (all time averaging should use the same request parameter and should behave the same on the server)
+1. parameters that are truly custom to one server or even one dataset; these have a prefix of **x_**
+
+There should be a way to convey the presence of and also the meaning of any additional (standard or custom) parameters in the capabilities file.
+
+
 # 2021-09-20
 
 We talked about serving images - see today's entry for issue #116 for more discussion.
