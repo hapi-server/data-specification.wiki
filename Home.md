@@ -15,3 +15,5 @@ Discussion topics that are more broad or longer lived than [issues](https://gith
 [[Cache Specification|cache-specification]]
 
 [[Time-Varying Bins Telecon|time-varying-bins-notes]]
+
+[[Simple Heliophysics Coordinate Frame Schema|simple-helio-coord-frame-schema]]
