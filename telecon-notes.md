@@ -1,3 +1,18 @@
+# 2021-11-17
+
+TOC mechansim: Bob has a nice solution for this:  
+```
+cd /tmp; pip install pyppeteer; git clone https://gitlab.com/rweigel/biedit; git clone https://github.com/hapi-server/data-specification; cd data-specification/hapi-dev; /tmp/biedit/biedit -p 9000 -o
+```
+
+Note that `pyppeteer` is optional (PDF output only). Also note that if you are working on a different branch, you would need to switch to that branch - the above command puts you on the master branch.
+
+(Usage note: don't leave the TOC checkbox checked all the time - it triggers per-keystroke updates.)
+
+
+SPASE at the Heliophysics Data Portal now lists HAPI URLs.  Bob could update the hapi-server.org/servers page so that CDAWeb ind olink point to the SPASE URL.
+
+Lots of work on `addtionalMetadata` item in the `info` response. See that ticket for the latest.
 
 
 # 2021-10-04
