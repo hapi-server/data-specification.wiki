@@ -1,3 +1,17 @@
+# 2021-12-06
+
+R and Julia client: Pete Reily from Predictive Science.
+
+need to look at OpenAPI and get HAPI regisered there.
+
+need to look at OGC/EDR - a standard in Earth Science for delivering data. 
+
+from Bobby: Rich Baldwin at NOAA is asking about a comparison between OGC EDR and HAPI. 
+1. OGC EDR is at https://ogcapi.ogc.org/edr/
+1. API docs for it are here: https://developer.ogc.org/api/edr/edr_api.html
+1. and here:  https://github.com/opengeospatial/ogcapi-environmental-data-retrieval
+
+
 # 2021-11-17
 
 TOC mechansim: Bob has a nice solution for this:  
