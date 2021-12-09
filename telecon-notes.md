@@ -11,6 +11,7 @@ from Bobby: Rich Baldwin at NOAA is asking about a comparison between OGC EDR an
 1. API docs for it are here: https://developer.ogc.org/api/edr/edr_api.html
 1. and here:  https://github.com/opengeospatial/ogcapi-environmental-data-retrieval
 
+* New HAPI logo coming
 * Sandy will be presenting upcoming SuperMag HAPI server
 * Jon will be presenting the HAPI server and its 3.1 features
 
