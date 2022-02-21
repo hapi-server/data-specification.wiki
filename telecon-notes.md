@@ -1,3 +1,29 @@
+# 2022-02-21
+
+This telecon was to hear from the VirES implementors about their experience adding HAPI as a service to their data system.
+
+
+VirES server can send gzip as requested by the client (via the right HTTP header)
+ ==> we need to check our clients – do they properly trigger compression request?
+
+HAPI spec needs to address special floating point values - in the JSON output, the special values `NaN, Infinity, -Infinity' could be used instead.
+
+The issue is that CSV would need to have the string 'NaN', and binary would have an IEEE NaN value
+
+The spec currently says nothing about text encoding.  We have a ticket on this and it almost done. We are using UTF-8 with nil-terminated characters.
+
+HAPI 1201 error is hard to implement – header leaves before data!  Note that an HTTP 1.1 chunked response can be interrupted to tell client something is wrong. 
+(main benefit of chunk is integrity check – gives you a way to tell the client that something went wrong.
+
+Question: Are you doing your own chunking? Ans: Django is relied upon for chunking – pass it an iterator and it does the rest (same with gzipping)
+
+traceability – what if the data is updated; how to indicate this to clients? Currently, this is hard since HAI does not report what went into the data.  We could consider a new endpoint:  `hapi/provenance`
+
+We will add a link to the VirES HAPI server GitHub project on our list of known implementations.
+ `https://github.com/ESA-VirES/VirES-Server/tree/staging/vires/vires/hapi`
+
+
+
 # 2021-12-06
 
 R and Julia client: Pete Reily from Predictive Science.
