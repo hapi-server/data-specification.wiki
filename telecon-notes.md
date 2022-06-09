@@ -2,16 +2,16 @@
 
 We won't be able to get to all of these and can push to the next telecon or a splinter meeting as needed.
 1. Update on issues needed to get to 3.1 release. Assign action times. Put report on action item in the agenda for the next telecon.
-2. Discuss how we avoid having things "fall off" like the discussion of the web page revisions and the logo.
-3. CDAWeb issue. Bob to Bernie: If you look at https://hapi-server.org/servers/#server=CDAWeb&dataset=MMS1_FGM_SRVY_L2@0&parameters=mms1_fgm_b_gse_srvy_l2&start=2015-09-01T00:00:12Z&stop=2015-09-01T00:00:24.000Z&return=data&format=csv&style=noheader, you can see the timestamps have a length of 30. However, the timestamps in the parameter level metadata are reported as having a length 24. I can explain more at the next HAPI telecon on Monday at 1 pm. I expected to see this caught in the verifier, but it seems to be timing out. Bernie responds "Also note that the @0 dataset contains virtual variables and @1 doesn't. So @0's data response is based upon a cdf produced by the WSs (and CDAWlib) whereas @1's data response is produced entirely by the hapi code."
-4. Discuss logo.
-5. Jeremy's crawler code and relationship to solution to problems given in summer school.
-6. Bob's updates to hapi-server.org/servers
+1. Discuss how we avoid having things "fall off" like the discussion of the web page revisions and the logo.
+1. Jon: "One thing the server bug on CDAWeb makes me realize is that people will need a place to report things like that for any server.  Servers can have contact info, but not all do.  Plus, the summer school shows that people might use a persistent Slack channel for HAPI as a way to get quick help / pointers.  Anything that can help people get “unstuck” quickly when they try something new will probably be very useful in aiding adoption."
+1. CDAWeb issue. Bob to Bernie: If you look at https://hapi-server.org/servers/#server=CDAWeb&dataset=MMS1_FGM_SRVY_L2@0&parameters=mms1_fgm_b_gse_srvy_l2&start=2015-09-01T00:00:12Z&stop=2015-09-01T00:00:24.000Z&return=data&format=csv&style=noheader, you can see the timestamps have a length of 30. However, the timestamps in the parameter level metadata are reported as having a length 24. I can explain more at the next HAPI telecon on Monday at 1 pm. I expected to see this caught in the verifier, but it seems to be timing out. Bernie responds "Also note that the @0 dataset contains virtual variables and @1 doesn't. So @0's data response is based upon a cdf produced by the WSs (and CDAWlib) whereas @1's data response is produced entirely by the hapi code."
+1. Discuss logo.
+1. Jeremy's crawler code and relationship to solution to problems given in summer school.
+1. Bob's updates to hapi-server.org/servers
 
 # 2022-02-21
 
 This telecon was to hear from the VirES implementors about their experience adding HAPI as a service to their data system.
-
 
 VirES server can send gzip as requested by the client (via the right HTTP header)
  ==> we need to check our clients – do they properly trigger compression request?
@@ -31,8 +31,6 @@ traceability – what if the data is updated; how to indicate this to clients? C
 
 We will add a link to the VirES HAPI server GitHub project on our list of known implementations.
  `https://github.com/ESA-VirES/VirES-Server/tree/staging/vires/vires/hapi`
-
-
 
 # 2021-12-06
 
