@@ -1,3 +1,13 @@
+# 2022-06-06
+
+We won't be able to get to all of these and can push to the next telecon or a splinter meeting as needed.
+1. Update on issues needed to get to 3.1 release. Assign action times. Put report on action item in the agenda for the next telecon.
+2. Discuss how we avoid having things "fall off" like the discussion of the web page revisions and the logo.
+3. CDAWeb issue. Bob to Bernie: If you look at https://hapi-server.org/servers/#server=CDAWeb&dataset=MMS1_FGM_SRVY_L2@0&parameters=mms1_fgm_b_gse_srvy_l2&start=2015-09-01T00:00:12Z&stop=2015-09-01T00:00:24.000Z&return=data&format=csv&style=noheader, you can see the timestamps have a length of 30. However, the timestamps in the parameter level metadata are reported as having a length 24. I can explain more at the next HAPI telecon on Monday at 1 pm. I expected to see this caught in the verifier, but it seems to be timing out. Bernie responds "Also note that the @0 dataset contains virtual variables and @1 doesn't. So @0's data response is based upon a cdf produced by the WSs (and CDAWlib) whereas @1's data response is produced entirely by the hapi code."
+4. Discuss logo.
+5. Jeremy's crawler code and relationship to solution to problems given in summer school.
+6. Bob's updates to hapi-server.org/servers
+
 # 2022-02-21
 
 This telecon was to hear from the VirES implementors about their experience adding HAPI as a service to their data system.
