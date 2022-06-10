@@ -8,6 +8,7 @@ We won't be able to get to all of these and can push to the next telecon or a sp
 1. Discuss logo.
 1. Jeremy's crawler code and relationship to solution to problems given in summer school.
 1. Bob's updates to hapi-server.org/servers
+1. Jon's update about SPASE issue (https://github.com/spase-group/spase-base-model/issues). Should we make a copy and create our own DOI if no action in another month? 
 
 # 2022-02-21
 
