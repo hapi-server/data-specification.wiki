@@ -1,14 +1,46 @@
-# 2022-06-06
+# 2022-06-20
+
+Action items:
+
+1. Bob - provide draft for #136
+1. Bob - update on updates of hapi-server.org/servers that he said would be complete by this meeting.
+1. Bob - have finalized tutorial posted. 
+1. Sandy - update on status of logo revisions
+1. Sandy - update on status website revisions
+1. Sandy - report on GitHub discussions option for general communication with users
+1. Jon - provide update about SPASE issue (https://github.com/spase-group/spase-base-model/issues). Should we make a copy and create our own DOI if no action in another month? 
+
+New business:
+
+1. Pick next issue to close out. Assign.
+
+# 2022-06-13
 
 We won't be able to get to all of these and can push to the next telecon or a splinter meeting as needed.
+
 1. Update on issues needed to get to 3.1 release. Assign action times. Put report on action item in the agenda for the next telecon.
+
+    *Updates to get to the 3.1 release:*
+
+    * 3.1 release: Items #117 and #136 required for 3.1.  All other items downgraded to medium priority and saved for next release.
+
+    * If folks have something ‘done’, speak now if you want it in 3.1
+
+    * Next week, #117 and #136 will report out: #117 = ‘way to generically expose any existing complex metadata associated with a dataset’, #136 = ‘way for each dataset to indicate the max allowed time span for a request’
+
+    * After next week, 1 week for everyone to review, then release 3.1 spec.
+
 1. Discuss how we avoid having things "fall off" like the discussion of the web page revisions and the logo.
 1. Jon: "One thing the server bug on CDAWeb makes me realize is that people will need a place to report things like that for any server.  Servers can have contact info, but not all do.  Plus, the summer school shows that people might use a persistent Slack channel for HAPI as a way to get quick help / pointers.  Anything that can help people get “unstuck” quickly when they try something new will probably be very useful in aiding adoption."
-1. CDAWeb issue. Bob to Bernie: If you look at https://hapi-server.org/servers/#server=CDAWeb&dataset=MMS1_FGM_SRVY_L2@0&parameters=mms1_fgm_b_gse_srvy_l2&start=2015-09-01T00:00:12Z&stop=2015-09-01T00:00:24.000Z&return=data&format=csv&style=noheader, you can see the timestamps have a length of 30. However, the timestamps in the parameter level metadata are reported as having a length 24. I can explain more at the next HAPI telecon on Monday at 1 pm. I expected to see this caught in the verifier, but it seems to be timing out. Bernie responds "Also note that the @0 dataset contains virtual variables and @1 doesn't. So @0's data response is based upon a cdf produced by the WSs (and CDAWlib) whereas @1's data response is produced entirely by the hapi code."
-1. Discuss logo.
-1. Jeremy's crawler code and relationship to solution to problems given in summer school.
-1. Bob's updates to hapi-server.org/servers
-1. Jon's update about SPASE issue (https://github.com/spase-group/spase-base-model/issues). Should we make a copy and create our own DOI if no action in another month? 
+
+    *(2 & 3) Use of Slack or similar for internal and/or external use: Sandy will look into GitHub’s “Discussion” and Wiki features and report back next week*
+
+1. CDAWeb issue. *Bernie says Jenn is fixing the software for that. No additional discussion needed.*
+ 
+1. Discuss logo. *Shrink ‘API’ to 2/3rd size and nestle closer to the ‘H’.  Go to 2-color: API as dark blue.  Sandy will email designers.*
+
+1. Jeremy's crawler code and relationship to solution to problems given in summer school. *Jeremy will look at summer school code that Bob will post soon*
+1. Bob's updates to hapi-server.org/servers - *Now has links for verifying and viewing server ping tests.*
 
 # 2022-02-21
 
