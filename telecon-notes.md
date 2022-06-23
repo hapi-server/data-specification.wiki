@@ -1,18 +1,20 @@
+# 2022-06-27
+
+Priority action items:
+1. Bob - provide draft for #136. Attempt to close issue at this meeting.
+1. All - Pick next issue to close out.
+
+Other issues:
+1. Bob - update on updates of hapi-server.org/servers that he said would be complete by this meeting
+1. Bob - have finalized tutorial posted. Discuss having one of us present at monthly session
+1. Sandy - update on logo revisions
+1. Sandy - update on website revisions
+1. Sandy - report on GitHub discussions option for general communication with users
+1. Jon - update on SPASE issue (https://github.com/spase-group/spase-base-model/issues). Should we make a copy and create our own DOI if no action in another month? 
+
 # 2022-06-20
 
-Action items:
-
-1. Bob - provide draft for #136
-1. Bob - update on updates of hapi-server.org/servers that he said would be complete by this meeting.
-1. Bob - have finalized tutorial posted. 
-1. Sandy - update on status of logo revisions
-1. Sandy - update on status website revisions
-1. Sandy - report on GitHub discussions option for general communication with users
-1. Jon - provide update about SPASE issue (https://github.com/spase-group/spase-base-model/issues). Should we make a copy and create our own DOI if no action in another month? 
-
-New business:
-
-1. Pick next issue to close out. Assign.
+Canceled
 
 # 2022-06-13
 
