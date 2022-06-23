@@ -10,7 +10,8 @@ Other issues:
 1. Sandy - update on logo revisions
 1. Sandy - update on website revisions
 1. Sandy - report on GitHub discussions option for general communication with users
-1. Jon - update on SPASE issue (https://github.com/spase-group/spase-base-model/issues). Should we make a copy and create our own DOI if no action in another month? 
+1. Jon - update on SPASE issue (https://github.com/spase-group/spase-base-model/issues). Should we make a copy and create our own DOI if no action in another month?
+1. Jeremy - show web app that uses HAPI data 
 
 # 2022-06-20
 
