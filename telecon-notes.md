@@ -7,11 +7,13 @@ Priority action items:
 Other issues:
 1. Bob - update on updates of hapi-server.org/servers that he said would be complete by this meeting
 1. Bob - have finalized tutorial posted. Discuss having one of us present at monthly session
+1. Bob - issue of needing AWS and more permanent hosting of some HAPI servers and services
 1. Sandy - update on logo revisions
 1. Sandy - update on website revisions
 1. Sandy - report on GitHub discussions option for general communication with users
 1. Jon - update on SPASE issue (https://github.com/spase-group/spase-base-model/issues). Should we make a copy and create our own DOI if no action in another month?
 1. Jeremy - show web app that uses HAPI data 
+1. Jon and Sandy - discussion of GAMERA HAPI server
 
 # 2022-06-20
 
