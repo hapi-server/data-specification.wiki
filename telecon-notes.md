@@ -8,6 +8,7 @@ Other issues:
 1. Bob - update on updates of hapi-server.org/servers that he said would be complete by this meeting
 1. Bob - have finalized tutorial posted. Discuss having one of us present at monthly session
 1. Bob - issue of needing AWS and more permanent hosting of some HAPI servers and services
+1. Bob - `T00:00:00.Z` question
 1. Sandy - update on logo revisions
 1. Sandy - update on website revisions
 1. Sandy - report on GitHub discussions option for general communication with users
