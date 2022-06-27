@@ -1,7 +1,12 @@
+# 2022-07-11
+
+1. Discuss pull request for [#136](https://github.com/hapi-server/data-specification/issues/136)
+
+
 # 2022-06-27
 
 Priority action items:
-1. Bob - provide draft for #136. Attempt to close issue at this meeting.
+1. Bob - provide draft for [#136](https://github.com/hapi-server/data-specification/issues/136). Attempt to close issue at this meeting.
 1. All - Pick next issue to close out.
 
 Other issues:
