@@ -1,25 +1,39 @@
 # 2022-07-11
 
-1. Discuss pull request for [#136](https://github.com/hapi-server/data-specification/issues/136)
+Priority Issues
+1. Bob - Discuss pull request for [#136](https://github.com/hapi-server/data-specification/issues/136)
+1. Jon - Discuss [issue #115](https://github.com/hapi-server/data-specification/issues/115)
+1. All - Pick next 3.1 issue to work on closing
 
+Other action items from last meeting
+1. Sandy - Go over new website
+
+Issues not covered in last meeting
+1. Bob - have finalized tutorial posted. Discuss having one of us present at monthly session.
+1. Bob - issue of needing AWS and more permanent hosting of some HAPI servers and services
+1. Bob - `T00:00:00.Z` question
+1. Jon - update on SPASE issue (https://github.com/spase-group/spase-base-model/issues). Should we make a copy and create our own DOI if no action in another month?
+
+New Issues:
+2. Bob - Discuss https://github.com/hapi-server/server-bugs/
 
 # 2022-06-27
 
 Priority action items:
-1. Bob - provide draft for [#136](https://github.com/hapi-server/data-specification/issues/136). Attempt to close issue at this meeting.
-1. All - Pick next issue to close out.
+1. Bob - provide draft for [#136](https://github.com/hapi-server/data-specification/issues/136). Attempt to close issue at this meeting. **Bob will send email with link to pull request asking for comment.**
+1. All - Pick next issue to close out. **We added [issue #115](https://github.com/hapi-server/data-specification/issues/115) to the [3.1 list](https://github.com/hapi-server/data-specification/milestone/9). Jon will send a draft pull request out before the next meeting.**
 
 Other issues:
-1. Bob - update on updates of hapi-server.org/servers that he said would be complete by this meeting
-1. Bob - have finalized tutorial posted. Discuss having one of us present at monthly session
+1. Bob - update on updates of hapi-server.org/servers that he said would be complete by this meeting. **See the new checkboxes under Options. New options include showing requests made, a link to the verifier when a dataset is selected, and a link to http://hapi-server.org/urlwatcher when a server is selected.**
+1. Bob - have finalized tutorial posted. Discuss having one of us present at monthly session. **Jon will make a decision for next meeting soon.**
 1. Bob - issue of needing AWS and more permanent hosting of some HAPI servers and services
 1. Bob - `T00:00:00.Z` question
-1. Sandy - update on logo revisions
-1. Sandy - update on website revisions
-1. Sandy - report on GitHub discussions option for general communication with users
-1. Jon - update on SPASE issue (https://github.com/spase-group/spase-base-model/issues). Should we make a copy and create our own DOI if no action in another month?
-1. Jeremy - show web app that uses HAPI data 
-1. Jon and Sandy - discussion of GAMERA HAPI server
+1. Sandy - update on logo revisions **Sandy will post logo to the hapiserver.org.github.io repository.**
+1. Sandy - update on website revisions **We decided to move a way from Jekyll. Sandy will develop new page in personal repo for us to review.**
+1. Sandy - report on GitHub discussions option for general communication with users. **Sandy has activated. Bob will put link on https://hapi-server.org/ page.**
+1. Jon - update on SPASE issue (https://github.com/spase-group/spase-base-model/issues). Should we make a copy and create our own DOI if no action in another month? **We discussed, but I don't recall what we concluded.**
+1. Jeremy - show web app that uses HAPI data. **Jeremy demonstrated _Jeremy - POST URL_**
+1. Jon and Sandy - discussion of GAMERA HAPI server. **They are creating a HAPI server. Bob's student Eric Winters is working on. We discussed how it would work.**
 
 # 2022-06-20
 
