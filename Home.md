@@ -1,14 +1,14 @@
 # HAPI data specification Wiki
 
-Discussion topics that are more broad or longer lived than [issues](https://github.com/hapi-server/data-specification/issues).
+Discussion topics that are broader or longer lived than [issues](https://github.com/hapi-server/data-specification/issues).
+
+[[Telecon Notes|telecon-notes]]
 
 [[2021 HAPI Development Ideas|2021-HAPI-Development-Ideas]]
 
 [[Implementation Notes|implementation-notes]]
 
 [[Development Plan and Community Activities|hapi-activities]]
-
-[[Telecon Notes|telecon-notes]]
 
 [[Extension Requests and Ideas|extension-notes]]
 
