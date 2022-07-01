@@ -15,7 +15,9 @@ Issues not covered in last meeting
 1. Jon - update on SPASE issue (https://github.com/spase-group/spase-base-model/issues). Should we make a copy and create our own DOI if no action in another month?
 
 New Issues:
-2. Bob - Discuss https://github.com/hapi-server/server-bugs/
+1. Bob - Discuss https://github.com/hapi-server/server-bugs/
+1. Posting links to presentations on web page. Better to post a search link to NASA ADS so list won't go out-of-date?
+
 
 # 2022-06-27
 
