@@ -17,7 +17,8 @@ Issues not covered in last meeting
 New Issues:
 1. Bob - Discuss https://github.com/hapi-server/server-bugs/
 1. Posting links to presentations on web page. Better to post a search link to NASA ADS so list won't go out-of-date?
-
+1. Bob - Discuss O'Brien's use of HAPI for CCMC runs (proposal)
+1. Bob - Discuss O'Brien's thoughts about extensions for subsetting
 
 # 2022-06-27
 
