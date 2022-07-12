@@ -1,7 +1,9 @@
 # 2022-07-11
 
 Priority Issues (last 3.1 issue)
+1. All - Final review of [issue #117](https://github.com/hapi-server/data-specification/issues/117) [pull request](https://github.com/hapi-server/data-specification/pull/145)
 1. All - Discuss [issue #115](https://github.com/hapi-server/data-specification/issues/115)
+1. Jon - Community forum plan for August
 
 Updates:
 * Sandy: Web page
