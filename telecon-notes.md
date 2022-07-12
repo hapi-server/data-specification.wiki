@@ -1,12 +1,31 @@
 # 2022-07-11
 
+Priority Issues (last 3.1 issue)
+1. All - Discuss [issue #115](https://github.com/hapi-server/data-specification/issues/115)
+
+Issues not covered in last meeting
+1. Bob - have finalized tutorial posted. Discuss having one of us present at monthly session.
+1. Bob - issue of needing AWS and more permanent hosting of some HAPI servers and services
+1. Bob - `T00:00:00.Z` question
+1. Jon - update on SPASE issue (https://github.com/spase-group/spase-base-model/issues). Should we make a copy and create our own DOI if no action in another month?
+
+New Issues:
+1. Bob - Discuss https://github.com/hapi-server/server-bugs/
+1. Posting links to presentations on web page. Better to post a search link to NASA ADS so list won't go out-of-date?
+1. Bob - Discuss O'Brien's use of HAPI for CCMC runs (proposal)
+1. Bob - Discuss O'Brien's thoughts about extensions for subsetting
+
+# 2022-07-11
+
 Priority Issues
-1. Bob - Discuss pull request for [#136](https://github.com/hapi-server/data-specification/issues/136)
-1. Jon - Discuss [issue #115](https://github.com/hapi-server/data-specification/issues/115)
-1. All - Pick next 3.1 issue to work on closing
+1. Bob - Discuss pull request for [#136](https://github.com/hapi-server/data-specification/issues/136) **Closed and merged**
+1. Jon - Discuss [issue #117](https://github.com/hapi-server/data-specification/issues/117) **Will close after final review next meeting**
+1. All - Discussed issue [issue #115](https://github.com/hapi-server/data-specification/issues/115)
 
 Other action items from last meeting
-1. Sandy - Go over new website
+1. Sandy - Go over new website **No updates on web site, but he uploaded logos to** https://github.com/hapi-server/hapi-server.github.io/tree/master/logos
+
+**None of the following were covered**
 
 Issues not covered in last meeting
 1. Bob - have finalized tutorial posted. Discuss having one of us present at monthly session.
