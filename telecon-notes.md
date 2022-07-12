@@ -3,11 +3,14 @@
 Priority Issues (last 3.1 issue)
 1. All - Discuss [issue #115](https://github.com/hapi-server/data-specification/issues/115)
 
+Updates:
+* Sandy: Web page
+* Jon - update on SPASE issue (https://github.com/spase-group/spase-base-model/issues). Should we make a copy and create our own DOI if no action in another month?
+
 Issues not covered in last meeting
 1. Bob - have finalized tutorial posted. Discuss having one of us present at monthly session.
 1. Bob - issue of needing AWS and more permanent hosting of some HAPI servers and services
 1. Bob - `T00:00:00.Z` question
-1. Jon - update on SPASE issue (https://github.com/spase-group/spase-base-model/issues). Should we make a copy and create our own DOI if no action in another month?
 
 New Issues:
 1. Bob - Discuss https://github.com/hapi-server/server-bugs/
