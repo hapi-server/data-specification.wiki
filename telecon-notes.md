@@ -6,7 +6,8 @@ Priority Issues (last 3.1 issue)
 1. Jon - Community forum plan for August
 
 Updates:
-* Sandy: Web page
+* Jeremy - CAIO server
+* Sandy - Web page
 * Jon - update on SPASE issue (https://github.com/spase-group/spase-base-model/issues). Should we make a copy and create our own DOI if no action in another month?
 
 Issues not covered in last meeting
