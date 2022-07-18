@@ -1,4 +1,4 @@
-# 2022-07-11
+# 2022-07-18
 
 Priority Issues (last 3.1 issue)
 1. All - Final review of [issue #117](https://github.com/hapi-server/data-specification/issues/117) [pull request](https://github.com/hapi-server/data-specification/pull/145)
