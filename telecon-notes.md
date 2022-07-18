@@ -1,4 +1,22 @@
+# 2022-07-25
+
+Agenda: 
+
+Focus on the coord frame issue.
+
+Quick Updates:
+* Jeremy - CAIO server (Cluster server at ESAC)
+* Jon - outcome of SPASE meeting July 21 about DOI to reference for coord frames
+
+New Issues if we have time:
+1. Bob - Discuss https://github.com/hapi-server/server-bugs/
+1. Posting links to presentations on web page. Better to post a search link to NASA ADS so list won't go out-of-date?
+1. Bob - Discuss O'Brien's use of HAPI for CCMC runs (proposal)
+1. Bob - Discuss O'Brien's thoughts about extensions for subsetting
+
+
 # 2022-07-18
+
 
 Priority Issues (last 3.1 issue)
 1. All - Final review of [issue #117](https://github.com/hapi-server/data-specification/issues/117) [pull request](https://github.com/hapi-server/data-specification/pull/145)
@@ -6,20 +24,32 @@ Priority Issues (last 3.1 issue)
 1. Jon - Community forum plan for August
 
 Updates:
-* Jeremy - CAIO server
-* Sandy - Web page
+* Jeremy - CAIO server (Cluster server at ESAC)
+* Sandy - Web page with Brent Smith
 * Jon - update on SPASE issue (https://github.com/spase-group/spase-base-model/issues). Should we make a copy and create our own DOI if no action in another month?
 
 Issues not covered in last meeting
-1. Bob - have finalized tutorial posted. Discuss having one of us present at monthly session.
+1. Bob - have finalized tutorial posted. Discuss having one of us present at monthly session. https://github.com/hapi-server/tutorial-python
 1. Bob - issue of needing AWS and more permanent hosting of some HAPI servers and services
-1. Bob - `T00:00:00.Z` question
+1. Bob - `T00:00:00.Z` question; no libraries seem to accept this (especially JavaScript in Bob's test suite; Python code also fails on it); libraries all want `T00:00:00.0Z` or `T00:00:00Z`; even though it seems like a legitimate value, since no libraries accept it, we should modify our own regex to not allow this one as legit
 
-New Issues:
-1. Bob - Discuss https://github.com/hapi-server/server-bugs/
-1. Posting links to presentations on web page. Better to post a search link to NASA ADS so list won't go out-of-date?
-1. Bob - Discuss O'Brien's use of HAPI for CCMC runs (proposal)
-1. Bob - Discuss O'Brien's thoughts about extensions for subsetting
+Notes:
+* Pull request for #117 - final tweaks on tick marks (a few are one char too early), then good to go
+* CIAO server - need to check with ESAC still
+* HAPI Community Forum, 11am Eastern : August 9:  HAPI NN presentation by Travis Hammond; Question about putting things on common time grid?  Could Travis show that too?
+* HAPI Community Forum for September (Jon out that week): Java server by Jeremy; short blurb from Jeremy within a few weeks
+* Action item: APL set up HAPI server and give Bob W account; multiple angles for doing this -- possibly use HelioCloud, either the GSFC instance or the APL instance!
+* Related: is there place to get ephemeris data and coord transform matrices (see also SSCWeb Coord calculator and SPICE/NAIF WebGeoCalc); these are not HAPI servers; this could be a great Heliophysics Tools and Methods proposal, or SPDF could do this.
+* locations of WebGeoCalc:  https://wgc2.jpl.nasa.gov:8443/webgeocalc/documents/api-info.html
+* location of SSCWeb coord calculator: https://sscweb.gsfc.nasa.gov/cgi-bin/CoordCalculator.cgi
+* Generic need is for users who would want to put up a HAPI Server - can we support that? (a pre-configured AHPI-focused set of capabilities)
+* Jeremy's heretical question: do we want to drop Day-of-Year acceptance for time values?  No. Jeremy will find libraries that don't support it
+
+
+
+
+
+
 
 # 2022-07-11
 
