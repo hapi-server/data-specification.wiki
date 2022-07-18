@@ -5,6 +5,7 @@ Agenda:
 Focus on the coord frame issue.
 
 Quick Updates:
+* People's thoughts about server-bugs repo for issue tracking
 * Jeremy - CAIO server (Cluster server at ESAC)
 * Jon - outcome of SPASE meeting July 21 about DOI to reference for coord frames
 
@@ -44,7 +45,7 @@ Notes:
 * location of SSCWeb coord calculator: https://sscweb.gsfc.nasa.gov/cgi-bin/CoordCalculator.cgi
 * Generic need is for users who would want to put up a HAPI Server - can we support that? (a pre-configured AHPI-focused set of capabilities)
 * Jeremy's heretical question: do we want to drop Day-of-Year acceptance for time values?  No. Jeremy will find libraries that don't support it
-
+* Discussion of server-bugs; do we want to keep using Bob's repo for server issues; half turn out to be client but some are server things that we need track outside of email;
 
 
 
