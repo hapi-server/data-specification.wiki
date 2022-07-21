@@ -1,13 +1,15 @@
 # 2022-07-25
-
 Agenda: 
 
 Focus on the coord frame issue.
 
-Quick Updates:
+Updates
+* Jon: Completion of [issue #117](https://github.com/hapi-server/data-specification/issues/117) [pull request](https://github.com/hapi-server/data-specification/pull/145)
 * People's thoughts about server-bugs repo for issue tracking
 * Jeremy - CAIO server (Cluster server at ESAC)
 * Jon - outcome of SPASE meeting July 21 about DOI to reference for coord frames
+* Bob - COSPAR updates
+* Sandy - New web page overview. Were SEO tags and mobile device friendliness lost? Some incremental improvements, but still looks like designed by a scientist; my recollection for the objective of revision was to make it look like it was not designed by a scientist ...
 
 New Issues if we have time:
 1. Bob - Discuss https://github.com/hapi-server/server-bugs/
@@ -15,9 +17,7 @@ New Issues if we have time:
 1. Bob - Discuss O'Brien's use of HAPI for CCMC runs (proposal)
 1. Bob - Discuss O'Brien's thoughts about extensions for subsetting
 
-
 # 2022-07-18
-
 
 Priority Issues (last 3.1 issue)
 1. All - Final review of [issue #117](https://github.com/hapi-server/data-specification/issues/117) [pull request](https://github.com/hapi-server/data-specification/pull/145)
