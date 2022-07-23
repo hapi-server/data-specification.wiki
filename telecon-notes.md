@@ -5,6 +5,7 @@ Focus on the coord frame issue.
 
 Updates
 * Jon: Completion of [issue #117](https://github.com/hapi-server/data-specification/issues/117) [pull request](https://github.com/hapi-server/data-specification/pull/145) (last week mentioned that he found a typo but had issues with committing)
+* All - Post presentations and news on web page
 * Jon: ISWAT update
 * People's thoughts about server-bugs repo for issue tracking
 * Jeremy - CAIO server (Cluster server at ESAC)
