@@ -4,7 +4,8 @@ Agenda:
 Focus on the coord frame issue.
 
 Updates
-* Jon: Completion of [issue #117](https://github.com/hapi-server/data-specification/issues/117) [pull request](https://github.com/hapi-server/data-specification/pull/145)
+* Jon: Completion of [issue #117](https://github.com/hapi-server/data-specification/issues/117) [pull request](https://github.com/hapi-server/data-specification/pull/145) (last week mentioned that he found a typo but had issues with committing)
+* Jon: ISWAT update
 * People's thoughts about server-bugs repo for issue tracking
 * Jeremy - CAIO server (Cluster server at ESAC)
 * Jon - outcome of SPASE meeting July 21 about DOI to reference for coord frames
