@@ -11,7 +11,7 @@ Updates
 * People's thoughts about server-bugs repo for issue tracking
 * Jeremy - CAIO server (Cluster server at ESAC)
 * Jon - outcome of SPASE meeting July 21 about DOI to reference for coord frames
-* Bob - COSPAR updates
+* Bob - COSPAR updates - ESA and Trieste Solar Radio System 
 * Sandy - New web page overview. Were SEO tags and mobile device friendliness lost? Some incremental improvements, but still looks like designed by a scientist; my recollection for the objective of revision was to make it look like it was not designed by a scientist ...
 
 New Issues if we have time:
