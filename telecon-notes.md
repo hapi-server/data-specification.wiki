@@ -3,7 +3,7 @@
 Notes:
 
 15 minutes on updates
-* COSPAR update; several folks are mentioning HAPI; ESA Space Weather Service Network (Alexi Glover and Ralf Keil)[https://app.cospar-assembly.org/2022/browser/presentation/31930] have HAPI server - the require log in; API credientially is complex and requires account and additional software. Bob suggested that this system could leverage what Arnaud's team is doing, allowing for open access (special permission was given for the ESAC team to use HAPI with no login)
+* COSPAR update; several folks are mentioning HAPI; ESA Space Weather Service Network [Alexi Glover and Ralf Keil](https://app.cospar-assembly.org/2022/browser/presentation/31930) have HAPI server - the requires log in; API credientially is complex and requires account and additional software (OpenAM). Bob suggested that this system could leverage what Arnaud's team is doing, allowing for open access (special permission was given for the ESAC team to use HAPI with no login)
 * Radio Science talk by Marco Molinaro who is using HAPI; Bob will follow up and invite Marco to a HAPI telecon
 * Jeremy heard from ESAC
 
