@@ -1,5 +1,27 @@
+
+
+
 # 2022-07-25
+
+Notes:
+
+15 minutes on updates
+* COSPAR update; several folks are mentioning HAPI; ESA (names?  Bob has these and will add them) looking for an API - they are restricting access to users who log in; an ESA HAPI implementation (not at ESAC) is complex and seems not to work well; Bob suggested that this system leverage what Arnaud's team is doing, allowing for open access (special permission was given for the ESAC team to use HAPI with no login)
+* Radio Science talk by Marco Molinaro who is using HAPI; Bob will follow up and invite Marco to a HAPI telecon
+* Jeremy heard from ESAC
+
+
+
+
+Action items:
+* Jeremy to follow up with Beatriz in mid-August; ESA has permission to use HAP on their server and intends to "bu August"
+* DataShop dumps full stack trace - security issue? Eventually DataShop will move to a new server at AWS (different deployment scheme from APL)
+
+
+
 Agenda: 
+
+
 
 Focus on the coord frame issue.
 
