@@ -7,6 +7,7 @@ Updates
 * Jon: Completion of [issue #117](https://github.com/hapi-server/data-specification/issues/117) [pull request](https://github.com/hapi-server/data-specification/pull/145) (last week mentioned that he found a typo but had issues with committing)
 * All - Post presentations and news on web page
 * Jon: ISWAT update
+* Jon: Need to deal with DataShop. Has been down for a month; move out of production server list?
 * People's thoughts about server-bugs repo for issue tracking
 * Jeremy - CAIO server (Cluster server at ESAC)
 * Jon - outcome of SPASE meeting July 21 about DOI to reference for coord frames
