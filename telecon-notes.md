@@ -1,9 +1,34 @@
+# 2022-08-01
+
+* Finish [issue #115](https://github.com/hapi-server/data-specification/issues/115)
+* Do we all agree to disallow `T00:00:00.Z`?
+
+Action items from last week:
+* Jon: DataShop down. Remove from production server list; dumps full stack trace - security issue? Eventually, DataShop will move to a new server at AWS (different deployment scheme from APL)
+* Jon: Completion of [issue #117](https://github.com/hapi-server/data-specification/issues/117) [pull request](https://github.com/hapi-server/data-specification/pull/145) (last week mentioned that he found a typo but had issues with committing)
+* Jon - Next community forum plan?
+* Jon: Completion of [issue #117](https://github.com/hapi-server/data-specification/issues/117) [pull request](https://github.com/hapi-server/data-specification/pull/145) (last week mentioned that he found a typo but had issues with committing)
+
+Updates
+* Jon - outcome of SPASE meeting July 21 about DOI to reference for coord frames
+* Jon - ISWAT update
+
+New Issues if we have time
+1. All - AGU presentations?
+1. All - Thoughts about server-bugs repo for issue tracking
+1. Sandy - New web page overview. Were SEO tags and mobile device friendliness lost? Some incremental improvements, but still looks like designed by a scientist; my recollection for the objective of revision was to make it look like it was not designed by a scientist ...
+1. All - Posting presentations and news on web page
+1. Bob - Discuss https://github.com/hapi-server/server-bugs/
+1. Posting links to presentations on web page. Better to post a search link to NASA ADS so list won't go out-of-date?
+1. Bob - Discuss O'Brien's use of HAPI for CCMC runs (proposal)
+1. Bob - Discuss O'Brien's thoughts about extensions for subsetting
+
 # 2022-07-25
 
 Notes:
 
 15 minutes on updates
-* COSPAR update; several folks are mentioning HAPI; ESA Space Weather Service Network [Alexi Glover and Ralf Keil](https://app.cospar-assembly.org/2022/browser/presentation/31930) have HAPI server - the requires log in; API credientially is complex and requires account and additional software (OpenAM). Bob suggested that this system could leverage what Arnaud's team is doing, allowing for open access (special permission was given for the ESAC team to use HAPI with no login)
+* COSPAR update; several folks are mentioning HAPI; ESA Space Weather Service Network [Alexi Glover and Ralf Keil](https://app.cospar-assembly.org/2022/browser/presentation/31930) have HAPI server - the requires log in; API credentialing is complex and requires account and additional software (OpenAM). Bob suggested that this system could leverage what Arnaud's team is doing, allowing for open access (special permission was given for the ESAC team to use HAPI with no login). However, because some of the data is real-time, this may not be possible.
 * Radio Science talk by Marco Molinaro who is using HAPI; Bob will follow up and invite Marco to a HAPI telecon
 * Jeremy heard from ESAC
 
