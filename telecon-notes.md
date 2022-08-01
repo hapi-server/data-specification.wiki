@@ -9,13 +9,13 @@ Action items from last week:
 * Jon: Completion of [issue #117](https://github.com/hapi-server/data-specification/issues/117) [pull request](https://github.com/hapi-server/data-specification/pull/145) (last week mentioned that he found a typo but had issues with committing)
 * Jon - Next community forum plan?
 * Jon: Completion of [issue #117](https://github.com/hapi-server/data-specification/issues/117) [pull request](https://github.com/hapi-server/data-specification/pull/145) (last week mentioned that he found a typo but had issues with committing)
-* Jeremy - Look into finding catalog of time series; maybe consider adding HAPI as an input format? http://www.star.bris.ac.uk/~mbt/topcat/
  
 Updates
 * Jon - outcome of SPASE meeting July 21 about DOI to reference for coord frames
 * Jon - ISWAT update
 
 New Issues if we have time
+1. Look into finding catalog of time series; maybe consider adding HAPI as an input format? http://www.star.bris.ac.uk/~mbt/topcat/
 1. All - Thoughts about server-bugs repo for issue tracking
 1. Sandy - New web page overview. Were SEO tags and mobile device friendliness lost? Some incremental improvements, but still looks like designed by a scientist; my recollection for the objective of revision was to make it look like it was not designed by a scientist ...
 1. All - Posting presentations and news on web page
