@@ -1,5 +1,25 @@
-# 2022-08-01
+# 2022-08-08
+Agenda:
+* demo of HAPI aliveness tester
+* pass through of HAPI Community Forum presentation on HAPI-NN mechanism
+* approve pull request for issue #115 if it's not done over email
 
+# 2022-08-01
+Action items:
+* Jon: attend SPASE meeting on 8/4 and request DOI for individual releases; mention broken links in docs about coordinate frames - those should all be DOIs, also there is inconsistent referencing
+* Jon: merge pull request for issue #117
+* Jon: finalize issue #115
+* Bob: create issue for disallowing `00:00:00.Z` and add to spec
+* routinely put on future agendas (3x per year?): updates to recent presentations
+* Bob: will start by requesting presentation links now from people
+
+Discussions:
+* P. O'Brien and also B. Smith both working on using HAPI for model output  runs - let's keep them coordinated
+* P. O'Brien and OpenAPI - he will try and work on it; OpenAPI explorations by Bob - looks like we could map HAPI to this! Bob will consult with him on this
+* NOAA in R. Redmon's group; working on API for REST services; 
+
+
+Agenda:
 * Finish [issue #115](https://github.com/hapi-server/data-specification/issues/115)
 * Do we all agree to disallow `T00:00:00.Z`?
 * List out AGU presentations: Jon: 1. HAPI Spec update 2. DataAdapters Project
@@ -16,12 +36,12 @@ Updates
 
 New Issues if we have time
 1. Look into finding catalog of time series; maybe consider adding HAPI as an input format? http://www.star.bris.ac.uk/~mbt/topcat/
-1. All - Thoughts about server-bugs repo for issue tracking
+1. All - Thoughts about server-issues repo for issue tracking
 1. Sandy - New web page overview. Were SEO tags and mobile device friendliness lost? Some incremental improvements, but still looks like designed by a scientist; my recollection for the objective of revision was to make it look like it was not designed by a scientist ...
 1. All - Posting presentations and news on web page
-1. Bob - Discuss https://github.com/hapi-server/server-bugs/
+1. Bob - Discuss https://github.com/hapi-server/server-issues/
 1. Posting links to presentations on web page. Better to post a search link to NASA ADS so list won't go out-of-date?
-1. Bob - Discuss O'Brien's use of HAPI for CCMC runs (proposal)
+1. Bob - Discuss O'Brien's use of HAPI for CCMC runs (proposal):  OpenAPI version of HAPI for use in micro services
 1. Bob - Discuss O'Brien's thoughts about extensions for subsetting
 
 # 2022-07-25
