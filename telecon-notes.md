@@ -4,14 +4,13 @@
 * Do we all agree to disallow `T00:00:00.Z`?
 * List out AGU presentations: Jon: 1. HAPI Spec update 2. DataAdapters Project
 
-
-
 Action items from last week:
 * Jon: DataShop down. Remove from production server list; dumps full stack trace - security issue? Eventually, DataShop will move to a new server at AWS (different deployment scheme from APL)
 * Jon: Completion of [issue #117](https://github.com/hapi-server/data-specification/issues/117) [pull request](https://github.com/hapi-server/data-specification/pull/145) (last week mentioned that he found a typo but had issues with committing)
 * Jon - Next community forum plan?
 * Jon: Completion of [issue #117](https://github.com/hapi-server/data-specification/issues/117) [pull request](https://github.com/hapi-server/data-specification/pull/145) (last week mentioned that he found a typo but had issues with committing)
-
+* Jeremy - Look into finding catalog of time series; maybe consider adding HAPI as an input format? http://www.star.bris.ac.uk/~mbt/topcat/
+ 
 Updates
 * Jon - outcome of SPASE meeting July 21 about DOI to reference for coord frames
 * Jon - ISWAT update
