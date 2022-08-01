@@ -2,6 +2,9 @@
 
 * Finish [issue #115](https://github.com/hapi-server/data-specification/issues/115)
 * Do we all agree to disallow `T00:00:00.Z`?
+* List out AGU presentations: Jon: 1. HAPI Spec update 2. DataAdapters Project
+
+
 
 Action items from last week:
 * Jon: DataShop down. Remove from production server list; dumps full stack trace - security issue? Eventually, DataShop will move to a new server at AWS (different deployment scheme from APL)
@@ -14,7 +17,6 @@ Updates
 * Jon - ISWAT update
 
 New Issues if we have time
-1. All - AGU presentations?
 1. All - Thoughts about server-bugs repo for issue tracking
 1. Sandy - New web page overview. Were SEO tags and mobile device friendliness lost? Some incremental improvements, but still looks like designed by a scientist; my recollection for the objective of revision was to make it look like it was not designed by a scientist ...
 1. All - Posting presentations and news on web page
