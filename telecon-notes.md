@@ -3,8 +3,10 @@ Agenda:
 * demo of HAPI aliveness tester
 * pass through of HAPI Community Forum presentation on HAPI-NN mechanism
 * approve pull request for issue #115 if it's not done over email
+* Discuss https://www.nsf.gov/geo/geo-ci/index.jsp
 
 # 2022-08-01
+
 Action items:
 * Jon: attend SPASE meeting on 8/4 and request DOI for individual releases; mention broken links in docs about coordinate frames - those should all be DOIs, also there is inconsistent referencing
 * Jon: merge pull request for issue #117
@@ -17,7 +19,6 @@ Discussions:
 * P. O'Brien and also B. Smith both working on using HAPI for model output  runs - let's keep them coordinated
 * P. O'Brien and OpenAPI - he will try and work on it; OpenAPI explorations by Bob - looks like we could map HAPI to this! Bob will consult with him on this
 * NOAA in R. Redmon's group; working on API for REST services; 
-
 
 Agenda:
 * Finish [issue #115](https://github.com/hapi-server/data-specification/issues/115)
