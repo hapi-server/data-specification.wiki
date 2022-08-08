@@ -7,7 +7,7 @@ Agenda:
 
 Action items:
 * (Jon and Bob) final tweaks to coord frame stuff (schema rework and then a few edits)
-* 9Jon and Bob) make change log (hopefully as collection of pull requests)
+* (Jon and Bob) make change log (hopefully as collection of pull requests)
 * (Jeremy) look at TopCat - can a HAPI reader be added to this application?  (TopCat is still under active development!)
 * (Bob) how hard would a pass-through server be for reading VOTable input and transforming it into HAPI
 
