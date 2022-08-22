@@ -1,9 +1,21 @@
 # 2022-08-22
 
 News:
-Jeremy:  heard from Mark Taylor, developer of TopCat, who has heard of HAPI but not  implemented it yet; check about this via Baptiste at IDEA meeting in October
-Bob: explored Kepler data via FITS (which supports time series tables)
-Santiago: number of tic marks on LISIRD data is way too large (
+* Jeremy:  heard from Mark Taylor, developer of TopCat, who has heard of HAPI but not  implemented it yet; check about this via Baptiste at IDEA meeting in October
+* Bob: explored Kepler data via FITS (which supports time series tables)
+* Santiago: number of tic marks on LISIRD data is way too large (
+
+Questions / Discussion:
+* if other time systems or time units are present, HAPI could show those as parameter columns that are time values with different units; the units is the place to capture the time system; other time-related metadata could be made optional
+* if you could go BJD to TT, then CDFlib could go TT to UTC
+* should HAPI support a URL type to support links; maybe not use the `data` endpoint; maybe use a `list` endpoint? (that could list files such as event, event lists, image links) helpful for generating lists of input files as a kind of what to 
+* could HAPI capture images so that pixels are registered?
+* FITS references:
+* https://fits.gsfc.nasa.gov/fits_wcs.html
+* https://www.aanda.org/articles/aa/pdf/2015/02/aa24653-14.pdf
+* https://www.aanda.org/articles/aa/full_html/2015/02/aa24653-14/aa24653-14.html
+* ISTP Guidelines TIME_BASE, TIME_SCALE, REFERENCE_POSITION, UNITS, BIN_LOCATION
+* https://spdf.gsfc.nasa.gov/istp_guide/vattributes.html
 
 Agenda for next time:
 * review fix of time length in CDAWeb server: https://git.mysmce.com/spdf/hapi-nand/-/issues/10
