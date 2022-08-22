@@ -3,7 +3,8 @@
 News:
 * Jeremy:  heard from Mark Taylor, developer of TopCat, who has heard of HAPI but not  implemented it yet; check about this via Baptiste at IDEA meeting in October
 * Bob: explored Kepler data via FITS (which supports time series tables)
-* Santiago: number of tic marks on LISIRD data is way too large (
+* Santiago: number of tic marks on LISIRD data is way too large (*Action item* Post issue to https://github.com/hapi-server/plot-python)
+* *Action item* (Bob) Close loop on https://github.com/hapi-server/data-specification/discussions/147 
 
 Questions / Discussion:
 * if other time systems or time units are present, HAPI could show those as parameter columns that are time values with different units; the units is the place to capture the time system; other time-related metadata could be made optional
