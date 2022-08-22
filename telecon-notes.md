@@ -1,3 +1,15 @@
+# 2022-08-22
+
+News:
+Jeremy:  heard from Mark Taylor, developer of TopCat, who has heard of HAPI but not  implemented it yet; check about this via Baptiste at IDEA meeting in October
+Bob: explored Kepler data via FITS (which supports time series tables)
+Santiago: number of tic marks on LISIRD data is way too large (
+
+Agenda for next time:
+* review fix of time length in CDAWeb server: https://git.mysmce.com/spdf/hapi-nand/-/issues/10
+* start advertising about HAPI on Helionauts
+* Bob to talk about "H-API" for use of HAPI with FITS
+
 # 2022-08-08
 Agenda:
 * demo of HAPI aliveness tester
