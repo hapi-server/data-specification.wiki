@@ -1,7 +1,7 @@
 # 2022-08-29
 
 * New issue: https://github.com/hapi-server/data-specification/issues/148
-* Review fix of time length in CDAWeb server: https://git.mysmce.com/spdf/hapi-nand/-/issues/10
+* Review fix of time length in CDAWeb server
 * Migrating a HAPI server best practices: https://groups.io/g/hapi-dev/message/289
 
 Updates:
