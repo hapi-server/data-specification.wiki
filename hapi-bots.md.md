@@ -5,3 +5,5 @@ https://github.com/hapi-server/servers/blob/master/all.txt
 
 # hapibot-a
 This bot runs once per hour, reaching out to known servers (in all.txt).  It retrieves a catalog and attempts a download of some random data set.  See https://github.com/spalacios23/HAPI-Server-Tester and the clone https://github.com/jbfaden/HAPI-Server-Tester.  This will be run and reported here (https://jfaden.net/jenkins/job/test-hapi-servers/) when the test is mature.
+
+Please contact Jeremy Faden (faden at cottagesystems.com) to report and problems or inconvenience caused by this bot.
