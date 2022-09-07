@@ -1,12 +1,29 @@
+# 2022-09-09
+
+# Server update best practices document?
+# Any update on fix of time length in CDAWeb server
+# Close out https://github.com/hapi-server/data-specification/issues/148 based on discussion at last telecon.
+# Bob made commits to https://github.com/hapi-server/data-specification/discussions/147. Several items need discussion. Will wait until Jon is back on.
+# HAPI as core PyHC package
+# Jeremy - any updates on Santiago's code?
+
+Still Pending:
+* Jon's meeting with Aaron
+* Jon: attend SPASE meeting on 8/4 and request DOI for individual releases; mention broken links in docs about coordinate frames - those should all be DOIs, also there is inconsistent referencing
+* Jon: merge pull request for issue #117
+* Bob: create issue for disallowing `00:00:00.Z` and add to spec
+* Bob: Send request for recent presentations
+* Bob: Respond to H-API email
+
 # 2022-08-29
 
-* New issue: https://github.com/hapi-server/data-specification/issues/148
-* Review fix of time length in CDAWeb server
-* Migrating a HAPI server best practices: https://groups.io/g/hapi-dev/message/289
+* New issue: https://github.com/hapi-server/data-specification/issues/148 
+* Review fix of time length in CDAWeb server (Jeremy will look into it and also the issue of the server locking up every day when catalog is updated.)
+* Migrating a HAPI server best practices: https://groups.io/g/hapi-dev/message/289 (Doug said he would wait to update current HAPI server until new server has same data.)
 
 Updates:
 
-* Jeremy: Any updates from ESA?
+* Jeremy: Any updates from ESA? (Update: They are still working on it.)
 * Bob made commits to https://github.com/hapi-server/data-specification/discussions/147. Several items need discussion. Will wait until Jon is back on.
 
 Still Pending:
