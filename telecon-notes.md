@@ -3,7 +3,7 @@
 1. Server update best practices document?
 1. Any update on fix of time length in CDAWeb server
 1. Close out https://github.com/hapi-server/data-specification/issues/148 based on discussion at last telecon.
-1. Bob made commits to https://github.com/hapi-server/data-specification/discussions/147. Several items need discussion. Will wait until Jon is back on.
+1. Bob made commits to https://github.com/hapi-server/data-specification/pull/132/commits. Several items need discussion. Will wait until Jon is back on.
 1. HAPI as core PyHC package
 1. Jeremy - any updates on Santiago's code?
 
