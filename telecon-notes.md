@@ -1,5 +1,8 @@
+# 2022-09-25
+1. Discuss Eelco's hapi-dev email
+
 # 2022-09-19
-1. everyone approved the idea of HAPI being puilled into PyHC as a core package.  Bob to report back to Shaun about that.
+1. everyone approved the idea of HAPI being pulled into PyHC as a core package.  Bob to report back to Shaun about that.
 1. Doug Lindholm is interested in making LASP's LaTiS3 server (which is still in development) a generic HAPI server.  IT is very close to this, so we hope to do an HTM proposal on it. Doug to pursue this with Bob and Jeremy.
 1. Jeremy can share with Doug his upcoming HAPI server overview (to be given at the IHDEA meeting in a few weeks)
 1. Bob has made extensive comments / revisions on Jon's coord frame pull request. Jon to review.
