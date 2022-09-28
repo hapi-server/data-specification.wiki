@@ -1,3 +1,6 @@
+# 2022-10-01
+Discuss Nov. Hackathon email from Julie
+
 # 2022-09-25
 1. Discuss Eelco's hapi-dev email
 
