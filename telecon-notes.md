@@ -1,3 +1,15 @@
+# 2022-10-17
+Topics:
+1. I’d like to set up a meeting time with Eelco about some of the ideas he has on standards for different cadences. This needs to be earlier in the European day!
+2. I can give a brief report on the outcome of the IHDEA meeting.  There’s a working group meeting on registries, and we need that.
+I think a federated approach is best, where there is a central copy of all HAPI servers, but every HAPI server keeps a copy of this list, and thus can know about all the others.
+This is sort of what we are doing now, but we don’t’ really have mechanisms for letting people browse or find multiple HAPI servers, since we’ve stayed away from the search problem and focused on access.
+3. At some point, we need to go over al ist of things to focus on for the next release.
+4. Discuss PyHC stuff: Nov. Hackathon email from Julie and the movement of HAPI into the PyHC core
+5. move the meeting into practical tasks involved in getting 3.1 finalized
+
+
+
 # 2022-10-08
 agenda for next time:\
 Discuss Nov. Hackathon email from Julie
