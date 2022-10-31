@@ -4,6 +4,10 @@ Agenda:
 
 The coord frames branch is now merged into the main branch, and the list of changes for 3.1 is added, so we are ready to approve 3.1 for release. We will need a new directory for 3.1, and we need to update the web site.
 
+Questions about release:
+ - ok to edit TOC with new changelog element (or does Bob need to do that?)
+ - created wiki page for new release steps (needs review)
+
 Also, we can assemble our topics for the discussion Thursday with Eelco and others about future HAPI features. Here’s what I recall:
 - linking datasets on a server based on different cadences
 - how to use HAPI for images and other items that have a duration
