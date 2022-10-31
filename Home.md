@@ -4,6 +4,8 @@ Discussion topics that are broader or longer lived than [issues](https://github.
 
 [[Telecon Notes|telecon-notes]]
 
+[[New Release Procedures|new-release-procedures]]
+
 [[2021 HAPI Development Ideas|2021-HAPI-Development-Ideas]]
 
 [[Implementation Notes|implementation-notes]]
