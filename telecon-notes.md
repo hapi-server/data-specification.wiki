@@ -1,3 +1,25 @@
+# 2022-10-31
+
+Agenda:
+
+The coord frames branch is now merged into the main branch, and the list of changes for 3.1 is added, so we are ready to approve 3.1 for release. We will need a new directory for 3.1, and we need to update the web site.
+
+Also, we can assemble our topics for the discussion Thursday with Eelco and others about future HAPI features. Here’s what I recall:
+- linking datasets on a server based on different cadences
+- how to use HAPI for images and other items that have a duration
+- managing dataset-specific options – is there a way to do this that does not mess up the standard?
+- can the nice display client used at JNKI be isolated as a separate open-source mechanism for the display of HAPI data?
+
+Finally, we can talk about future proposals people are contemplating.
+
+Action items remaining:
+Jon: new YouTube account, PyHC hacdk-a-thon agenda
+
+# 2022-10-24 
+
+no meeting
+
+
 # 2022-10-17
 Topics:
 1. I’d like to set up a meeting time with Eelco about some of the ideas he has on standards for different cadences. This needs to be earlier in the European day!  (Oct 27 Thu at 9am, alternate is Oct 26 Wed, 9am both time are Eastern)\
@@ -31,7 +53,7 @@ Done - HAPI moved to PyHC core packages!
 
 List of actions:
 Jon: send Julie hackathon note
-Jon: migrate YouTiube account; HAPI YouTube account needs re-doing since current account no longer accessible.
+Jon: migrate YouTube account; HAPI YouTube account needs re-doing since current account no longer accessible.
 Jon: finalize 3.1 and release
 
 
