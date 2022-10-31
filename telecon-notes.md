@@ -12,12 +12,17 @@ Also, we can assemble our topics for the discussion Thursday with Eelco and othe
 - linking datasets on a server based on different cadences
 - how to use HAPI for images and other items that have a duration
 - managing dataset-specific options – is there a way to do this that does not mess up the standard?
-- can the nice display client used at JNKI be isolated as a separate open-source mechanism for the display of HAPI data?
+- can the nice display client used at KNMI be isolated as a separate open-source mechanism for the display of HAPI data?
 
 Finally, we can talk about future proposals people are contemplating.
 
 Action items remaining:
-Jon: new YouTube account, PyHC hacdk-a-thon agenda
+Jon: new YouTube account, talk to Julie about PyHC hack-a-thon topics (HAPI looking doubtful)
+
+Discussion:
+
+LATiS has some internal merging capabilites, server-side, where you could (eventually) merge different streams via a post request
+
 
 # 2022-10-24 
 
