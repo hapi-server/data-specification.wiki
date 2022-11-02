@@ -9,17 +9,23 @@
 * Commit message should start with `Typo`, `Clarifications`, `Restructuring`
 * Commit directly to master
 
-
-When making a new release of HAPI:
+# New Release
 
 In the dev folder
 1. make sure all the TOC links work in the dev spec document, especially if there were sections added in the middle that affect subsequent numbering
-1. update the "Significant Changes to Specification" portion of the dev spec document to list all changes
-1. also update the changelog.md to list the changes, with potentially more details than are put into the spec document
 1. check out the project locally; create a new dir for the new release;
 1. copy the dev version of the spec into the new directory and rename it with the right version tag
+
+## Changelog
+1. Put link to total diff since last release
+1. Itemized list pointing to diffs that require schema updates
+1. Itemized list pointing to clarifications
+1. Itemized list of non-backwards compatible changes
+1. also update the changelog.md to list the changes, with potentially more details than are put into the spec document
 1. copy the dev version of the changelog (no need to rename)
 1. commit and push the changes
-1. update the hapi-server.org web page
-1. update the README.md file for the project
+1. update the "Significant Changes to Specification" portion of the dev spec document to list all changes and point to location in changelog.md
 
+## Update references to new release
+1. update the [hapi-server.org web page](https://github.com/hapi-server/hapi-server.github.io)
+1. update the [README.md file for the project](https://github.com/hapi-server/data-specification/blob/master/README.md)
