@@ -7,6 +7,71 @@ Agenda:
  - Anyone want to push some proposals? HAPI amalgamator, client development to bolster / improve the KNMI open source tool and make it a stand-along capability for any HAPI server, other ideas?
 
 
+Wow - lots of discussion today on all kinds of ideas for managing linkages between datasets and parameters.
+
+Solar imagery could be served by HAPI, since the VSO has a nearly identical request interface:  t1, t2, dataset. 
+But note that for solar images, there is at least one other key request parameter: wavelength.  This is so fundamental that maybe a server could adtervise this as a separate `capabilities` option. But then really each of those different wavelengths probably has different time stamps, so ins't each cadnece really a different dataset? LASP treats solar image datasets this way (each dataset contains just one wavelength set of images).
+
+Also, if we allow for additional request parameters, this opens the can of worms for other non-standard request parameters, so it would need to be done very carefully, i.e., there shoudl be a very strict way to do it that ensures that leaving those extra parameters off means you still have a fuly fucntional HAPI server.  I (Jon V) am actauly against adding any kind of optional reuqest parametrs, since it realy messes up the interoperability of HAPI, and that is whe whole point.
+
+If a dataset really does have just one time column and different wavelengths in different columns, then there could be advertised `predefinedSubsets` of a dataset that return just the items relevant for that subset.  This is kind of generic, in that you might want just the "magnetometere data" subset, or just the "ephemeris" subset, or just the wavelnegth=XYZ microns" dataset.
+
+
+Here's my partial summary, starting with a high level list of possible approaches:
+
+1. datasets can be linked linked via a post-fix on the dataset name using an ISO duration; this works now, but is too fragile / difficult to enforce, so no one wants to do just this; we still think datasets should be named this way for clarity
+1. advertising within the `info` response of a single dataset that there are other versions available; this would involve some kind of `otherCadences` block that lists the other datasets; complications quickly arise if the other cadence datsets
+1. we could also link individual parameters in a similar way: this parameter has another cadence version available in this other dataset (and it also has another name in that datset, and by the way, here is what the other cadence is)
+1. we could expose different cadences as possible discrete filters on a standardized averaging filter that is exposed in the `capabilities` response; averaging is so fundamental for time series data, that allowing servers to optionally support averaging could be reasonable
+1. there was interest by several folks (Jeremy, Doug, and Eelco's software used this) to have averaged datasets also offer min/max/std_dev, etc; so there was interest in being able to express that certain parameters are actually statistical quantities resulting from other parameters in another dataset
+
+If datasets are related by different cadences, then in the `info` block for high-res DSNAME datset:
+```
+"otherCadences": {
+[ 
+  { "server": "URL",  "dataset": DSNAME_PT1M },
+  { "server": "URL",  "dataset": DSNAME_P1D }
+}
+```
+Note that you should not list the cadence of the other dataset, since that is available in the `info` response for that dataset. There are other problems with this approach: the averaged datasets will have extra parameters (avg, min max, std_dev, maybe some uncertainties). This block has to be repolicated in multiple `info` responses.
+
+**What we realized eventually is that these linkages really do not belong in the `info` response for a particular dataset, since they are introducing dependencies into that info response from outside.**  The `info` response should only be about the data it is describing. The linkages belong at a higher level, perhaps through another endpoint. This `semantics` endpoint would be responsible for capturing the meanings of datasets and parameters, as well as connections between datasets, both at the full dataset level (different cadences with the same exact parameters), and potentially also at the parameter level (these parameters are statistical values from some higher time resolution parameters). This would need some thought.  It might be possible to also start including our science data interfaces concepts at this level:  this collection of parameters identifies a magnetic field vector; this set represents an energetic particle spectrum; this set is a plasma wave spectrum; this set is a spacecraft ephemeris. 
+
+Things we don't want to forget:
+1. we need a way to indicate that a datasets has a fixed, regular cadence (actually, why do we need this? client should always code defensively against "phase shifts" in supposedly regular data. I think this is an analysis issue and not a data serving issue)
+1. we already have a `cadence` keyword, so we could add a `fixedCadence` keyword, or a `minCadence` and `maxCadence` and if those are the same, then clients can assume that the cadence is fixed
+
+
+**Here is the next thing to try:** 
+ What would this extra endpoint look like for a known case: ground magnetometer data at three cadences: 1sec, 1 min, 1 hour
+
+`http://server.org/hapi/semantics`
+
+```
+"relationships": [
+ { "alternateCadences" :
+     { "highestResolution": { "server": "URL", "dataset": "DSNAME_PT1S" },
+       "otherCadences": [ { "server": "URL", "dataset": "DSNAME_PT1M"},
+                          { "server": "URL", "dataset": "DSNAME_P1D"} ]
+       "parameterLinkages": {
+            // maybe have ways to indicate that parameters in this dataset are averages of the highest resolution?
+        }
+     }
+  }
+] 
+```
+
+Or just have a way to indicate that `parameters` in one datset are linked to other datasets through various enumerated relationship, like `isAverage` or `isMin`, or `isMax`, or `isStdDev`.
+
+```
+"relationships": [
+ { "isAverage" : { "source": { "server": "URL", "dataset": "DSNAME"}, "derived": {"server": "URL", "dataset": "DSNAME_PT1M"} } },
+ { "isAverage" : { "source": { "server": "URL", "dataset": "DSNAME"}, "derived": {"server": "URL", "dataset": "DSNAME_P1D"} } }
+] 
+```
+
+
+
 # 2022-10-31
 
 Agenda:
