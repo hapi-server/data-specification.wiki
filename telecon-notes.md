@@ -10,22 +10,22 @@ Agenda:
 Wow - lots of discussion today on all kinds of ideas for managing linkages between datasets and parameters.
 
 Solar imagery could be served by HAPI, since the VSO has a nearly identical request interface:  t1, t2, dataset. 
-But note that for solar images, there is at least one other key request parameter: wavelength.  This is so fundamental that maybe a server could adtervise this as a separate `capabilities` option. But then really each of those different wavelengths probably has different time stamps, so ins't each cadnece really a different dataset? LASP treats solar image datasets this way (each dataset contains just one wavelength set of images).
+But note that for solar images, there is at least one other key request parameter: wavelength.  This is so fundamental that maybe a server could advertise this as a separate `capabilities` option. But then really each of those different wavelengths probably has different time stamps, so ins't each cadence really a different dataset? LASP treats solar image datasets this way (each dataset contains just one wavelength set of images).
 
-Also, if we allow for additional request parameters, this opens the can of worms for other non-standard request parameters, so it would need to be done very carefully, i.e., there shoudl be a very strict way to do it that ensures that leaving those extra parameters off means you still have a fuly fucntional HAPI server.  I (Jon V) am actauly against adding any kind of optional reuqest parametrs, since it realy messes up the interoperability of HAPI, and that is whe whole point.
+Also, if we allow for additional request parameters, this opens the can of worms for other non-standard request parameters, so it would need to be done very carefully, i.e., there should be a very strict way to do it that ensures that leaving those extra parameters off means you still have a fully functional HAPI server.  I (Jon V) am actually against adding any kind of optional request parameters, since it really messes up the interoperability of HAPI, and that is the whole point.
 
-If a dataset really does have just one time column and different wavelengths in different columns, then there could be advertised `predefinedSubsets` of a dataset that return just the items relevant for that subset.  This is kind of generic, in that you might want just the "magnetometere data" subset, or just the "ephemeris" subset, or just the wavelnegth=XYZ microns" dataset.
+If a dataset really does have just one time column and different wavelengths in different columns, then there could be advertised `predefinedSubsets` of a dataset that return just the items relevant for that subset.  This is kind of generic, in that you might want just the "magnetometere data" subset, or just the "ephemeris" subset, or just the wavelength=XYZ microns" dataset.
 
 
-Here's my partial summary, starting with a high level list of possible approaches:
+For the dicussion about linking datasets of different candences, here's my partial summary, starting with a high level list of possible approaches:
 
 1. datasets can be linked linked via a post-fix on the dataset name using an ISO duration; this works now, but is too fragile / difficult to enforce, so no one wants to do just this; we still think datasets should be named this way for clarity
-1. advertising within the `info` response of a single dataset that there are other versions available; this would involve some kind of `otherCadences` block that lists the other datasets; complications quickly arise if the other cadence datsets
-1. we could also link individual parameters in a similar way: this parameter has another cadence version available in this other dataset (and it also has another name in that datset, and by the way, here is what the other cadence is)
+1. advertising within the `info` response of a single dataset that there are other versions available; this would involve some kind of `otherCadences` block that lists the other datasets; complications quickly arise if the other cadence datasets
+1. we could also link individual parameters in a similar way: this parameter has another cadence version available in this other dataset (and it also has another name in that dataset, and by the way, here is what the other cadence is)
 1. we could expose different cadences as possible discrete filters on a standardized averaging filter that is exposed in the `capabilities` response; averaging is so fundamental for time series data, that allowing servers to optionally support averaging could be reasonable
 1. there was interest by several folks (Jeremy, Doug, and Eelco's software used this) to have averaged datasets also offer min/max/std_dev, etc; so there was interest in being able to express that certain parameters are actually statistical quantities resulting from other parameters in another dataset
 
-If datasets are related by different cadences, then in the `info` block for high-res DSNAME datset:
+If datasets are related by different cadences, then in the `info` block for high-res DSNAME daatset:
 ```
 "otherCadences": {
 [ 
@@ -33,7 +33,7 @@ If datasets are related by different cadences, then in the `info` block for high
   { "server": "URL",  "dataset": DSNAME_P1D }
 }
 ```
-Note that you should not list the cadence of the other dataset, since that is available in the `info` response for that dataset. There are other problems with this approach: the averaged datasets will have extra parameters (avg, min max, std_dev, maybe some uncertainties). This block has to be repolicated in multiple `info` responses.
+Note that you should not list the cadence of the other dataset, since that is available in the `info` response for that dataset. There are other problems with this approach: the averaged datasets will have extra parameters (avg, min max, std_dev, maybe some uncertainties). This block has to be replicated in multiple `info` responses.
 
 **What we realized eventually is that these linkages really do not belong in the `info` response for a particular dataset, since they are introducing dependencies into that info response from outside.**  The `info` response should only be about the data it is describing. The linkages belong at a higher level, perhaps through another endpoint. This `semantics` endpoint would be responsible for capturing the meanings of datasets and parameters, as well as connections between datasets, both at the full dataset level (different cadences with the same exact parameters), and potentially also at the parameter level (these parameters are statistical values from some higher time resolution parameters). This would need some thought.  It might be possible to also start including our science data interfaces concepts at this level:  this collection of parameters identifies a magnetic field vector; this set represents an energetic particle spectrum; this set is a plasma wave spectrum; this set is a spacecraft ephemeris. 
 
@@ -61,7 +61,7 @@ Things we don't want to forget:
 ] 
 ```
 
-Or just have a way to indicate that `parameters` in one datset are linked to other datasets through various enumerated relationship, like `isAverage` or `isMin`, or `isMax`, or `isStdDev`.
+Or just have a way to indicate that `parameters` in one dataset are linked to other datasets through various enumerated relationship, like `isAverage` or `isMin`, or `isMax`, or `isStdDev`.
 
 ```
 "relationships": [
@@ -95,7 +95,7 @@ Jon: new YouTube account, talk to Julie about PyHC hack-a-thon topics (HAPI look
 
 Discussion:
 
-LATiS has some internal merging capabilites, server-side, where you could (eventually) merge different streams via a post request
+LATiS has some internal merging capabilities, server-side, where you could (eventually) merge different streams via a post request
 
 
 # 2022-10-24 
