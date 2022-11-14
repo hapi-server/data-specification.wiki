@@ -1,3 +1,14 @@
+# 2022-11-14
+
+Agenda:
+1. pick meeting time once or twice per months for European participation; choose some of these times, and then we can ask for preferences form our friends across the pond
+1. any topics for next HAPI community forum? Maybe pass since AGU? But we di not have one in November.
+1. HAPI 3.1 release still not actually done - mored in changelog cleanup
+1. new rigour being applied for all new changes to the spec: significant changes must come through a PR tied to an issue, and the merge of that PR should be done to squash the commits to a single commit on the master branch; there is a page for instructions: 
+1. does anyone want to work on a proposal to extend and standardize Eelco's tool (assuming he wants to do this)?
+1. continue disucssion of linking datasets by cadence; potential `semantics` endpoint
+1. new topic: federated HAPI servers:  add another endpoint so servers can advertise the other HAPI servers they know about
+
 # 2022-11-07
 
 Agenda:
