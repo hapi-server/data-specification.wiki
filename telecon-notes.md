@@ -2,12 +2,37 @@
 
 Agenda:
 1. pick meeting time once or twice per months for European participation; choose some of these times, and then we can ask for preferences form our friends across the pond
-1. any topics for next HAPI community forum? Maybe pass since AGU? But we di not have one in November.
-1. HAPI 3.1 release still not actually done - mored in changelog cleanup
-1. new rigour being applied for all new changes to the spec: significant changes must come through a PR tied to an issue, and the merge of that PR should be done to squash the commits to a single commit on the master branch; there is a page for instructions: 
-1. does anyone want to work on a proposal to extend and standardize Eelco's tool (assuming he wants to do this)?
-1. continue disucssion of linking datasets by cadence; potential `semantics` endpoint
-1. new topic: federated HAPI servers:  add another endpoint so servers can advertise the other HAPI servers they know about
+2. any topics for next HAPI community forum? Maybe pass since AGU? But we di not have one in November.
+3. HAPI 3.1 release still not actually done - mired in changelog cleanup
+4. new rigor being applied for all new changes to the spec: significant changes must come through a PR tied to an issue, and the merge of that PR should be done to squash the commits to a single commit on the master branch; there is a page for instructions: 
+5. does anyone want to work on a proposal to extend and standardize Eelco's tool (assuming he wants to do this)?
+6. continue discussion of linking datasets by cadence; potential `semantics` endpoint
+7. new topic: federated HAPI servers:  add another endpoint so servers can advertise the other HAPI servers they know about
+
+Outcomes:
+1. about the alt. meeting time: Jon will make Doodle poll to find an alternate, European-focused time for the HAPI telecon
+2. no December HAPI Community forum; will shoot for a HAPI focused model-data comparison presentation in January; Jon and Sandy to meet with Brent and Eric about their uses of HAPI for GAMERA output; have Rebecca R. and maybe others from CCMC (Darren?) also attend for discussion on how best to sue HAPI for model output; recall there are at least 2 ways HAPI can be used for presenting model output:
+    * have HAPI serve the simulated measurement data along a spacecraft trajectory (to be compared with actual data measured along that trajectory)
+    * have HAPI serve out model data at each time step; the density parameter is a huge variable with the density for every point int he grid; the grid would need to be non-time-varying for HAPI to serve it sensibly (or at least easily)
+3. Jon to release 3.1 with regularized changelog
+4. people agreed about using PRs with collapsed commits to document all spec changes; spelling chnges (i.e., inconsequential changes) should still be done as needed - there are ways to merge these to other branches easily enough
+5. Bob may work on this, possibly after the break
+6. lot of discussion - see below 
+7. only mentioned at the end; requiring  a PR on `all.txt` is not terrible.  Having another endpoint `otherservers` would be simple enough.
+
+About linking datasets via cadence:
+
+Still went back and forth about having very basic cadence connection in the `info`, but because this introduces two-way links, it gets messy fast.
+
+There are difficulties with the `semantics` endpoint:
+ * someone has to maintain this because of potential broken links, assuming we allow links to datasets on other servers
+ * for large data providers, there could potentially be a huge number of entries in the `semantics` endpoint - who will make this metadata?
+ * Jon and Jeremy to meet this week to make progress on a trial approach that we can discuss next week
+
+Other actions:
+1. Jeremy to see about addig a PNG with the most recent test results from serers in `all.txt` to the README.md page for the `servers` repo
+1. that same README.md needs instsructions on how to add your own HAPI server to the `all.txt` file via a PR
+
 
 # 2022-11-07
 
