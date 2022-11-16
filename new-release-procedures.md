@@ -1,6 +1,6 @@
 # Corrections or clarifications to point release
 
-* Create branch 3.0.X
+* Create branch 3.X.Y
 * Squashed pull request
 * Merge edits into dev as appropriate
 
@@ -20,8 +20,7 @@ In the dev folder
 1. check out the project locally; create a new dir for the new release;
 1. copy the dev version of the spec into the new directory and rename it with the right version tag
 
-
-The changelog can be updated first invthe dev folder, and once all mods are done, then copy it to the new directory.
+The changelog can be updated first in the dev folder, and once all mods are done, then copy it to the new directory.
 
 ## Changelog
 1. Put link to total diff since last release
@@ -36,3 +35,7 @@ The changelog can be updated first invthe dev folder, and once all mods are done
 ## Update references to new release
 1. update the [hapi-server.org web page](https://github.com/hapi-server/hapi-server.github.io)
 1. update the [README.md file for the project](https://github.com/hapi-server/data-specification/blob/master/README.md)
+
+# After release
+
+Create a new branch, e.g., 3.2.0. Modify the dev README to have 3.2.0-dev in the header.
