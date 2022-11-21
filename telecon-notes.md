@@ -1,3 +1,17 @@
+# 2022-11-21
+
+
+1. HAPI 3.1 now released
+1. Linking datasets by cadence
+1. Future of open tickets - need to go through and prioritize; small group do this first (probably January)
+1. 
+
+Discussion Topics:
+1. DevOps - ways to streamline releases:
+  a. make sure all future checking tied to issues and squash-merged PRs 
+  a. version numbers replaceable by REGEX
+1. cadences
+
 # 2022-11-14
 
 Agenda:
