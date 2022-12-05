@@ -1,4 +1,19 @@
+@ 2022-12-19
+
+We will meet. Topics: start priority list!
+
 # 2022-12-05
+
+Topics for today - looking ahead to next year:
+* lots of discussion about how to manage complexity of metadata additions (like cadence likages); the cadnece stuff is close, and could best be decided on if we had a good straw man to analyze (this will be next year).
+* need a prioritization of existing issues for 3.2 - a mix of hard and easy, so we don't spin wheels on all hard things!
+* allow a new way to add capabilities using `x_new_endopint` that lets us (and others!) try new things that build on HAPI
+* thing about new hapi-focused APIs that are related, like a file finder service, or an image serving service (need lots of input from VSO, since they actually have this already - maybe see if they want it generified)
+* 
+
+Action items:
+* Jon - PDF on Zenodo
+* Bob - JSON schema for 3.1 (should this go on Zenodo?)
 
 agenda items for today:
 1. short review of where we are on issue #78 https://github.com/hapi-server/data-specification/issues/78 
