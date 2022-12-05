@@ -1,3 +1,28 @@
+# 2022-12-05
+
+agenda items for today:
+1. short review of where we are on issue #78 https://github.com/hapi-server/data-specification/issues/78 
+2. Need PDF of 3.1 spec on Zenodo – I can do that if no one else wants to
+3. AGU plans – let’s meet at the posters!
+4. List of HAPI posters at AGU:
+
+* SH42E-2339: Increasing Heliophysics Python Library Interoperability Through Datamodel Adapters
+  + Sandy Antunes
+  + Poster Hall‚ Hall - A - McCormick Place, Thu, Dec 15, 9:00am - 12:30pm  (Central)
+* SH52A-66: Making Heliophysics Data Easier to Use: Updates on the HAPI Specification
+  + Jon Vandegriff
+  + Screen 0066‚ Poster Hall‚ Digital Poster Monitor Zone 4 - McCormick Place, Fri, Dec 16, 9:00am - 12:30pm  (Central)
+* SH52A-72: Accessing Data at PDS/PPI Using the Heliophysics Application Programmer’s Interface (HAPI)
+  +  Steve Joy
+  +  Screen 0072‚ Poster Hall‚ Digital Poster Monitor Zone 4 - McCormick Place, Fri, Dec 16, 9:00am - 12:30pm  (Central)
+* SH41C-02: HAPI-NN: Neural Network Training and Testing Package for HAPI Users
+  + Travis Hammond
+  + Online Only, SH41C-02, Thu, Dec 15, 8:10am - 8:20am  (Central)
+* SH45B-02: Taming the Monster: GAMERA model access using Heliophysics Standards
+  + Brent Smith
+  + McCormick Place - S403a, Thu, Dec 15, 2:55pm - 3:05pm  (Central)
+
+
 # 2022-11-21
 
 
