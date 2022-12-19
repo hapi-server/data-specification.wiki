@@ -15,7 +15,6 @@ See these:
 https://github.com/hapi-server/data-specification/issues/68
 https://github.com/hapi-server/data-specification/wiki/cache-specification
 
-
 Image serving ideas I had at the AGU:
 People are definitely going to do this, so we need to provide guidance. Rob Redmon at NOAA said his team doesn’t want to use HAPI since it doesn’t support images, so I think since Eelco has figured a way already to support space weather imagery, we should capture that, make it official, and emphasize it to Rob, so that the NOAA missions will be able to leverage HAPI.
  
