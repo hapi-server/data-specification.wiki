@@ -24,7 +24,7 @@ The changelog can be updated first in the dev folder, and once all mods are done
 
 ## Changelog
 1. Put link to total diff since last release
-1. Itemized list pointing to diffs that require schema updates
+1. Itemized list pointing to diffs that require schema updates (each pull request has the link of changes in the pull request)
 1. Itemized list pointing to clarifications
 1. Itemized list of non-backwards compatible changes
 1. also update the changelog.md to list the changes, with potentially more details than are put into the spec document
