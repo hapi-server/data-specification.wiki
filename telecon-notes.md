@@ -1,4 +1,12 @@
+# 2023-01-09
+
+Agenda:
+ * Continue with priority list of issues for 3.2 (don't get too ambitious; set hard deadline of June 1)
+ * Check up on issue #148 and issue #130
+
 # 2022-12-19
+
+Action items: all - consider issue list and select things to focus on by June 1 for 3.2
 
 Topics: start priority list!
  
