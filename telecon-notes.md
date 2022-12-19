@@ -1,6 +1,25 @@
 # 2022-12-19
 
-We will meet. Topics: start priority list!
+Topics: start priority list!
+ 
+The next HAPI community forum on Jan 10, 11am:  Brent Smith and HAPI use int he Cloud for data - model comparisons.
+ 
+Bob and I can report on our conversation this morning with Simon from the Inter-magnet project.  He’s been brought out of retirement for some specific development, one of which is adding HAPI, so that’s great.
+
+Usage statistics for attribution are going to be key for Intermagnet and others too, likely.
+One solution is to have the cache still hit the server which just says that the cache is up to date, but the server can then note the request and log it. This is consistent with what we are doing now where it's up to servers to do this.
+
+One idea (Bernie is doing this already): use the if-modified-since
+
+See these:
+https://github.com/hapi-server/data-specification/issues/68
+https://github.com/hapi-server/data-specification/wiki/cache-specification
+
+
+Image serving ideas I had at the AGU:
+People are definitely going to do this, so we need to provide guidance. Rob Redmon at NOAA said his team doesn’t want to use HAPI since it doesn’t support images, so I think since Eelco has figured a way already to support space weather imagery, we should capture that, make it official, and emphasize it to Rob, so that the NOAA missions will be able to leverage HAPI.
+ 
+
 
 # 2022-12-05
 
