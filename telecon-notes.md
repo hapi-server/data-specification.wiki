@@ -10,6 +10,8 @@
 
 ### Jon:
 
+Email about Zenodo, changelog, and releases
+
 https://github.com/hapi-server/data-specification/issues/134 (HAPI responses should include the JSON schema reference)
 
 https://github.com/hapi-server/data-specification/issues/57 (should HAPI metadata include details on numeric precision?)
