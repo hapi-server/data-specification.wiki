@@ -24,7 +24,7 @@ https://github.com/hapi-server/data-specification/issues/130
 
 ### Bob:
 
-3.1.1: https://github.com/hapi-server/data-specification/issues/155 (Clarifications on response formats)
+3.2: https://github.com/hapi-server/data-specification/issues/155 (Clarifications on response formats). Should this be put in 3.1.1?
 
 3.1.1: https://github.com/hapi-server/data-specification/issues/97 (clarify error states for time-related error codes 1402 through 1405)
 
