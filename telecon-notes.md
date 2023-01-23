@@ -34,6 +34,8 @@ https://github.com/hapi-server/data-specification/issues/130
 
 Discuss
 
+Keeping a list of people who we have met with and where discussion left off. We should revisit list to determine if a follow-up is needed.
+
 My Priority list for 3.2 (with the rule that if it isn't finished by June 1st, it gets moved to 3.3):
 
 https://github.com/hapi-server/data-specification/issues/131 (Citation required aka Terms of Use)
