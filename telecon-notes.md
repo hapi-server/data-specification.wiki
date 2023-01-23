@@ -1,3 +1,15 @@
+# 2023-01-23
+
+Agenda
+
+ * Intermagnet update
+ * HAPI servers and certificates
+ * PHP HAPI server - has anyone looked at it yet? list with other servers?
+ * pull request for `hapidump`
+ * survey results for time range error code
+ * outstanding issues
+
+
 # 2023-01-16
 
 ## Open Action Items
