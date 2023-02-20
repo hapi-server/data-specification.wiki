@@ -1,3 +1,25 @@
+# 2023-02-20
+
+Discussed Issue #97 and approved and merge Pull Request #163
+https://github.com/hapi-server/data-specification/issues/97
+
+Talked about Issue #153
+https://github.com/hapi-server/data-specification/issues/153
+Needs something added to capabilities endpoint to indicate of servers can list everything in the catalog.
+
+Dove into details of implementing Issue #116
+https://github.com/hapi-server/data-specification/issues/116
+See the ticket for what we decided.  (Hint: we won't add a new type, but add an optional 1stringInfo` block to indicate a string is a URI.)
+
+Simon let us know that the Intermagnet HAPI server is now live.  Pending a last check with the verifier, we will add this to the list of production servers!
+
+Also, Simon will talk at next week's meeting to describe his experience implementing HAPI for Intermagnet.
+
+Action Items:
+Jon to discuss with Doug about attending Space Weather Week with a promotion / marketing hat on to see where else HAPI can help.
+Potential future HAPI community forum on the uses of HAPI by scientists - showcasing what data is available.
+
+
 # 2023-01-23
 
 Agenda
