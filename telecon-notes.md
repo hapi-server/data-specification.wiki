@@ -1,3 +1,7 @@
+# 2023-03-07
+
+Discuss Julie's email for PyHC meeting.
+
 # 2023-02-20
 
 Discussed Issue #97 and approved and merge Pull Request #163
