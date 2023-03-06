@@ -7,7 +7,8 @@ Agenda:
    * April -- Simon and Intermagnet
    * May - Presentation of HAPI 3.2 with images capability (preview of PyHC meeting material)
 1. Issue #116 - pull request is there -0 are we ready to commit? what about adding a `base` option for `uri` stringType? (Jeremy has test server)
-1. Go over the list of outstanding issues for 3.2 and 3.3; are we moving fast enough to get to 3.1 
+1. Go over the list of outstanding issues for 3.2 and 3.3; are we moving fast enough to get to 3.1
+ * https://github.com/hapi-server/data-specification/wiki/Issues-prioritization-for-future-HAPI-Releases
 1. a meeting on Wed at 3pm seems to work well for making progress; I suggest we pick an issue and try to close it on Wed.
 1. if time, these items:
 1. PHP server - is that integrated yet?
