@@ -1,5 +1,22 @@
 # 2023-03-07
 
+talk about HAPI presence at GEM / SHINE /CEDAR / PyHC
+
+# 2023-03-07
+
+
+Action items:
+
+1. Jeremy to add to pull request for images / URIs about an optional `base` attribute int he `stringType` for `uri`. The base should be a directory (not filename fragment) and should include a trailing slash so that base + uri string is exactly the URI to get (no need for clients to insert a "/" in between); consult Telco on this to see if he would use it or likes it
+1. Bob to update pull request for catalog listing of `info` content; maybe have different catalog levels? consider what to put in `capabilities` endpoint
+1. Jon and Bob to coordinate son who to attend the PyHC, CEDAR, GEM, SHINE meetings.
+1. Jon to send Wed 4pm meeting invite to work on open pull requests
+1. HAPI community forum - OK to move to 2nd Tuesday; topics to consider: Brent and GAMERA HAPI; Simon and Intermagnet; new HAPI features for 3.2; HAPI JavaScript plotting client; the new PHP server
+1. Jon to set up meeting with Rob R
+1. Jon to set up meeting with SunPy / fido developers to talk about image / uri serving
+
+
+
 Agenda:
 1. Issue #116 (images and URIs) - pull request is there - are we ready to commit? what about adding a `base` option for `uri` stringType? (Jeremy has test server)
 1. issue #153 (catalog lists all info) - pull request is there too
