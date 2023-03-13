@@ -2,6 +2,10 @@
 
 talk about HAPI presence at GEM / SHINE /CEDAR / PyHC
 
+Ready for pull request: issue #131
+
+easier ones: schema reference, 
+
 # 2023-03-07
 
 talk about HAPI presence at GEM / SHINE /CEDAR / PyHC
