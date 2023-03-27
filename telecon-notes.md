@@ -1,10 +1,18 @@
 # 2023-03-27
 
 Agenda:
+* any DASH sessions on HAPI or data services in general (including fido, EPN-TAP, etc)? Not yet... so could Doug push for this?
 * issue #116 - ISO times are just string, so should this just be another specialty string type, or is ISO time special enough that we keep it separate? 
 * HAPI interpolator using Kamodo code: https://www.youtube.com/watch?v=p5HlAGRZGuc
-* availability discussion
-* separate meeting for closing out 116: Tues 4pm EDT, or Thu 2pm EDT or later
+* availability info discussion - issue #70
+* separate meeting for refining 116
+
+Action items:
+* Doug to seek inspiration for HAPI session at DASH
+* new ticket for additional types (or does one exist?)
+* new ticket for moving `timeStampLocation` into a specific time parameter
+* Thu 3pm, Jon and Jeremy to talk about issue #116
+
 
 # 2023-03-13
 
