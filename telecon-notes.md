@@ -1,3 +1,18 @@
+# 2023-04-27
+
+* approved PR for issue #116
+* OpenAPI and HAPI – looking for overalp (Bob talked to Eugene Yu about this)
+* Issue #70 for availability files – define this using a schema concept; also could do this with file listings and image listings; and eventually for science data types
+* Other outstanding issues – which ones to target for a May 1 release of 3.2
+
+The PR for issue #116 about adding images via URI strings is ready to approve.
+https://github.com/hapi-server/data-specification/pull/166
+
+The branch of the spec with the changes is here:
+https://github.com/hapi-server/data-specification/blob/issue-116/hapi-dev/HAPI-data-access-spec-dev.md
+
+
+
 # 2023-03-27
 
 Agenda:
