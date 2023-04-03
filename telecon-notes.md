@@ -1,6 +1,6 @@
-# 2023-04-27
+# 2023-04-03
 
-* approved PR for issue #116
+* vote / approve PR for issue #116
 * OpenAPI and HAPI – looking for overalp (Bob talked to Eugene Yu about this)
 * Issue #70 for availability files – define this using a schema concept; also could do this with file listings and image listings; and eventually for science data types
 * Other outstanding issues – which ones to target for a May 1 release of 3.2
