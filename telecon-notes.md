@@ -11,6 +11,11 @@ https://github.com/hapi-server/data-specification/pull/166
 The branch of the spec with the changes is here:
 https://github.com/hapi-server/data-specification/blob/issue-116/hapi-dev/HAPI-data-access-spec-dev.md
 
+Action items:
+* Jeremy: tweak appendix entry about HAPI robots: https://github.com/hapi-server/data-specification/blob/hapi-robots-statement-bug-148/hapi-dev/HAPI-data-access-spec-dev.md#85-robot-clients-should-identify-themselves
+* Jon: move all 3.x milestones to 3.3
+* Scott to provide example of complex number for defining issue #112
+
 
 
 # 2023-03-27
