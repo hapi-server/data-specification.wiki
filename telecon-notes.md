@@ -1,3 +1,8 @@
+# 2023-04-10
+
+* Plan for [PyHC 2023 meeting](https://heliopython.org/meetings/spring2023/)?
+* Schedule meeting with Eugene Yu
+
 # 2023-04-03
 
 * vote / approve PR for issue #116
@@ -12,6 +17,7 @@ The branch of the spec with the changes is here:
 https://github.com/hapi-server/data-specification/blob/issue-116/hapi-dev/HAPI-data-access-spec-dev.md
 
 Action items:
+
 * Jeremy: tweak appendix entry about HAPI robots: https://github.com/hapi-server/data-specification/blob/hapi-robots-statement-bug-148/hapi-dev/HAPI-data-access-spec-dev.md#85-robot-clients-should-identify-themselves
 * Jon: move all 3.x milestones to 3.3
 * Scott to provide example of complex number for defining issue #112
