@@ -1,3 +1,7 @@
+# 2023-04-24
+
+* Finish [Ping Issue](https://github.com/hapi-server/data-specification/blob/135-way-to-ping-server/hapi-dev/HAPI-data-access-spec-dev.md#33-about) and make merge pull request.
+
 # 2023-04-10
 
 * Plan for [PyHC 2023 meeting](https://heliopython.org/meetings/spring2023/)?
