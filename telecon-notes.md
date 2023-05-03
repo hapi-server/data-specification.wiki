@@ -1,3 +1,16 @@
+# 2023-05-08
+
+* Finalize plan for PyHC, CDAR, GEM, Shine
+* Follow-ups: 1. Status of PHP HAPI server 2. Real-time stream of HAPI data
+* Discuss assignments for [last 3.2 issue](https://github.com/hapi-server/data-specification/issues/171#issuecomment-1533784343)
+
+# 2023-04-31
+
+Action items to complete before next meeting:
+
+1. Bob - Move schema from verifier repo to [data-specification-schema](https://github.com/hapi-server/data-specification-schema)
+2. Jon - Create pull request for [Issue 131](https://github.com/hapi-server/data-specification/issues/131) so we can close in next telecon
+
 # 2023-04-24
 
 * Finish [Ping Issue](https://github.com/hapi-server/data-specification/blob/135-way-to-ping-server/hapi-dev/HAPI-data-access-spec-dev.md#33-about) and make merge pull request.
@@ -26,8 +39,6 @@ Action items:
 * Jon: move all 3.x milestones to 3.3
 * Scott to provide example of complex number for defining issue #112
 
-
-
 # 2023-03-27
 
 Agenda:
@@ -42,7 +53,6 @@ Action items:
 * new ticket for additional types (or does one exist?)
 * new ticket for moving `timeStampLocation` into a specific time parameter
 * Thu 3pm, Jon and Jeremy to talk about issue #116
-
 
 # 2023-03-13
 
@@ -201,8 +211,6 @@ https://github.com/hapi-server/data-specification/wiki/cache-specification
 
 Image serving ideas I had at the AGU:
 People are definitely going to do this, so we need to provide guidance. Rob Redmon at NOAA said his team doesn’t want to use HAPI since it doesn’t support images, so I think since Eelco has figured a way already to support space weather imagery, we should capture that, make it official, and emphasize it to Rob, so that the NOAA missions will be able to leverage HAPI.
- 
-
 
 # 2022-12-05
 
