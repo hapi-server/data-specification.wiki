@@ -1,5 +1,6 @@
 # 2023-05-08
 * Jeremy - find datasets with time varying bins. How does Nand handle them now?
+* Bob - finish 3.0 verifier and server action items listed at [last 3.2 issue](https://github.com/hapi-server/data-specification/issues/171#issuecomment-1533784343)
 
 # 2023-05-08
 
