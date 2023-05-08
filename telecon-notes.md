@@ -1,4 +1,7 @@
 # 2023-05-08
+* Jeremy - find datasets with time varying bins. How does Nand handle them now?
+
+# 2023-05-08
 
 * Finalize plan for PyHC, CDAR, GEM, Shine
 * Follow-ups: 1. Status of PHP HAPI server 2. Real-time stream of HAPI data
