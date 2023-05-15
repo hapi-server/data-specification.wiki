@@ -1,3 +1,7 @@
+# 2023-05-22
+
+* Continue discussion of [Bernie's interface](https://cdaweb.gsfc.nasa.gov/registry/hdp/hapi/hapiHtml.html#url=https://cdaweb.gsfc.nasa.gov/hapi&id=THA_L2_FIT@0,THA_L2_FIT@1,THA_L2_FIT@2,THA_L2_FIT@3) and SPASE
+
 # 2023-05-15
 
 * Jon - Community forum invite to [Ralf Keil](https://app.cospar-assembly.org/2022/browser/presentation/31930) have HAPI server - the requires log in; API credentialing is complex and requires account and additional software (OpenAM).
