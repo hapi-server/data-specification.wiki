@@ -1,10 +1,27 @@
+# 2023-05-15
+
+* Jon - Community forum invite to [Ralf Keil](https://app.cospar-assembly.org/2022/browser/presentation/31930) have HAPI server - the requires log in; API credentialing is complex and requires account and additional software (OpenAM).
+* Jon and Jeremy - Schema updates
+* Jon - look into mini GEM for Fall AGU?
+* Bob - finish 3.0 verifier and server action items listed at [last 3.2 issue](https://github.com/hapi-server/data-specification/issues/171#issuecomment-1533784343)
+* Jeremy - find datasets with time varying bins. How does Nand handle them now Nand does not handle them. [Example](https://cdaweb.gsfc.nasa.gov/sp_phys/data/rbsp/rbspb/l2/ect/hope/spinaverage/rel04/2019/rbspb_rel04_ect-hope-sci-l2sa_20190716_v6.1.0.cdf) FESA uses a time varying DEPEND_1.
+* All - List of ideas for proposals
+
+----
+
+* Future follow-ups
+** Bob - Follow-up about status of PHP HAPI server after 3.1 verifier is complete (Daniel Garcia Briseno)
+** Real-time stream of HAPI data email list question
+** Get update from Doug
+
 # 2023-05-08
+
 * Jeremy - find datasets with time varying bins. How does Nand handle them now?
 * Bob - finish 3.0 verifier and server action items listed at [last 3.2 issue](https://github.com/hapi-server/data-specification/issues/171#issuecomment-1533784343)
 
 # 2023-05-08
 
-* Finalize plan for PyHC, CDAR, GEM, Shine
+* Finalize plan for PyHC (Jon and Bob), CDAR (Jon), GEM (none), SHINE (none), Fall AGU (Jon & Bob)
 * Follow-ups: 1. Status of PHP HAPI server 2. Real-time stream of HAPI data
 * Discuss assignments for [last 3.2 issue](https://github.com/hapi-server/data-specification/issues/171#issuecomment-1533784343)
 
