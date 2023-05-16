@@ -2,6 +2,7 @@
 
 * Continue discussion of [Bernie's interface](https://cdaweb.gsfc.nasa.gov/registry/hdp/hapi/hapiHtml.html#url=https://cdaweb.gsfc.nasa.gov/hapi&id=THA_L2_FIT@0,THA_L2_FIT@1,THA_L2_FIT@2,THA_L2_FIT@3) and SPASE
 * Jon - Post or link to talk for PyHC on hapi-server.org?
+* Discuss PySat Madrigal
 
 # 2023-05-15
 
