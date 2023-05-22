@@ -1,8 +1,23 @@
 # 2023-05-22
 
 * Continue discussion of [Bernie's interface](https://cdaweb.gsfc.nasa.gov/registry/hdp/hapi/hapiHtml.html#url=https://cdaweb.gsfc.nasa.gov/hapi&id=THA_L2_FIT@0,THA_L2_FIT@1,THA_L2_FIT@2,THA_L2_FIT@3) and SPASE
-* Jon - Post or link to talk for PyHC on hapi-server.org?
 * Discuss PySat Madrigal
+* Summary of discussion with OpenAPI person at GMU / GSFC
+* Bob's interest in presenting to PyHC about separable software libraries
+
+SPASE and HAPI Discussion
+* can HAPI be used to create SPASE records? (we could use SPASE for semantic descriptions of data that would enable Science Data Interfaces - part of our idea for NSF proposal to bring HAPI to more ground-based observations)
+* SPASE and virtual variables -- SPASE includes virtual vars, but the plain CDFs may not have these in them!
+* Bob and Jeremy working on improving Nand's metadata by using SPASE and the data itself
+
+Actions:
+* (Jon) get Bob connected to IHDEA working group on federated search
+* (Jon) Post or link to talk for PyHC on hapi-server.org?
+* (Bob) working on connecting / updating code generation mechanism linked from Bernie's HAPI dataset landing page at HDP
+* (Doug, with Bob) Can LISIRD HAPI server show documentation links for each dataset? (HAPI allows a URL for further info - CDAWeb has this, ISWA)
+* (Jeremy) Keep pushing CCA folks with the HAPI server at ESA
+* (Bob) update doc links for SSCWeb pass-through HAPI server (at hapi-server.org/servers) so they point to a more specific page, not just top SSCWeb page
+* (Jeremy / Sandy) Where is Santiago's HAPI checker script? (which repo?)
 
 # 2023-05-15
 
