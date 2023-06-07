@@ -1,3 +1,7 @@
+# 2023-06-12
+
+* Have Baptiste give EPN-TAP demo?
+
 # 2023-06-05
 
 * ESA Space Weather presentation - still password protected; hard to find services; no uniform API; lots to do still to make it a useful way for computer access
