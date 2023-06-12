@@ -1,13 +1,22 @@
 # 2023-06-12
 
 Topics:
-* brief report-out on schema work; metadata validation being captured in JSON schema project; currently, you have to have a server up and running to test metadata; separating metadata validation would enable validation of static JSON metadata before a server is set up; note: schema serves as definitive documentatio
-
+* brief report-out on schema work; metadata validation being captured in JSON schema project; currently, you have to have a server up and running to test metadata; separating metadata validation would enable validation of static JSON metadata before a server is set up; note: schema serves as definitive documentation
+* June 26 - Jon out at CEDAR; will try to connect to Madrigal developers
+* HAPI Community forum - need to restart; use regular time slot?
+* other future ones: Ralf, Brent, PHP solar person, Rebecca Ringuette for access to model output - eventually; HAPI in the cloud; revisit of model / data comparisons
+* list of software that is using HAPI - put on web page to help connect
+  * HAPI output from Komodo
+  * HAPI for data model comparison (also Kamodo)
+  * ML interest in HAPI data - time to leverage this
+  * HAPI reader in Paraview for model ingestion!  (Bob started on this with student! trajectory colored by Magnetosphere region)
+* Needed - HAPI web site update (APL - but also need help! Sandy, maybe leveraging APL person)
+  * Sandy will create new repo ad get website working there; then we learn how to migrate the established URL; look into using Jeykl (allows Github content to serve use web page) otherwise better to make a custom page (regular HTML + CSS) since it's easier to test / view / debug / maintain
 
 
 Actions:
 * (Jon / Sandy at the IHDEA Cloud workman group meeting) Have Baptiste give EPN-TAP demo?
-* (Jon) CSA folks give demo on July 17 - Darren C., Emma, 
+* (Jon) CSA folks give demo on July 17 - Darren C., Emma S., Eric D.
 
 
 # 2023-06-05
