@@ -1,6 +1,14 @@
 # 2023-06-12
 
-* Have Baptiste give EPN-TAP demo?
+Topics:
+* brief report-out on schema work; metadata validation being captured in JSON schema project; currently, you have to have a server up and running to test metadata; separating metadata validation would enable validation of static JSON metadata before a server is set up; note: schema serves as definitive documentatio
+
+
+
+Actions:
+* (Jon / Sandy at the IHDEA Cloud workman group meeting) Have Baptiste give EPN-TAP demo?
+* (Jon) CSA folks give demo on July 17 - Darren C., Emma, 
+
 
 # 2023-06-05
 
