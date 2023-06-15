@@ -1,6 +1,7 @@
 # 2023-06-19
 
-[AMS in Baltimore in January](https://annual.ametsoc.org/index.cfm/2024/program-events/conferences-and-symposia/). Possible sessions [Space Weather](https://annual.ametsoc.org/index.cfm/2024/program-events/conferences-and-symposia/21st-conference-on-space-weather/) and 
+* [Fall AGU](https://mail.google.com/mail/u/0/#inbox/FMfcgzGsnBhjwrVWLJzjdfnXcQWvqLKg)
+* [AMS in Baltimore in January](https://annual.ametsoc.org/index.cfm/2024/program-events/conferences-and-symposia/). Possible sessions [Space Weather](https://annual.ametsoc.org/index.cfm/2024/program-events/conferences-and-symposia/21st-conference-on-space-weather/) and 
 [Advances in Modeling and Analysis Using the Programming Languages of Open Science](https://annual.ametsoc.org/index.cfm/2024/program-events/conferences-and-symposia/14th-symposium-on-advances-in-modeling-and-analysis-using-the-programming-languages-of-open-science/)
 
 # 2023-06-12
