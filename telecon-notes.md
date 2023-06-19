@@ -1,6 +1,6 @@
 # 2023-06-19
 
-* [Fall AGU](https://mail.google.com/mail/u/0/#inbox/FMfcgzGsnBhjwrVWLJzjdfnXcQWvqLKg)
+* [Fall AGU](https://agu.org)
 * [AMS in Baltimore in January](https://annual.ametsoc.org/index.cfm/2024/program-events/conferences-and-symposia/). Possible sessions [Space Weather](https://annual.ametsoc.org/index.cfm/2024/program-events/conferences-and-symposia/21st-conference-on-space-weather/) and 
 [Advances in Modeling and Analysis Using the Programming Languages of Open Science](https://annual.ametsoc.org/index.cfm/2024/program-events/conferences-and-symposia/14th-symposium-on-advances-in-modeling-and-analysis-using-the-programming-languages-of-open-science/)
 * ESSW  (https://esww2023.org/) in Toulouse, France (20-24 November 2023) ; We would like to draw your attention to the community driven session: 100CD-07 - SPACE WEATHER DATA INFRASTRUCTURE: STANDARDS AND FAIR APPROACH. We encourage you all to submit an abstract by 29th of June  (submissions at: https://esww2023.org/submit-an-abstract) .  Kind regards, Marco, Veronique, Baptiste
