@@ -1,5 +1,11 @@
 # 2023-06-22 meeting about getting JSCON schema going
 
+TO DO items:
+* for 3.1, add max request duration
+* need ISO 8601 duration schema check
+* make sure we have semantic check for `length` being present if and only if `type` is `string` or `isotime`
+* make sure we have a semantic check for `size` (already an issue)
+
 three types of tests for:
 * schema check
 * semantic check (extra logic where semantics in the schema can't describe things, like dependencies or things like "same size as" requirements)
