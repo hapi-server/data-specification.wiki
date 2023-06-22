@@ -1,3 +1,7 @@
+# 2023-06-26
+
+* Discuss [ESWW 2023](https://esww2023.org/schedule). Deadline for oral presenation is June 29th. Deadline for Poster is September 10th. [Last year's program](https://www.stce.be/esww2022/program/esww2022-progbook-v2.pdf) did not have an applicable session for discussion of the session. However, there were many AI/Machine Learning sessions, so perhaps present https://github.com/hapi-server/application-neuralnetwork-python? The also had GIC-related sessions, so Bob may want to attend to present his research and possibly the Python application. Would need help in putting together the Python application presentation or poster (I could be second and presenting author).
+
 # 2023-06-22 meeting about getting JSCON schema going
 
 TO DO items:
@@ -13,12 +17,11 @@ three types of tests for:
 
 # 2023-06-19
 
-* [Fall AGU](https://agu.org)
+* [Fall AGU](https://agu.org) - Bob will attend
 * [AMS in Baltimore in January](https://annual.ametsoc.org/index.cfm/2024/program-events/conferences-and-symposia/). Possible sessions [Space Weather](https://annual.ametsoc.org/index.cfm/2024/program-events/conferences-and-symposia/21st-conference-on-space-weather/) and 
 [Advances in Modeling and Analysis Using the Programming Languages of Open Science](https://annual.ametsoc.org/index.cfm/2024/program-events/conferences-and-symposia/14th-symposium-on-advances-in-modeling-and-analysis-using-the-programming-languages-of-open-science/)
 * ESSW  (https://esww2023.org/) in Toulouse, France (20-24 November 2023) ; We would like to draw your attention to the community driven session: 100CD-07 - SPACE WEATHER DATA INFRASTRUCTURE: STANDARDS AND FAIR APPROACH. We encourage you all to submit an abstract by 29th of June  (submissions at: https://esww2023.org/submit-an-abstract) .  Kind regards, Marco, Veronique, Baptiste
 * Potential community engagement workshop for generic model representation (Ringuette) - maybe this fall?
-
 
 # 2023-06-12
 
@@ -35,11 +38,9 @@ Topics:
 * Needed - HAPI web site update (APL - but also need help! Sandy, maybe leveraging APL person)
   * Sandy will create new repo ad get website working there; then we learn how to migrate the established URL; look into using Jeykl (allows Github content to serve use web page) otherwise better to make a custom page (regular HTML + CSS) since it's easier to test / view / debug / maintain
 
-
 Actions:
 * (Jon / Sandy at the IHDEA Cloud workman group meeting) Have Baptiste give EPN-TAP demo?
 * (Jon) CSA folks give demo on July 17 - Darren C., Emma S., Eric D.
-
 
 # 2023-06-05
 
