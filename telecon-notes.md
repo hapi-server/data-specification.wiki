@@ -1,3 +1,10 @@
+# 2023-06-22 meeting about getting JSCON schema going
+
+three types of tests for:
+* schema check
+* semantic check (extra logic where semantics in the schema can't describe things, like dependencies or things like "same size as" requirements)
+* server responses (API actuation test)
+
 # 2023-06-19
 
 * [Fall AGU](https://agu.org)
