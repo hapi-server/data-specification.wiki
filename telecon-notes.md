@@ -9,6 +9,11 @@ TO DO items:
 * need ISO 8601 duration schema check
 * make sure we have semantic check for `length` being present if and only if `type` is `string` or `isotime`
 * make sure we have a semantic check for `size` (already an issue)
+* need to make test cases in 
+* in the spec, can point to the schema validation examples; put pointers to examples in the changelog (we will need lots of examples - more of them for bins)
+* idea case would be to have all examples from the specification document in the test suite
+* next step is to make up lots of examples, including some with references in lots of places!
+
 
 three types of tests for:
 * schema check
