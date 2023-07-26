@@ -1,8 +1,14 @@
 # 2023-07-26
 * Jeremy:  HAPI for open science paper to SH-001 Open Science (McGranaghan, Ringuette)
-* Sandy(?): HAPI Python tools (clients, servers, HAPI-NN, plus adapters in different libraries) in the Python in Helio Session
-* Jon: HAPI for FAOR Open Science, in SH-040 Open Science and Big Data for the planets and the Heliosphere (Cecconi, Masson)
-* Jon: DASH Summary and Experience to SH-001 Open Science 
+* Sandy(?): HAPI Python tools (clients, servers, HAPI-NN, plus adapters in different libraries) in the SH-012 Python Helio Session
+* Jon: HAPI for FAIR Open Science, in IN-040 Open Science and Big Data for the planets and the Heliosphere (Cecconi, Masson)
+* Include on other papers: Mention about HAPI and SPASE - we have an initial vision for simplified, uniform access to data repositories 
+
+Possible abstract material:
+
+**Supporting Open Science with Data Access Standards like HAPI**
+
+_One of the assumptions of open science is that data is freely and easily accessible to everyone. A key aspect of democratizing access is reducing the data wrangling load required to access data from a new source or from a slightly different community outside your area of expertise. The HAPI specification is an access standard that simplifies low level data ingest, and has also been adopted across multiple domains (Planetary, Heliophysics, including space weather). HAPI offers a path towards FAIR access by baking FAIR principles into the standard, such as open access to data with no login required. We will present they key features of HAPI and how they related to open science and FAIR data, and will showcase the suite of open source tools being developed to support the Heliophysics and Planetary communities._
 
 # 2023-06-26
 
