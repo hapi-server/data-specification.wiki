@@ -1,3 +1,9 @@
+# 2023-07-26
+* Jeremy:  HAPI for open science paper to SH-001 Open Science (McGranaghan, Ringuette)
+* Sandy(?): HAPI Python tools (clients, servers, HAPI-NN, plus adapters in different libraries) in the Python in Helio Session
+* Jon: HAPI for FAOR Open Science, in SH-040 Open Science and Big Data for the planets and the Heliosphere (Cecconi, Masson)
+* Jon: DASH Summary and Experience to SH-001 Open Science 
+
 # 2023-06-26
 
 * Discuss [ESWW 2023](https://esww2023.org/schedule). Deadline for oral presenation is June 29th. Deadline for Poster is September 10th. [Last year's program](https://www.stce.be/esww2022/program/esww2022-progbook-v2.pdf) did not have an applicable session for discussion of the session. However, there were many AI/Machine Learning sessions, so perhaps present https://github.com/hapi-server/application-neuralnetwork-python? The also had GIC-related sessions, so Bob may want to attend to present his research and possibly the Python application. Would need help in putting together the Python application presentation or poster (I could be second and presenting author).
