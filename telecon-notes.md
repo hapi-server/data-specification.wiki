@@ -1,3 +1,7 @@
+# 2023-08-07
+
+* Discuss DASH submissions
+
 # 2023-07-26
 * Jeremy:  HAPI for open science paper to SH-001 Open Science (McGranaghan, Ringuette)
 * Sandy(?): HAPI Python tools (clients, servers, HAPI-NN, plus adapters in different libraries) in the SH-012 Python Helio Session
