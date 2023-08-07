@@ -1,6 +1,26 @@
 # 2023-08-07
 
-* Discuss DASH submissions
+* Discuss DASH (Oct 9-11) submissions
+  * Jeremy - poster on calling Python from Java - Making Autoplot code available in Python (using jpype)
+  * Jeremy - URI Templates - use as example for using Java in Python!
+  * Sandy - poster on popup HAPI server (if awarded); possibly also APL intern Nathan; Travis for HAPI NN poster?
+  * Bob - coordinate transformation working group;
+  * HAPI overview - The HAPI Ecosystem; whole process for getting server set up: good docs / spec, example servers (pass-through, Python, Java), verifier, client, JS reference client (happy-server.org/servers); very developer friendly
+  * Jon to contact: Eelco and Simon and Daniel Garcia Briseno (PHP solar person) other HAPI speakers - see if they are coming to DASH and want to present!
+  * HAPI adapters project - Jon N  (will be there) or Steve M (attending?)
+  * Jon to ask Rebecca about HAPI for model data
+* JSON schema ticket - Jon and Jeremy to meet Wed 2:30
+* Jeremy's report on CDAWeb HAPI server;
+* Discuss IHDEA (Oct 12-13) presentations:
+  * Jon with HAPI overview
+  * everyone - talk to interested people (CSA - Darren, Madrigal - Bill and Katherine, ESA - Beatrix and team) about implementations and support
+* IDL client updates from Scott - example wasn't working (Jon's demo server gone)- that's fixed; lots of updates; chunking of large requests - support is in progress for this; also will collect subroutines into single file; Bob recommends using the test data server (there are several for each HAPI version) and looping through all the datasets to see if a client can handle a good variety of data (and also client versions)
+  * Note: In Python client, there's an option to chunk in serial or parallel (and how many simultaneous parallel requests)
+Matlab client does not have chunking.
+* Discussion about CDAWeb server - in progress with updates to init process
+* for the future - recommend all clients at minimum advertise their ordering strategy, and support re-ordering of parameters to make sure all HAP requests are valid (and communicate properly back to users what the ordering is in any returned data structures)
+* next meeting: Aug 22 - check in on DASH abstracts run by Jeremy
+* ADASS Meeting (Nov 5-9) - Jon to talk about HAPI (and HelioCloud) and also Coordinate Frame stuff too
 
 # 2023-07-26
 * Jeremy:  HAPI for open science paper to SH-001 Open Science (McGranaghan, Ringuette)
