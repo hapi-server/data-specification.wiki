@@ -1,3 +1,7 @@
+# 2023-08-28
+
+* Discuss B.16 Heliophysics Artificial Intelligence/Machine Learning-Ready Data (Step-1 proposals are now due January 18, 2024, and Step-2 proposals are now due April 18, 2024. Also, Sections 6 and 8 now mention the expectation that individual award values will not exceed $150K. New text is in bold.) (On or about August 23, 2023, this Amendment to the NASA Research Announcement "Research Opportunities in Space and Earth Sciences (ROSES) 2023" (NNH23ZDA001N) will be posted on the NASA research opportunity homepage at https://solicitation.nasaprs.com/ROSES2023 and will appear on SARA's ROSES blog at: https://science.nasa.gov/researchers/sara/grant-solicitations/roses-2023/)
+
 # 2023-08-07
 
 * Discuss DASH (Oct 9-11) submissions
