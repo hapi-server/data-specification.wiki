@@ -2,6 +2,7 @@
 
 * Paper that tests time series databases for IoT: https://arxiv.org/pdf/1901.08304.pdf
 * [Comment on caching by jeandet](https://github.com/hapi-server/client-python/issues/3#issuecomment-733990560)
+* Possible locking mechanism: https://stackoverflow.com/questions/11787567/cache-locking-for-lots-of-processes
 
 # Notes
 
