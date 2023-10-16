@@ -1,3 +1,18 @@
+# 2023-10-16
+
+* C. Gonzales comments on HAPI about:
+  * can't represent non-contiguous time bins; solution - we need time bins just like we have DEPEND_1 bins! The time bins could be both static and time-varying, same as we have for the current `bins` object
+  * HAPI can't handle mode changes (changes in number of bins within a dataset - common in low energy particles and plasma wave data)
+  * does she want time shifts within a record?
+  * need to schedule a meeting to learn more and make sure we understand
+* one person had an issue with HAPI - sounded like server implementation issue, maybe not with HAPI spec
+* FUTURE Meeting topic: from Doug's session: some comments on HAPI about IVOA standard
+* FUTURE Meeting topic: how does TAP relate to HAPI (Jon's take: each HAPI server could be one row in a TAP-accessible 
+
+Action items:
+* Jon to invite C. Gonzales to HAPI telecon, Oct 30
+
+
 # 2023-08-28
 
 * Discuss last two commits at https://github.com/hapi-server/data-specification/commits/hapi-3.1.1
