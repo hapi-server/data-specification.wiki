@@ -1,3 +1,10 @@
+# TODO
+
+1. Java CLI interface code (Nobes)
+2. Review doc (All)
+3. Unit tests (All)
+4. Extract existing Java code (Jeremy)
+
 # Recent notes
 
 * Paper that tests time series databases for IoT: https://arxiv.org/pdf/1901.08304.pdf
