@@ -1,6 +1,44 @@
+# 2023-10-30
+
+Agenda:
+* Talk to Carrie G. about data representation issues she's had
+* discussion about schemas - Jeremy has some updates
+* upcoming meetings:  ADASS, AGU, AMS?
+
+
+Discussion with Carrie
+
+**Case 1** - time issues with older data format that allows for start time to be adjusted by small amt (millisecs?) for each parameter in a dataset
+```
+time | param0  | param1 |  param2 | param3
+--------------------------------------------
+ t0  |   p0_0  |   p1_0 |   p2_0  |  p3_0
+ t1  |   p0_1  |   p1_1 |   p2_1  |  p3_1
+ t2  |   p0_2  |   p1_2 |   p2_2  |  p3_2
+ t3  |   p0_3  |   p1_3 |   p2_3  |  p3_3
+```
+Each parameter is at a slightly later time due to the way it was collected. Each parameter is a separate measurement (not part of a spectrum or something.)
+Could capture this with a custom (user-defined) parameter, using an "x_" prefix.
+```
+"x_timeOffsetInMillisForEachParameter": [ 0, 0, 33, 41 ]
+```
+This gives the time offset needed to add to the given time for each parameter's specific measurement time.
+
+Questions:
+How consequential is this for the analysis?  (what is time between records?)  Ans: not sure - maybe not too much (esp. since housekeeping.)
+
+**Case 2 -** For particle measurements, with each element in a spectrum having a different start time, in CDF each element in the spectrum gets it's own EPOCH variable, so for a 16 element spectrum, you end up with 16 time columns.
+
+This could be handled by a same-sized array of time durations, either a static one that can be in the metadata for a parameter, or else the name of a column with a time-varying set of values (same structure, just different on each row).
+
+Note that we actually don't have any mechanism for indicating the time width of a measurement. There could be multiple ways of doing this: one `measurementWidth` value for an entire dataset (seems like it could be uncommon?), a parameter that represents a duration and serves as a `measurementWindow` for all the parameters of the record (note that value could change every record, but it applies to everything in the record), and a parameter-specific measurement window value, either as a static value in the metadata, or as a pointer to another parameter that serves as the time-varying measurement window for that parameter (and so each parameter could specify it's own time duration or measurement window).
+
+Note: giving measurements a time width has an impact on which data records are returned by a HAPI request!
+
+
 # 2023-10-16
 
-* C. Gonzales comments on HAPI about:
+* Carrie G. comments on HAPI about:
   * can't represent non-contiguous time bins; solution - we need time bins just like we have DEPEND_1 bins! The time bins could be both static and time-varying, same as we have for the current `bins` object
   * HAPI can't handle mode changes (changes in number of bins within a dataset - common in low energy particles and plasma wave data)
   * does she want time shifts within a record?
