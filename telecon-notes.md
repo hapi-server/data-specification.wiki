@@ -1,3 +1,38 @@
+# 2023-11-13
+
+Baptiste C. - discussion about HAPI at IVOA standards meeting (he will send his notes):
+ * Mark Taylor, TOPCAT developer, would like HAPI client inside; he is going to pursue this on his own; also uses Java, will likely roll the HAPI TOPCAT capability from scratch
+ * told the IVOA folks that HAPI does not want to change (it's very simple, and that's part of the magic!); question is how to make it more VO-compliant
+ * Q: how to read HAPI data into VO tools?  Need a mapping of HAPI output to VOTable; possibly map binary HAPI output into binary VO format?
+ * Server-side Operations for Data Access (SODA) lists availability of services; possibly do another one-time mapping of hapi/capabilities and hapi/info from HAPI into SODA
+ * ways to set parameters in a query is different in HAPI versus VO ways of setting parameters; VO folks want change, but B. recommends not changing HAPI and again using an adapter.
+ * also: how to declare a HAPI service in the VO registry service; needed: a way to specify a HAPI URI in VO language  (similar to what's being done in SPASE)
+
+Suggested practical next steps:
+ * write HAPI to VOTable adapter
+ * possibly SODA (but main question is if it is useful - depends if there are datasets that each community needs form the other; maybe X-ray missions need to know about particle environment)
+
+other TODO options:
+ * put option in the /info response to include a UCD (unified content descriptor) - parameter description without units - just general measurement label;  similar to SPASE MeasurementType; google "IVOA UCD" for more info
+ * another Adopt in W3C is way to describe a measurement (target, body, type of parameter, semantic constraints); RDA research Data Alliance (RDA) i-adopt; see this: https://i-adopt.github.io
+ * the i-adopt folks have workshops to help explain it
+There are workshops to explain and get feedback from community.
+
+Resource Description Framework is how these things are built outside of SPASE and IVOA. They are all using RDF and semantic linked data.
+Doug: was are using RDF triples as a store; and it's just another way to represent the data, but doesn't affect complexity of the schema; allows easier connections to other communities;
+
+
+Provenance Discussion - ways to capture what data is behind a HAPI stream:
+ * list the files that went into a stream
+ * list the DOIs of the underlying data source(s)
+ * list the series and their versions that were used
+
+We talked about ways to think about a potential permanent archive of HAPI results - have one specialized archiving service that runs on top of any HAPI Service; it would take a request and get the data form the right HAPI server, and then cache it somewhere in a permanent way, behind a DoI even; this is closely related to the caching service (currently being worked)
+
+Discussion on the JSON schema effort for 3.2
+ * still need to go through change log (or documentation, at this point) for 2.1 to 3.0 to make sure the schema is not missing anything
+
+
 # 2023-10-30
 
 Agenda:
