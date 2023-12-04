@@ -64,7 +64,9 @@ hapi_data/
         SSCWeb/
           hapi/
             capabilities.json
+            capabilities.json.httpheaders
             catalog.json
+            catalog.json.httpheaders
             data/
             info/
               
@@ -73,10 +75,13 @@ hapi_data/
     cdaweb.gsfc.nasa.gov/
           hapi/
             capabilities.json
+            capabilities.json.httpheaders
             catalog.json
+            catalog.json.httpheaders
             data/
               A1_K0_MPA/2008/01/
                 20080103.csv{.gz}         # All parameters   
+                20080103.csv{.gz}.httpheaders  # All parameters   
                 20080103.binary{.gz}      # All parameters       
                 20080103.Time.csv{.gz}    # Single column 
                 20080103.Time.binary{.gz}
