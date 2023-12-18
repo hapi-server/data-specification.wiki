@@ -1,3 +1,42 @@
+# 2023-12-18
+
+Action items:
+* Bob to email Jack I. about VSO HAPI server
+* Bob - add KNMI HAPI server to official list! woo hoo!  (note: no landing page yet - it's not required) https://data.spaceweather.knmi.nl/hapi
+* Jon - send around abstract for Jan 11 presentation at SWPC (12:30pm Eastern via Zoom or equivalent)
+* Jon - send new meeting notice for next year (need to end at 1:30pm for Bob if we keep to this time slot)
+* Jon - contact Ale Pacini and Rob R to keep things moving
+* Jon - to meet with James Gallagher to explore ways to connect OPeNDAP and HAPI, maybe using their pedal server if it can actually handle a sequence that is a dataset in the HAPI sense (and not in the OPeNDAP sense, where a dataset is a file)
+
+Future action:
+* attend US Space Weather Week; Eelco will likely attend this year too
+
+
+AGU contacts / outcomes
+
+* Bob - Jack Ireland has HAPI server at VSO for image files
+* Bob - spoke some with seismic folks, but mostly about data / quality issues; best not to confuse this with inquiries about HAPI data access
+* Jon - Ale P. from NOAA-NCEI is interested in HAPI for their data and Rob R. 
+* Jon - seismic data; Earth and moon SEED and mini-SEED and SAC; fsdn.org and Rob Casey from EarthScope; and also magnetotelluric data for electric and magnetic field; gives surface impedance and conductivity layers under the surface
+* Jon - OPeNDAP and pydap server - might be useful for us if it is modular in the right way
+* Jon - OPeNDAP and community outreach: James Gallagher, Dave Fulker, Arika Virapongse - they have a paper coming out about how to make a technical community work long-term (hint: don't stick with the PI-led model since it's too PI-dependent)
+* Jon - Baptiste - HAPI needs DOIs and provenance
+
+Points from Eelco:
+* features API for OGC; https://ogcapi.ogc.org and some have looked at this and it seems overly complicated
+* new project for ionospheric project with data coming into HAPI; looking for extension to current HAPI effort
+* Jeff Johnson is SWFO ground segment lead at NOAA and has talked to Eelco about using the KNMI timeline viewer, which means the SWFO would also be using a HAP Server
+
+
+Comments about generic HAPI Server - we DO have one!  The node.js server has been around for a while.
+
+We discussed a general way to make libraries for servers, and then maybe a lightweight application that is a server, but the libraries and little re-usable pieces are more what people are likely to use, since people are hesitant to run other folks servers on their own networks. If we do make a generic server in a specific language (Python, Java), then we need to make it out of the same set of re-usable library elements. Also, we could look at the pydap server that OPeNDAP has, since it already has a plugin architecture pretty much just like the one we have been talking about (according to James).
+
+Other notes:
+* think about making a Zenodo archive with a HAPI-packaged set of files that could then be read via a HAPI server based on the DOI - how cool is that!
+
+
+
 # 2023-11-13
 
 Baptiste C. - discussion about HAPI at IVOA standards meeting (he will send his notes):
