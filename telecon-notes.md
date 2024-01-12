@@ -1,3 +1,7 @@
+# 2024-01-08
+
+Bob and Jon met with Nga Chung at JPL. She leads https://sdap.apache.org/ effort. Will also be working on GRACE follow-on. They've looked into OGC, which has a draft standard. It is complex and not much software written for it. Thinks HAPI is a good candidate. Will report back to us in 3 months.
+
 # 2023-12-20
 
 Discussion with James G of OPeNDAP
