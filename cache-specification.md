@@ -8,7 +8,9 @@ User Case II: I need replicable data. Do not refresh cache unless I tell you.
 
 User Case III: Poor connection. If no internet, use cache but warn
 
-User Case IV: ???
+User Case IV or compromise: 'Aggression' setting?
+
+User Case V: ???
 
 # TODO
 
