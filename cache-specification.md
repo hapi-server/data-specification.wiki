@@ -1,3 +1,15 @@
+# Use Cases
+
+What is the default behavior?  Intent?
+
+User Case I: Refresh cache if server data has possibly changed (based off server 'last-modified'
+
+User Case II: I need replicable data. Do not refresh cache unless I tell you.
+
+User Case III: Poor connection. If no internet, use cache but warn
+
+User Case IV: ???
+
 # TODO
 
 1. Java CLI interface code (Nobes)
