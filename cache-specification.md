@@ -1,8 +1,8 @@
 # Use Cases
 
-What is the default behavior?  Intent?
+What is the default behavior?  Intent?  Difference between performance cacheing and 'save local'
 
-User Case I: Refresh cache if server data has possibly changed (based off server 'last-modified'
+User Case I: Refresh cache if server data has possibly changed (based off server 'last-modified')
 
 User Case II: I need replicable data. Do not refresh cache unless I tell you.
 
