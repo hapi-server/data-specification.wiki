@@ -12,6 +12,8 @@ User Case IV or compromise: 'Aggression' setting?
 
 User Case V: ???
 
+Idea: Cache includes seperate 'Aggression' setting ranging from 'never' to 'only on update' to 'always refresh'
+
 # TODO
 
 1. Java CLI interface code (Nobes)
