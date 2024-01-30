@@ -47,6 +47,15 @@ Other options:
 --cache-exact (only cache exact request; will lead to less cache hits, but fast cache response if exact request made again)
 ```
 
+Options to consider:
+
+* Options at https://requests-cache.readthedocs.io/en/stable/
+* ```java -jar hapi-cache.jar --url "..." --average P1D``` Create block average and store. 
+ 
+
+
+
+
 # Notes
 
 Some code that implements this is located in https://github.com/hapi-server/cache-tools
