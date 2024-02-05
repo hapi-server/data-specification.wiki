@@ -1,3 +1,14 @@
+# 2024-02-05
+
+Agenda:
+* PyHC summer school (May 20-24 in Boulder, CO) needs some HAPI support: "Combining PyHC packages examples"; HAPI adapters seems appropriate, either Kamodo, except there are two version now, someone mad e afford, and that's what you get with pip install kamodo!) or maybe better then is SpacePy or SunPy (bit of a stretch); need someone to help out with this (Jon to find someone - maybe Jon N.)
+* COSPAR (in July) presentation by Sandy "HAPI in Analysis Codes" with themes of data amalgamation, TOPS, PyHC, ML, serverless ops; abstract due end of this week
+* UCAR / NCAR workshop on data and standards May 29-31
+* SWPC is going to make a HAPI Server and use Eelco's tool
+* action item run down
+
+Discussion:
+
 # 2024-01-29
 
 Action items for getting 3.2 ready:
