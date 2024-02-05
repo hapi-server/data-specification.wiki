@@ -7,7 +7,18 @@ Agenda:
 * SWPC is going to make a HAPI Server and use Eelco's tool
 * action item run down
 
-Discussion:
+Discussion and items that still need action:
+* Bob still needs to know what needs to be added to 3.2 (he needs to know the few things that need adding to 3.2), so Jeremy to get short list of things to be added to 3.1 and also 3.2
+* updates to check_array.js: major task is to move semantic checking (that can't be done with JSON schema) into a package separate from the verifier; this would give people the ability to fully check the JSON from a server without running the full verifier; the verifier then can use this separate capability inside; Jon to look at the code to see if it has all the semantic checks that are needed
+* From last week: Jon: remove comment about constraining strings to enums
+* From last week: Jon: create pull request for adding error 1412 "unsupported depth value" (comments about this also in the uber ticket above)
+* From last week: Jeremy: come up with schema for all.txt
+
+News:
+* ESAC server for Solar Orbiter coming along
+* SPDF server (having memory issues?) down on weekend due to memory leaks
+* for next week: update on the Java server being worked for ESA that will eventually be used at GSFC
+
 
 # 2024-01-29
 
