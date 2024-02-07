@@ -52,11 +52,13 @@ Other options:
 --dry-run If given, report the actions it would take
 --cache-exact (only cache exact request; will lead to less cache hits, but fast cache response if exact request made again)
 --use-expired-if-error (if any existing file in db is expired and attempt to update failed, use stale cache instead of returning error)
---expire-after N{y,d,h,m,s} (use this word? Don't use cache if written > N{y,d,h,m,s} ago - this is a feature of Python `requests_cache` lib; ```
+--expire-after N{y,d,h,m,s} (use this word? Don't use cache if written > N{y,d,h,m,s} ago - this is a feature of Python `requests_cache` lib; 
+
+```
 
 Options to consider :
 
-* Options at https://requests-cache.readthedocs.io/en/stable/
+* Options at https://requests-cache.readthedocs.io/en/stable/modules/requests_cache.session.html#requests_cache.session.CachedSession
 * ```java -jar hapi-cache.jar --url "..." --average P1D``` Create block average and store. (Probably don't try to implement this in hapi-cache.jar; have something else).
 
 # Notes
