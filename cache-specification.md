@@ -1,25 +1,18 @@
-# Use Cases
-
-What is the default behavior?  Intent?  Difference between performance cacheing and 'save local'
-
-User Case I: Refresh cache if server data has possibly changed (based off server 'last-modified')
-
-User Case II: I need replicable data. Do not refresh cache unless I tell you.
-
-User Case III: Poor connection. If no internet, use cache but warn
-
-User Case IV or compromise: 'Aggression' setting?
-
-User Case V: ???
-
-Idea: Cache includes seperate 'Aggression' setting ranging from 'never' to 'only on update' to 'always refresh'
-
 # TODO
 
 1. Java CLI interface code (Nobes)
 2. Review doc (All)
 3. Unit tests (All)
 4. Extract existing Java code (Jeremy)
+
+# Purpose
+
+1. Develop a cache db specification. Given two clients that implement the spec, their cache can be shared.
+   * Database implementation details include directory structure, file names, index db (so software does not need to do a recursive directory listing to determine if things it needs are available).
+2. Develop a program (`hapi-cache.jar`) that implements the specification; we expect many HAPI clients to use it on the back-end (clients may or may not expose all of the command line arguments to hapi-cache.jar.
+   * Need to agree on options
+   * Need to agree on how smart the cache is (suppose `2002-01-01.csv` and `2002-01-02.bin` are in cache and client asks for csv data from 2002-01-01 through 2002-01-020. Does program use cached `2002-01-02.bin` or make a new request?)
+   * Suggestion for minimal implementation: Support "Other options" except `dry-run`.
 
 # Recent notes
 
@@ -29,11 +22,21 @@ Idea: Cache includes seperate 'Aggression' setting ranging from 'never' to 'only
 
 Usage
 ```
+java -jar hapi-cache.jar --url "https://server/hapi/catalog"
+
 java -jar hapi-cache.jar --url "https://server/hapi/data?dataset=...parameters=...&start=...&stop=...&format={csv,bin}"
+
+
 
 java -jar hapi-cache.jar \
      --server "https://server/hapi" --dataset=... --parameters=... --start=... --stop=... --format={csv,bin}
 ```
+
+To discuss w/ Jeremy:
+1. Allow only the `--url` option?
+2. Allow `format=json`?
+
+We also need to allow `https://server/hapi/info?dataset=...`
 
 Response is csv or binary according to `format`. Default behavior when used as client is to use HTTP headers + existing cache to make decision as to how to return data (use cache or make new request). For server is to use file timestamps (or HTTP headers on back-end server if used in pass thru mode).
 
@@ -43,18 +46,14 @@ Other options:
 --cache-dir DIR
 --write-cache {T,F} (write cache if not there)
 --read-cache {T,F} (use cache if there)
---expire-after N{y,d,h,m,s} (use this word? Don't use cache if written > N{y,d,h,m,s} ago - this is a feature of Python `requests_cache` lib; default is never)
+--dry-run If given, report the actions it would take
 --cache-exact (only cache exact request; will lead to less cache hits, but fast cache response if exact request made again)
-```
+--expire-after N{y,d,h,m,s} (use this word? Don't use cache if written > N{y,d,h,m,s} ago - this is a feature of Python `requests_cache` lib; ```
 
-Options to consider:
+Options to consider :
 
 * Options at https://requests-cache.readthedocs.io/en/stable/
-* ```java -jar hapi-cache.jar --url "..." --average P1D``` Create block average and store. 
- 
-
-
-
+* ```java -jar hapi-cache.jar --url "..." --average P1D``` Create block average and store. (Probably don't try to implement this in hapi-cache.jar; have something else).
 
 # Notes
 
@@ -125,9 +124,26 @@ hapi_data/
 
 Thread safety. As we develop, continue to ask if this can be added later without complication.
 
+# Use Cases
+
+What is the default behavior?  Intent?  Difference between performance cacheing and 'save local'
+
+User Case I: Refresh cache if server data has possibly changed (based off server 'last-modified')
+
+User Case II: I need replicable data. Do not refresh cache unless I tell you.
+
+User Case III: Poor connection. If no internet, use cache but warn
+
+User Case IV or compromise: 'Aggression' setting?
+
+User Case V: ???
+
+Idea: Cache includes seperate 'Aggression' setting ranging from 'never' to 'only on update' to 'always refresh'
+
 # Nobes Notes
 
-**Purpose of cache-tools:**  
+## Need hapi-cache-db-ui.jar
+
 - Allows exploration of the cache:  
     • What is the remote source of the data in my cache  
     • What data (parameters) is in my cache  
@@ -139,13 +155,13 @@ Thread safety. As we develop, continue to ask if this can be added later without
         ◦ Arranged by parameters  
         ◦ Arranged by time  
     • What is the historical log of the data (where was it extracted and when)  
-- Allows extraction of data from the local cache or the remote source  
-    • Utilize the local cache for time that falls within some time range  
-    • Utilize the remote source for time that falls within some time range  
 - Allows flushing the cache  
     • Flush by some time range (remove stale data, too recent data)  
     • Flush by parameters (possibly by some corresponding constraints?)  
     • Flush by remote source  
+- Allows extraction of data from the local cache or the remote source  
+    • Utilize the local cache for time that falls within some time range  
+    • Utilize the remote source for time that falls within some time range  
   
 **Audience (of users):**  
 - Researchers that want to package or publish their cache (prepare for DOI?)  
