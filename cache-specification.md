@@ -12,7 +12,9 @@
 2. Develop a program (`hapi-cache.jar`) that implements the specification; we expect many HAPI clients to use it on the back-end (clients may or may not expose all of the command line arguments to hapi-cache.jar.
    * Need to agree on options
    * Need to agree on how smart the cache is (suppose `2002-01-01.csv` and `2002-01-02.bin` are in cache and client asks for csv data from 2002-01-01 through 2002-01-020. Does program use cached `2002-01-02.bin` or make a new request?)
-   * Suggestion for minimal implementation: Support "Other options" except `dry-run`.
+   * Suggestion for minimal implementation:
+     1. Support `/info` and `/catalog` requests. (for hapi-server.org/servers, I would use `--expire-after 1hr --use-expired-if-error` as soon as this feature was available; `--exact` is implied for such requests.
+     2. Support "Other options" except `expire-after` for `/data` requests.
 
 # Recent notes
 
@@ -21,12 +23,13 @@
 * Possible locking mechanism: https://stackoverflow.com/questions/11787567/cache-locking-for-lots-of-processes
 
 Usage
+
 ```
 java -jar hapi-cache.jar --url "https://server/hapi/catalog"
 
+java -jar hapi-cache.jar --url "https://server/hapi/info?dataset=..."
+
 java -jar hapi-cache.jar --url "https://server/hapi/data?dataset=...parameters=...&start=...&stop=...&format={csv,bin}"
-
-
 
 java -jar hapi-cache.jar \
      --server "https://server/hapi" --dataset=... --parameters=... --start=... --stop=... --format={csv,bin}
@@ -44,10 +47,11 @@ Other options:
 
 ```
 --cache-dir DIR
---write-cache {T,F} (write cache if not there)
---read-cache {T,F} (use cache if there)
+--write-cache [T] or F (write cache if not there)
+--use-cache [T] or F (use cache if there)
 --dry-run If given, report the actions it would take
 --cache-exact (only cache exact request; will lead to less cache hits, but fast cache response if exact request made again)
+--use-expired-if-error (if any existing file in db is expired and attempt to update failed, use stale cache instead of returning error)
 --expire-after N{y,d,h,m,s} (use this word? Don't use cache if written > N{y,d,h,m,s} ago - this is a feature of Python `requests_cache` lib; ```
 
 Options to consider :
