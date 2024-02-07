@@ -9,11 +9,11 @@
 
 1. Develop a cache db specification. Given two clients that implement the spec, their cache can be shared.
    * Database implementation details include directory structure, file names, index db (so software does not need to do a recursive directory listing to determine if things it needs are available).
-2. Develop a program (`hapi-cache.jar`) that implements the specification; we expect many HAPI clients to use it on the back-end (clients may or may not expose all of the command line arguments to hapi-cache.jar.
+2. Develop a program (`hapi-cache.jar`) that implements the specification; we expect many HAPI clients to use it on the back-end (clients may or may not expose all of the command line arguments to `hapi-cache.jar`.
    * Need to agree on options
-   * Need to agree on how smart the cache is (suppose `2002-01-01.csv` and `2002-01-02.bin` are in cache and client asks for csv data from 2002-01-01 through 2002-01-020. Does program use cached `2002-01-02.bin` or make a new request?)
+   * Need to agree on how smart the cache is (suppose `2002-01-01.csv` and `2002-01-02.bin` are in cache and client asks for csv data from `2002-01-01` through `2002-01-02`. Does program use cached `2002-01-02.bin` or make a new request?)
    * Suggestion for minimal implementation:
-     1. Support `/info` and `/catalog` requests. (for hapi-server.org/servers, I would use `--expire-after 1hr --use-expired-if-error` as soon as this feature was available; `--exact` is implied for such requests.
+     1. Support `/info` and `/catalog` requests. (for https://hapi-server.org/servers, I would use `--expire-after 1hr --use-expired-if-error` as soon as this feature was available; `--exact` is implied for such requests.
      2. Support "Other options" except `expire-after` for `/data` requests.
 
 # Recent notes
