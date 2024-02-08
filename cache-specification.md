@@ -1,14 +1,7 @@
-# TODO
-
-1. Java CLI interface code (Nobes)
-2. Review doc (All)
-3. Unit tests (All)
-4. Extract existing Java code (Jeremy)
-
 # Purpose
 
 1. Develop a cache db specification. Given two clients that implement the spec, their cache can be shared.
-   * Database implementation details include directory structure, file names, index db (so software does not need to do a recursive directory listing to determine if things it needs are available).
+   * Database specification details include directory structure, file names, file time ranges, index db (so software does not need to do a recursive directory listing to determine if things it needs are available).
 2. Develop a program (`hapi-cache.jar`) that implements the specification; we expect many HAPI clients to use it on the back-end (clients may or may not expose all of the command line arguments to `hapi-cache.jar`.
    * Need to agree on options
    * Need to agree on how smart the cache is (suppose `2002-01-01.csv` and `2002-01-02.bin` are in cache and client asks for csv data from `2002-01-01` through `2002-01-02`. Does program use cached `2002-01-02.bin` or make a new request?)
@@ -22,52 +15,9 @@
 * [Comment on caching by jeandet](https://github.com/hapi-server/client-python/issues/3#issuecomment-733990560)
 * Possible locking mechanism: https://stackoverflow.com/questions/11787567/cache-locking-for-lots-of-processes
 
-Usage
+# Specification
 
-```
-java -jar hapi-cache.jar --url "https://server/hapi/catalog"
-
-java -jar hapi-cache.jar --url "https://server/hapi/info?dataset=..."
-
-java -jar hapi-cache.jar --url "https://server/hapi/data?dataset=...parameters=...&start=...&stop=...&format={csv,bin}"
-
-java -jar hapi-cache.jar \
-     --server "https://server/hapi" --dataset=... --parameters=... --start=... --stop=... --format={csv,bin}
-```
-
-To discuss w/ Jeremy:
-1. Allow only the `--url` option?
-2. Allow `format=json`?
-
-We also need to allow `https://server/hapi/info?dataset=...`
-
-Response is csv or binary according to `format`. Default behavior when used as client is to use HTTP headers + existing cache to make decision as to how to return data (use cache or make new request). For server is to use file timestamps (or HTTP headers on back-end server if used in pass thru mode).
-
-Other options:
-
-```
---cache-dir DIR
---write-cache [T] or F (write cache if not there)
---use-cache [T] or F (use cache if there)
---dry-run If given, report the actions it would take
---cache-exact (only cache exact request; will lead to less cache hits, but fast cache response if exact request made again)
---use-expired-if-error (if any existing file in db is expired and attempt to update failed, use stale cache instead of returning error)
---expire-after N{y,d,h,m,s} (use this word? Don't use cache if written > N{y,d,h,m,s} ago - this is a feature of Python `requests_cache` lib; 
-
-```
-
-Options to consider :
-
-* Options at https://requests-cache.readthedocs.io/en/stable/modules/requests_cache.session.html#requests_cache.session.CachedSession
-* ```java -jar hapi-cache.jar --url "..." --average P1D``` Create block average and store. (Probably don't try to implement this in hapi-cache.jar; have something else).
-
-# Notes
-
-Some code that implements this is located in https://github.com/hapi-server/cache-tools
-
-Issues:
-* Should metadata (http headers) be cached as well?
-* Should the scientist be able to lock the cache so that updates will not occur?
+## Directory Structure
 
 The following is a description of a recommended directory and file schema for programs that cache HAPI data.
 
@@ -126,25 +76,54 @@ hapi_data/
               ...
 ```
 
-# To be handled later
 
-Thread safety. As we develop, continue to ask if this can be added later without complication.
+# `hapi-cache.jar`
 
-# Use Cases
+Usage
 
-What is the default behavior?  Intent?  Difference between performance cacheing and 'save local'
+```
+java -jar hapi-cache.jar --url "https://server/hapi/catalog"
 
-User Case I: Refresh cache if server data has possibly changed (based off server 'last-modified')
+java -jar hapi-cache.jar --url "https://server/hapi/info?dataset=..."
 
-User Case II: I need replicable data. Do not refresh cache unless I tell you.
+java -jar hapi-cache.jar --url "https://server/hapi/data?dataset=...parameters=...&start=...&stop=...&format={csv,bin}"
 
-User Case III: Poor connection. If no internet, use cache but warn
+java -jar hapi-cache.jar \
+     --server "https://server/hapi" --dataset=... --parameters=... --start=... --stop=... --format={csv,bin}
+```
 
-User Case IV or compromise: 'Aggression' setting?
+We also need to allow `https://server/hapi/info?dataset=...`
 
-User Case V: ???
+Response is csv or binary according to `format`. Default behavior when used as client is to use HTTP headers + existing cache to make decision as to how to return data (use cache or make new request). For server is to use file timestamps (or HTTP headers on back-end server if used in pass thru mode).
 
-Idea: Cache includes seperate 'Aggression' setting ranging from 'never' to 'only on update' to 'always refresh'
+Other options:
+
+```
+--cache-dir DIR
+--write-cache [T] or F (write cache if not there)
+--use-cache [T] or F (use cache if there)
+--dry-run If given, report the actions it would take
+--cache-exact (only cache exact request; will lead to less cache hits, but fast cache response if exact request made again)
+--use-expired-if-error (if any existing file in db is expired and attempt to update failed, use stale cache instead of returning error)
+--expire-after N{y,d,h,m,s} (use this word? Don't use cache if written > N{y,d,h,m,s} ago - this is a feature of Python `requests_cache` lib; 
+
+```
+
+Options to consider:
+
+* Options at https://requests-cache.readthedocs.io/en/stable/modules/requests_cache.session.html#requests_cache.session.CachedSession
+* ```java -jar hapi-cache.jar --url "..." --average P1D``` Create block average and store. (Probably don't try to implement this in hapi-cache.jar; have something else).
+
+## Notes
+
+1. Allow only the `--url` option?
+2. Allow `format=json`?
+
+Issues:
+* Should metadata (http headers) be cached as well?
+* Should the scientist be able to lock the cache so that updates will not occur?
+* Thread safety. As we develop, continue to ask if this can be added later without complication.
+
 
 # Nobes Notes
 
