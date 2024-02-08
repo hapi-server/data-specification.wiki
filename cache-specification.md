@@ -4,8 +4,8 @@
 &nbsp;&nbsp;&nbsp;[2.1 Directory structure, file names, file time ranges](#21-directory-structure-file-names-file-time-ranges)<br/>
 &nbsp;&nbsp;&nbsp;[2.2 Index database](#22-index-database)<br/>
 [3 hapi-cache.jar](#3-hapi-cache.jar)<br/>
-[4 Notes - Misc](#4-notes-misc)<br/>
-[5 Notes - Telecon](#5-notes-telecon)<br/>
+[4 Notes - Telecon](#4-notes-telecon)<br/>
+[5 Other Notes](#5-other-notes)<br/>
 [6 Nobes Notes](#6-nobes-notes)
 <!-- \TOC -->
 
@@ -120,19 +120,18 @@ Options to consider:
 * Options at https://requests-cache.readthedocs.io/en/stable/modules/requests_cache.session.html#requests_cache.session.CachedSession
 * ```java -jar hapi-cache.jar --url "..." --average P1D``` Create block average and store. (Probably don't try to implement this in hapi-cache.jar; have something else).
 
-# 4 Notes - Misc
-
-* [Comment on caching by jeandet](https://github.com/hapi-server/client-python/issues/3#issuecomment-733990560)
-
-# 5 Notes - Telecon
+# 4 Telecon Telecon
 
 Suggestion:
 
 Come up with minimal spec and implementation for `hapi-cache.jar`. I suggest it is to support `/info` and `/catalog` requests (`--exact` is implied for such requests).
 
+# 5 Other Notes
+
+* [Comment on caching by jeandet](https://github.com/hapi-server/client-python/issues/3#issuecomment-733990560)
+
 # 6 Nobes Notes
 
-- 6 Nobes Notes
     • What is the remote source of the data in my cache  
     • What data (parameters) is in my cache  
     • What are the time specifics of the data in my cache-tools  
