@@ -1,25 +1,22 @@
-# Purpose
+<!-- TOC -->
+[1 Purpose](#1-purpose)<br/>
+[2 Specification](#2-specification)<br/>
+&nbsp;&nbsp;&nbsp;[2.1 Directory structure, file names, file time ranges](#21-directory-structure-file-names-file-time-ranges)<br/>
+&nbsp;&nbsp;&nbsp;[2.2 Index database](#22-index-database)<br/>
+[3 hapi-cache.jar](#3-hapi-cache.jar)<br/>
+[4 Notes - Misc](#4-notes-misc)<br/>
+[5 Notes - Telecon](#5-notes-telecon)<br/>
+[6 Nobes Notes](#6-nobes-notes)
+<!-- \TOC -->
 
-1. Develop a cache db specification. Given two clients that implement the spec, their cache can be shared.
-   * Database specification details include directory structure, file names, file time ranges, index db (so software does not need to do a recursive directory listing to determine if things it needs are available).
+# 1 Purpose
+
+1. Develop a cache db specification. Given two clients that implement the spec, their cache can be shared. Database specification details include directory structure, file names, file time ranges, index db (so software does not need to do a recursive directory listing to determine if things it needs are available).
 2. Develop a program (`hapi-cache.jar`) that implements the specification; we expect many HAPI clients to use it on the back-end (clients may or may not expose all of the command line arguments to `hapi-cache.jar`.
-   * Need to agree on options
-   * Need to agree on how smart the cache is (suppose `2002-01-01.csv` and `2002-01-02.bin` are in cache and client asks for csv data from `2002-01-01` through `2002-01-02`. Does program use cached `2002-01-02.bin` or make a new request?)
-   * Suggestion for minimal implementation:
-     1. Support `/info` and `/catalog` requests. (for https://hapi-server.org/servers, I would use `--expire-after 1hr --use-expired-if-error` as soon as this feature was available; `--exact` is implied for such requests.
-     2. Support "Other options" except `expire-after` for `/data` requests.
 
-# Recent notes
+# 2 Specification
 
-* Paper that tests time series databases for IoT: https://arxiv.org/pdf/1901.08304.pdf
-* [Comment on caching by jeandet](https://github.com/hapi-server/client-python/issues/3#issuecomment-733990560)
-* Possible locking mechanism: https://stackoverflow.com/questions/11787567/cache-locking-for-lots-of-processes
-
-# Specification
-
-## Directory Structure
-
-The following is a description of a recommended directory and file schema for programs that cache HAPI data.
+## 2.1 Directory structure, file names, file time ranges
 
 `HAPI_DATA` should be the environment variable indicating the HAPI cache directory. If not specified, the [logic of Python's `tempfile` module](https://stackoverflow.com/questions/847850/cross-platform-way-of-getting-temp-directory-in-python) should be used to get the system temporary directory to which `hapi_data` should be appended, e.g., `/tmp/hapi_data` will be a common default.
 
@@ -76,8 +73,9 @@ hapi_data/
               ...
 ```
 
+## 2.2 Index database
 
-# `hapi-cache.jar`
+# 3 hapi-cache.jar
 
 Usage
 
@@ -109,27 +107,32 @@ Other options:
 
 ```
 
-Options to consider:
-
-* Options at https://requests-cache.readthedocs.io/en/stable/modules/requests_cache.session.html#requests_cache.session.CachedSession
-* ```java -jar hapi-cache.jar --url "..." --average P1D``` Create block average and store. (Probably don't try to implement this in hapi-cache.jar; have something else).
-
-## Notes
-
-1. Allow only the `--url` option?
+1  Allow only `--url`? 
 2. Allow `format=json`?
 
 Issues:
 * Should metadata (http headers) be cached as well?
 * Should the scientist be able to lock the cache so that updates will not occur?
-* Thread safety. As we develop, continue to ask if this can be added later without complication.
+* Thread safety. As we develop, continue to ask if this can be added later without complication. Possible locking mechanism: https://stackoverflow.com/questions/11787567/cache-locking-for-lots-of-processes
 
+Options to consider:
 
-# Nobes Notes
+* Options at https://requests-cache.readthedocs.io/en/stable/modules/requests_cache.session.html#requests_cache.session.CachedSession
+* ```java -jar hapi-cache.jar --url "..." --average P1D``` Create block average and store. (Probably don't try to implement this in hapi-cache.jar; have something else).
 
-## Need hapi-cache-db-ui.jar
+# 4 Notes - Misc
 
-- Allows exploration of the cache:  
+* [Comment on caching by jeandet](https://github.com/hapi-server/client-python/issues/3#issuecomment-733990560)
+
+# 5 Notes - Telecon
+
+Suggestion:
+
+Come up with minimal spec and implementation for `hapi-cache.jar`. I suggest it is to support `/info` and `/catalog` requests (`--exact` is implied for such requests).
+
+# 6 Nobes Notes
+
+- 6 Nobes Notes
     • What is the remote source of the data in my cache  
     • What data (parameters) is in my cache  
     • What are the time specifics of the data in my cache-tools  
