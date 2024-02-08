@@ -124,7 +124,7 @@ Options to consider:
 
 Suggestion:
 
-Come up with minimal spec and implementation for `hapi-cache.jar`. I suggest it is to support `/info` and `/catalog` requests (`--exact` is implied for such requests).
+Come up with minimal spec and implementation for `hapi-cache.jar`. I suggest it is whatever is needed to support `/info` and `/catalog` requests (`--exact` is implied for such requests).
 
 # 5 Other Notes
 
