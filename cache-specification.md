@@ -4,7 +4,7 @@
 &nbsp;&nbsp;&nbsp;[2.1 Directory structure, file names, file time ranges](#21-directory-structure-file-names-file-time-ranges)<br/>
 &nbsp;&nbsp;&nbsp;[2.2 Index database](#22-index-database)<br/>
 [3 hapi-cache.jar](#3-hapi-cache.jar)<br/>
-[4 Notes - Telecon](#4-notes-telecon)<br/>
+[4 Meeting Notes](#4-meeting-notes)<br/>
 [5 Other Notes](#5-other-notes)<br/>
 [6 Nobes Notes](#6-nobes-notes)
 <!-- \TOC -->
@@ -120,7 +120,7 @@ Options to consider:
 * Options at https://requests-cache.readthedocs.io/en/stable/modules/requests_cache.session.html#requests_cache.session.CachedSession
 * ```java -jar hapi-cache.jar --url "..." --average P1D``` Create block average and store. (Probably don't try to implement this in hapi-cache.jar; have something else).
 
-# 4 Telecon Telecon
+# 4 Meeting Notes
 
 Suggestion:
 
