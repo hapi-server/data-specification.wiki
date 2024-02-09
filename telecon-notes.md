@@ -10,7 +10,7 @@ Agenda:
 Discussion and items that still need action:
 * Bob still needs to know what needs to be added to 3.2 (he needs to know the few things that need adding to 3.2), so Jeremy to get short list of things to be added to 3.1 and also 3.2
 * updates to check_array.js: major task is to move semantic checking (that can't be done with JSON schema) into a package separate from the verifier; this would give people the ability to fully check the JSON from a server without running the full verifier; the verifier then can use this separate capability inside; Jon to look at the code to see if it has all the semantic checks that are needed
-* Jon - Update 3.2 change list
+* Jon - Add section to hapi-dev for 3.2 change list (with links to associated issues!)
 * From last week: Jon: remove comment about constraining strings to enums
 * From last week: Jon: create pull request for adding error 1412 "unsupported depth value" (comments about this also in the uber ticket above)
 * From last week: Jeremy: come up with schema for all.txt
