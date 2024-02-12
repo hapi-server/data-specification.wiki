@@ -1,3 +1,9 @@
+# 2024-02-12
+
+* clarification of tasks at upcoming PyHC events: spring meeting in March online only - Jon to provide HAPI updates; summer school May 20-24 in person - Bob to be there in person for tutorial and roulette/tasking game;
+* Mark from NOAA / Colorado U - using the server-java implementation with Eelco's timeline viewer; he's got data going through by creating products by hand, and using server-java as a stand-alone mechanism and providing it data; he does have to make the JSON info for the catalog and info responses
+* check up on various other projects - specific meetings scheduled this week (Wed for caching and Fri for 3.2 release push)
+
 # 2024-02-05
 
 Agenda:
