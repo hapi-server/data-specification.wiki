@@ -6,8 +6,14 @@
 * Discussion about the all.json contents and related federated info that is now being collected in the "servers" Github project; eventually we may want another layer of services on top of this that presents it more as a service and less of a raw set of Github files, but for now we are collecting HAPI server data and can add services later
 * Talk about different portals: Heliophysics Data Portal (SPASE driven) at https://heliophysicsdata.gsfc.nasa.gov/websearch/dispatcher which is what Aaron started and runs at SPDF; newer portal is by Rebecca R. and aims to include more solar datasets which are not necessarily in SPASE; [earthdata.nasa.gov](https://www.earthdata.nasa.gov) is for non-experts to find and learn about what is available (theme-based: atm., ocean, etc); leads to hand-selected data products suitable for non-experts and entry into the field; NASA HQ wants other divisions to have a similar thing; key task is metadata creation - will need significant effort to get solar data into SPASE; people are working on this, but it's taking a while and its being done by hand; difficulty with this is that hand-edited metadata becomes obsolete and so not useful). Daniel (at GSFC) works on this under HDRL - progress is slow-ish; nothing public yet; the earth data one looks to have had a lot of financial support over multiple years
 * Focus for us for HAPI data - how best to make it searchable in a federated mechanism that knows about all the HAPI resources relevant for a project; might be possible to make SPASE records from HAPI sources (keep it automated so we can adjust to changes in SPASE)
-* Action item - (Bob) talk to Brian about getting more SPASE from HAPI or other ideas about SPASE evolution
+* action item - (Bob) talk to Brian about getting more SPASE from HAPI or other ideas about SPASE evolution
 
+Agenda for Thur 3-5pm (Eastern) meeting on HAPI 3.2 release progress:
+1. any comments on the `stringType` wording updates
+1. flesh out changeling entries for 3.0, 3.1, 3.2
+1. check_array unit tests - are they right and complete?
+1. more test cases for 1) schema validation 2) test data servers (esp. for 3.2 and 3.3 test data)
+1. discuss what goes in `all.json` and how to arrange
 
 # 2024-02-12
 
