@@ -1,3 +1,9 @@
+# 2024-02-22
+
+1. Review pull requests.
+2. Jon integrate change log info into spec document
+3. Bob maybe finish TestData3.2 with FITS.
+
 # 2024-02-19
 
 * Discuss Workshop for Collaborative and Open-Source Science Data Systems April 29 – May 1, 2024 at the Laboratory for Atmospheric and Space Physics in Boulder, CO. (Greg Lucas and others)
