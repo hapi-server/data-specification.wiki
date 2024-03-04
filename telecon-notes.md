@@ -1,3 +1,16 @@
+# 2024-03-04
+
+1. release of 3.2 is almost ready; there's a branch for the new 3.2 directory
+2. one clarification needs to go in 3.2: Bob created a ticket and will update the text as usual; Jon will get this into the 3.2 release files
+3. next week's meeting will start at 1pm to avoid colliding with the PyHC spring meeting (online only; 9am-11am eastern M-Th)
+4. next week we will vote on the release of HAPI 3.2
+5. Nobes and Jeremy to meet this week on caching items
+6. CDAWeb server has trouble with voyager dataset; Bernie looked and it has an empty directory; this Voyager dataset seems to have problems with the current HAPI server (sot it's not a great dataset for testing); best idea is to move to the new Java server that ESAC and NOAA/SWPC are using
+7. TOPCAT is now reading HAPI data; Sandy replied to Tess about this and asked to talk about HAPI as a potential VO standard with her sometime
+8. Bob will contact the TOPCAT developer to see how HAPI interacts with these services; we talked about TAP servers; actually it is EPN-TAP that is mostly what Heliophysics / planetary sites use in Europe
+9. Jon to send around list of upcoming data and software-related meetings to hapi-dev group
+
+
 # 2024-02-22
 
 1. Review pull requests.
