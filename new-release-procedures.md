@@ -15,6 +15,7 @@ First, make a new branch for the release prep.
 
 In the dev folder
 1. make sure all the TOC links work in the dev spec document, especially if there were sections added in the middle that affect subsequent numbering
+1. make sure the JSON error codes in the appendix are consistent with the table earlier in the text
 1. update all the version numbers of HAPI in the examples to the soon-to-be-latest version.
 1. update the front matter with the right version info; if there are significant changes, those can be added to the front
 1. check out the project locally; create a new dir for the new release;
