@@ -1,9 +1,10 @@
 # 2024-03-11
 
-1. release of 3.2 ready to go!
+1. release of 3.2 ready to go - we can merge the PR if no objections
+1. discussion with SWPC developer(s) on HAPI server options
 1. location in GitHub for HAPI presentations (SunPy has this)
-1. caching meetings on pause for this week (and next?)
 1. list out new features of interest for next release
+1. FYI - caching meetings on pause for this week (and next?)
 
 # 2024-03-04
 
