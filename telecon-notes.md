@@ -1,3 +1,10 @@
+# 2024-03-11
+
+1. release of 3.2 ready to go!
+1. location in GitHub for HAPI presentations (SunPy has this)
+1. caching meetings on pause for this week (and next?)
+1. list out new features of interest for next release
+
 # 2024-03-04
 
 1. release of 3.2 is almost ready; there's a branch for the new 3.2 directory
