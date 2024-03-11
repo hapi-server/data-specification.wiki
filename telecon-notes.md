@@ -3,8 +3,22 @@
 1. release of 3.2 ready to go - we can merge the PR if no objections
 1. discussion with SWPC developer(s) on HAPI server options
 1. location in GitHub for HAPI presentations (SunPy has this)
-1. list out new features of interest for next release
 1. FYI - caching meetings on pause for this week (and next?)
+1. list out new features of interest for next release:
+* multi-resolution links to different datasets
+* federation of HAPI servers or better way to track / report known HAPI servers
+* availability info for a dataset
+* lists of files (as a provenance mechanism)
+* find a way to include provenance in `info` response; address how HAPI communicates provenance for underlying data that is changing; make sure references follow conventions (some now recommend not using URLs but paper titles to go into a search engine)
+* possibly a more generic way of semantic communication of HAPI content
+
+
+Actions:
+* Jon to add repo for talks and presentations
+* Sandy and Jeremy to look at Python server (load capacity / multi-threading); also advertise this more!
+* eventually have Sandy present about HAPI amalgamation
+* also consider Brent or Darren present about using HAPI for model output (spacecraft fly-throughs)
+
 
 # 2024-03-04
 
