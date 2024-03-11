@@ -14,6 +14,7 @@
 
 
 Actions:
+* check with Bob about Verifier status for version 3.2
 * Jon to add repo for talks and presentations
 * Sandy and Jeremy to look at Python server (load capacity / multi-threading); also advertise this more!
 * eventually have Sandy present about HAPI amalgamation
