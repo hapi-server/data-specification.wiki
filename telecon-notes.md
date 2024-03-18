@@ -17,7 +17,21 @@ Action items
 1. Jon to see if Nobes can update DataShop server
 1. Jon can ask about HelioCloud offering HAPI-ready environment for people with data; or an aspect of HelioCloud could be to provide a HAPI service for data that meets certain ingest criteria
 1. Jeremy to poke USGS about stream height dat (lots of these)
+1. Jon and Bob to find a way to create a separate TODO list (separate from Issues related to the spec)
+1. Jon to delete issue 168 after moving it to new TODO list
+1. another issue (157) needs to go on project TODO list
+1. Bob to send email to have people vote on issues for 3.3 - we should pick top 3 or 4 to focus on 
+1. decide if we want to do larger releases or small releases
 
+Jon's list of things that HAPI can server that could be described semantically:
+1. file list
+1. event list
+1. availability data
+1. different cadence of other dataset
+1. geographically co-located list of something (either fixed or moving)
+
+Maybe just have elements within a dataset that identify themselves as being specific types of things.
+Ryan M and Rebecca R and Baptiste C have already looked at semantic linkages
 
 
 # 2024-03-11
