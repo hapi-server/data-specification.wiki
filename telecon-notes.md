@@ -1,3 +1,25 @@
+# 2024-03-18
+
+1. TOPCAT person Mark can present - maybe at next week's HAPI dev meeting
+1. SPASE asks if HAPI has a service description; answer is no, but they can make one if they want to
+1. Bob reached out to Das2 HAPI Server person Chris P. who will get it up and running again at UIowa
+1. two low hanging fruit servers:  DataShop and SuperMAG
+1. discussion of next priorities
+1. briefly discussed possibility of a bundle with defined characteristics that allow it to be served from HAPI; needs more development with concepts like the URI template and a HAPI-JSON from CDF mechanism; could be an HTM proposal
+1. Bob - magneto-telluric data (as presented at PyHC last week) is something he uses a lot; the EarthScope project via several universities and a larger data effort; Bob would prefer other to pursue this to keep scientific distance; we make a sample data server to get them interested and then there are options: 1) they like it and pick it up themselves; 2) they like it and propose it (as leads) on a proposal with us to help develop it; 3) or we propose it with them as helpers; FYI there is already a Java API for getting to the data
+1. go through list of next features for HAPI 3.3 or 4.x (Bob led this)
+
+Action items
+1. Jon to release PDF of 3.2 to Zenodo
+1. Jon to add Zenodo push to release process
+1. Bob to check on verifier status - does it handle 3.2 yet? Jeremy will try his 3.2 server with the verifier
+1. Jon to work with Sandy to convince Jesper to pull the trigger on HAPI support
+1. Jon to see if Nobes can update DataShop server
+1. Jon can ask about HelioCloud offering HAPI-ready environment for people with data; or an aspect of HelioCloud could be to provide a HAPI service for data that meets certain ingest criteria
+1. Jeremy to poke USGS about stream height dat (lots of these)
+
+
+
 # 2024-03-11
 
 1. release of 3.2 ready to go - we can merge the PR if no objections
