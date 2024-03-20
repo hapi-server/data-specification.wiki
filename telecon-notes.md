@@ -1,3 +1,6 @@
+# 2024-03-25
+* Discuss Rebecca's email about [ESIP Schema.org Cluster](https://docs.google.com/document/d/1tIlDVnKeocO1E_SSbNaldv0avORfGFdmYDNk_3ub6ik/edit#heading=h.n3stdrckyw1n)
+
 # 2024-03-18
 
 1. TOPCAT person Mark can present - maybe at next week's HAPI dev meeting
