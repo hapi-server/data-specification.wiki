@@ -1,5 +1,6 @@
 # 2024-03-25
 * Discuss Rebecca's email about [ESIP Schema.org Cluster](https://docs.google.com/document/d/1tIlDVnKeocO1E_SSbNaldv0avORfGFdmYDNk_3ub6ik/edit#heading=h.n3stdrckyw1n)
+* Discuss how to track to-do assignments
 
 # 2024-03-18
 
