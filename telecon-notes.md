@@ -2,6 +2,13 @@
 * Discuss Rebecca's email about [ESIP Schema.org Cluster](https://docs.google.com/document/d/1tIlDVnKeocO1E_SSbNaldv0avORfGFdmYDNk_3ub6ik/edit#heading=h.n3stdrckyw1n)
 * Discuss how to track to-do assignments
 
+Discussion:
+1. talked about SPASE generation tool redo and it could also spit out HAPI metadata; meeting Apr 2 at noon about this
+1. put off talking about ESIP time series folks
+1. to track to-do items: make new repo for "api-tasks" and everyone look over the last few meeting notes in the wiki and move your items into api-tasks as an issue (assigned to you and with an expected due date, etc)
+1. looking over issues for 3.3 and beyond; some are easy; deciding about categorizing all the others
+1. for a next step, look at all issues related to making an "association" or linkage between HAPI datasets; 
+
 # 2024-03-18
 
 1. TOPCAT person Mark can present - maybe at next week's HAPI dev meeting
