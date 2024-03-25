@@ -1,3 +1,7 @@
+# 2024-04-01
+
+[Assignments](https://github.com/hapi-server/hapi-tasks/issues?q=is%3Aissue+is%3Aopen+milestone%3A2024-04-01)
+
 # 2024-03-25
 * Discuss Rebecca's email about [ESIP Schema.org Cluster](https://docs.google.com/document/d/1tIlDVnKeocO1E_SSbNaldv0avORfGFdmYDNk_3ub6ik/edit#heading=h.n3stdrckyw1n)
 * Discuss how to track to-do assignments
