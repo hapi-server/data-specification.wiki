@@ -16,7 +16,7 @@
 Action items
 1. Jon to release PDF of 3.2 to Zenodo
 1. Jon to add Zenodo push to release process
-1. Bob to check on verifier status - does it handle 3.2 yet? Jeremy will try his 3.2 server with the verifier
+1. *Yes** Bob to check on verifier status - does it handle 3.2 yet? Jeremy will try his 3.2 server with the verifier
 1. Jon to work with Sandy to convince Jesper to pull the trigger on HAPI support
 1. Jon to see if Nobes can update DataShop server
 1. Jon can ask about HelioCloud offering HAPI-ready environment for people with data; or an aspect of HelioCloud could be to provide a HAPI service for data that meets certain ingest criteria
@@ -24,7 +24,7 @@ Action items
 1. Jon and Bob to find a way to create a separate TODO list (separate from Issues related to the spec)
 1. Jon to delete issue 168 after moving it to new TODO list
 1. another issue (157) needs to go on project TODO list
-1. Bob to send email to have people vote on issues for 3.3 - we should pick top 3 or 4 to focus on 
+1. **Decided did not make sense. Will discuss** Bob to send email to have people vote on issues for 3.3 - we should pick top 3 or 4 to focus on 
 1. decide if we want to do larger releases or small releases
 
 Jon's list of things that HAPI can server that could be described semantically:
