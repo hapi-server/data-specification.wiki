@@ -1,5 +1,6 @@
 # 2024-04-01
 
+We are now going to track our TODO items as tickets in a separate repo; here are the ones due for next week:  
 [Assignments](https://github.com/hapi-server/hapi-tasks/issues?q=is%3Aissue+is%3Aopen+milestone%3A2024-04-01)
 
 # 2024-03-25
