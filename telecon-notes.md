@@ -16,7 +16,7 @@
 Action items
 1. Jon to release PDF of 3.2 to Zenodo
 1. Jon to add Zenodo push to release process
-1. *Yes** Bob to check on verifier status - does it handle 3.2 yet? Jeremy will try his 3.2 server with the verifier
+1. **Yes** Bob to check on verifier status - does it handle 3.2 yet? Jeremy will try his 3.2 server with the verifier
 1. Jon to work with Sandy to convince Jesper to pull the trigger on HAPI support
 1. Jon to see if Nobes can update DataShop server
 1. Jon can ask about HelioCloud offering HAPI-ready environment for people with data; or an aspect of HelioCloud could be to provide a HAPI service for data that meets certain ingest criteria
@@ -36,7 +36,6 @@ Jon's list of things that HAPI can server that could be described semantically:
 
 Maybe just have elements within a dataset that identify themselves as being specific types of things.
 Ryan M and Rebecca R and Baptiste C have already looked at semantic linkages
-
 
 # 2024-03-11
 
