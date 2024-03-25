@@ -11,6 +11,7 @@ Discussion:
 1. put off talking about ESIP time series folks
 1. to track to-do items: make new repo for "api-tasks" and everyone look over the last few meeting notes in the wiki and move your items into api-tasks as an issue (assigned to you and with an expected due date, etc)
 1. looking over issues for 3.3 and beyond; some are easy; deciding about categorizing all the others
+1. nominal target date for 3.3 release is July 1
 1. for a next step, look at all issues related to making an "association" or linkage between HAPI datasets; 
 
 # 2024-03-18
