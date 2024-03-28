@@ -3,6 +3,8 @@
 We are now going to track our TODO items as tickets in a separate repo; here are the ones due for next week:  
 [Assignments](https://github.com/hapi-server/hapi-tasks/issues?q=is%3Aissue+is%3Aopen+milestone%3A2024-04-01)
 
+* We all should look through this page and find things that need to be followed up on or that were not finished.
+
 # 2024-03-25
 * Discuss Rebecca's email about [ESIP Schema.org Cluster](https://docs.google.com/document/d/1tIlDVnKeocO1E_SSbNaldv0avORfGFdmYDNk_3ub6ik/edit#heading=h.n3stdrckyw1n)
 * Discuss how to track to-do assignments
