@@ -1,3 +1,7 @@
+# 2024-04-22
+
+Discuss https://github.com/hapi-server/data-specification/pulls
+
 # 2024-04-01
 
 We are now going to track our TODO items as tickets in a separate repo; here are the ones due for next week:  
