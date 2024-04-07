@@ -1,6 +1,6 @@
 # 2024-04-22
 
-Discuss https://github.com/hapi-server/data-specification/pulls
+* Discuss https://github.com/hapi-server/data-specification/pulls
 * Remaining 3.2 tasks [verifier](https://github.com/hapi-server/verifier-nodejs/issues?q=is%3Aissue+is%3Aopen+label%3A3.2) | [schema](https://github.com/hapi-server/data-specification-schema/issues?q=is%3Aissue+is%3Aopen+label%3A3.2)
 
 # 2024-04-01
