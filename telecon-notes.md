@@ -1,3 +1,9 @@
+# 2024-04-29
+
+Bob - report on INTERMAGNET updates  
+Bob - discuss parameters=length  
+
+
 # 2024-04-22
 
 * Discuss https://github.com/hapi-server/data-specification/pulls
