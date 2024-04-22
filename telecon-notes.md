@@ -5,6 +5,15 @@
 * Add https://spdf.gsfc.nasa.gov/pub/catalogs/spdf-plotwalk-catalog.json to template repo?
 * Update on https://github.com/hapi-server/data-specification/issues/176
 
+Notes:  
+TOPCAT presentation by Mark T.
+
+Questions: Jeremy: all versions? Mark - yes!
+
+Action items:  
+ * Keep Mark in the loop on new versions so he can keep TOPCAT up to date!
+
+
 # 2024-04-01
 
 We are now going to track our TODO items as tickets in a separate repo; here are the ones due for next week:  
