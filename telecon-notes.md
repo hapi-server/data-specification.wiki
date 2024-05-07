@@ -1,3 +1,6 @@
+# 2024-05-13
+
+Bob - report on Simon's question related to https://github.com/hapi-server/data-specification/issues/105 
 # 2024-04-29
 
 Bob - report on INTERMAGNET updates  
