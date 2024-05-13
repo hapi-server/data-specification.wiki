@@ -4,7 +4,7 @@ Bob - report on Simon's question related to https://github.com/hapi-server/data-
 # 2024-04-29
 
 Bob - report on INTERMAGNET updates  
-Bob - discuss parameters=length  
+Bob - discuss servers should accept blank list of parameters, as in ```parameters=""``` in the request URL (which is like requesting all parameters)
 
 
 # 2024-04-22
