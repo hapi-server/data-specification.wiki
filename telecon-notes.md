@@ -1,3 +1,10 @@
+# 2024-05-20
+No meeting held.
+* Jeremy is working on the new CDAWeb server which is to replace Nand's server
+* Jon, Jeremy, Baptiste and Eelko to talk about "relations"
+  * multi-resolution
+  * other associations to files and other things
+
 # 2024-05-13
 
 Bob - report on Simon's question related to https://github.com/hapi-server/data-specification/issues/105 
