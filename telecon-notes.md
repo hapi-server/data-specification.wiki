@@ -1,3 +1,9 @@
+# 2024-06-17
+
+* SuperMAG metadata
+* Rebecca's email about metadata
+* [SPASE units](http://mag.gmu.edu/git-data/cdawmeta/data/spase/master2spase-units.txt)
+
 # 2024-05-20
 No meeting held.
 * Jeremy is working on the new CDAWeb server which is to replace Nand's server
