@@ -1,6 +1,6 @@
 # 2024-06-17
 
-* SuperMAG metadata
+* [SuperMAG metadata notes](https://github.com/hapi-server/tasks/issues/9)
 * Rebecca's email about metadata
 * [SPASE units](http://mag.gmu.edu/git-data/cdawmeta/data/spase/master2spase-units.txt)
 
