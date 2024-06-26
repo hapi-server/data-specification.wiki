@@ -2,6 +2,8 @@
 
 * To discuss: 2024 Open Source Science Data Repositories Workshop2024 Open Source Science Data Repositories Workshop (see email sent to Jon and Bob)
 * WDC update
+* Rebecca on July 8?
+* WDC group on July 15th?
 
 # 2024-06-24
 
