@@ -1,6 +1,7 @@
 # 2024-06-30
 
 * To discuss: 2024 Open Source Science Data Repositories Workshop2024 Open Source Science Data Repositories Workshop (see email sent to Jon and Bob)
+* WDC update
 
 # 2024-06-24
 
