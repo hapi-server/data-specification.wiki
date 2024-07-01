@@ -1,4 +1,12 @@
-# 2024-06-30
+
+# 2024-07-08
+
+Agenda:
+* Rebecca and FAIR principles
+* Sandy to talk about HAPI web page at github.io via astro or jekyll
+
+
+# 2024-07-01
 
 * To discuss: 2024 Open Source Science Data Repositories Workshop2024 Open Source Science Data Repositories Workshop (see email sent to Jon and Bob)
 * WDC update; 
@@ -13,8 +21,7 @@
 TODO:
 * Jon to email Rebecca to confirm July 8
 * Bob to send invite to HAPI developers for WDC meeting
-
-
+* Sandy to investigate ways to update HAPI web page; better HTML exists - need way to get this through the markdown-heavy approach at github.io using Jekyll (seems complex) or Astro (used by SPDF web developer)
 
 # 2024-06-24
 
