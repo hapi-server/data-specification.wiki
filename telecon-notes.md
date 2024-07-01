@@ -1,9 +1,20 @@
 # 2024-06-30
 
 * To discuss: 2024 Open Source Science Data Repositories Workshop2024 Open Source Science Data Repositories Workshop (see email sent to Jon and Bob)
-* WDC update
-* Rebecca on July 8?
-* WDC group on July 15th?
+* WDC update; 
+  * https://wdc.bgs.ac.uk/dataportal/webservice_doc.html
+  * they have data to the 1800's; some differences from SuperMAG and INTERMAGNET (these seem to start in 1991, so after the 1989 Quebec storm)
+  * Bob will meet with WDC on Wed 9:30 - others can attend; they are revising their API (far along already)
+* Rebecca on July 8 - also with intern;
+* WDC group on July 15th? Will decide this Wednesday if they want to meet more and pursue HAPI
+* where is the global list of ground magnetometer stations and the place(s) to get data from them?
+  * JAXA / ARASE in Japan has some ground stations (some with elec. field data)
+
+TODO:
+* Jon to email Rebecca to confirm July 8
+* Bob to send invite to HAPI developers for WDC meeting
+
+
 
 # 2024-06-24
 
