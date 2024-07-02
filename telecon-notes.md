@@ -1,9 +1,16 @@
-
 # 2024-07-08
 
 Agenda:
-* Rebecca and FAIR principles
-* Sandy to talk about HAPI web page at github.io via astro or jekyll
+* Presentation by Rebecca: FAIR principles
+* Sandy: talk about HAPI web page at github.io via astro or jekyll
+* To discuss: conferences
+  * 2024 Open Source Science Data Repositories Workshop (see email sent to Jon and Bob); sponsored by NASA’s Science Mission Directorate, Caltech in Pasadena, California, Sep 25-27 (Wed to Fri) 
+  * DASH (Oct 14-18)
+  * AGU (Dec 9-13)
+
+Notes:
+
+Action items:
 
 
 # 2024-07-01
