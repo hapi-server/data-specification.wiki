@@ -9,6 +9,10 @@ Agenda:
   * AGU (Dec 9-13)
 
 Notes:
+* discussion with Zach and Rebecca; main presentation put off to Aug 9 telecon; Zach working in own repair for now; we will consider linking, using or moving to another repo under HAPI later once it's more mature; current location is: https://github.com/Kurokio/HDRL-Internship-2024
+* Bob talked to WDC people about their data and API; they have course data going back to 1900; their new API is close but still very programmer-focused; they are open to adding other endpoints and so will likely implement it themselves; Bob gave them the start of a command line program for them to flesh out
+
+
 
 Action items:
 
