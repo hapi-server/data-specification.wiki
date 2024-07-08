@@ -11,10 +11,20 @@ Agenda:
 Notes:
 * discussion with Zach and Rebecca; main presentation put off to Aug 9 telecon; Zach working in own repair for now; we will consider linking, using or moving to another repo under HAPI later once it's more mature; current location is: https://github.com/Kurokio/HDRL-Internship-2024
 * Bob talked to WDC people about their data and API; they have course data going back to 1900; their new API is close but still very programmer-focused; they are open to adding other endpoints and so will likely implement it themselves; Bob gave them the start of a command line program for them to flesh out
+* HAPI needs provenance info - see ticket 186; longer discussion needed; including provenance in HAPI info response makes that response time-dependent, which an mess up caching; but not every dataset has files, so listing files might not appropriate for every dataset
+* Sandy - we need a repo location for one-off, small tools (Python only); proposal is to create `hapitools` package where people could integrate elements as part of the package or maybe make a sub-package; Jeremy:  call it `tools-python` to follow conventions: Python client is in `client-python` and the import is `import hapiclient` so that the tools import will be 'import hapitools`
+* DASH - could we get a 60 to 90 minute tutorial deep dive into HAPI possibly in another room; Sandy will email the committee about demo rooms
+* DASH - main HAPI presentation ideas:  process that we go through to get people up and running (social side of it); some of the challenges (provenance, tracking users - should these be in HAPI or SPASE); good place to ask and discuss about cache maintenance / behavior - get other people's perspectives - get feedback on what they have implemented
+* IHDEA - community and standards and challenges (provenance, interoperability)
 
 
 
 Action items:
+* create list of presentations you want to make at DASH and AGU
+* Jon to contact SWPC people about HAPI server status
+* Sandy and Bob to meet on web site stuff 
+* Jeremy, Bob and Bobby to meet on CDAWeb HAPI server
+* Nobes and Jeremy to met on caching
 
 
 # 2024-07-01
