@@ -1,3 +1,20 @@
+# 2024-07-15
+
+Notes:
+* web page is updated; looks much better; we could eventually hire professional web developer? (see HDF group page, for one example)
+
+Presentation by Rebecca on FAIR:
+* specific citation for the data (not the instrument paper, but a data citation) should be a structured element that includes 4 key  / required fields: Author, Publisher, Year, Dataset Name, optional: Description, Data Version number
+* consider adding License for data usage; could be per dataset?
+  * suggested on his Creative Commons Zero V1.0
+  * spdx.org/licenses
+  * https://spdx.org/licenses/
+  * For `license` content, she suggests using a link link this: https://spdx.org/licenses/CC0-1.0.html
+* Three parts for HAPI team:
+  * update schema to reflect ways to capture all FAIR info
+  * update verifier to allow for check for FAIR
+  * work with existing servers to add updated info for licensing, extra data
+
 # 2024-07-08
 
 Agenda:
