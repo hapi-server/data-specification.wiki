@@ -17,7 +17,7 @@ Presentation by Rebecca on FAIR:
 
 Action Items:
 * create ticket to update citation element (probably use same element structure for citation in both `about` and dataset `info`)
-
+* add to DevOps page about new releases:  the way to add a new PDF version to Zenodo HAPI entry
 
 # 2024-07-08
 
