@@ -1,7 +1,7 @@
 # 2024-07-15
 
 Notes:
-* web page is updated; looks much better; we could eventually hire professional web developer? (see HDF group page, for one example)
+* web page is updated; looks much better; we could eventually hire professional web developer? (see HDF group page, for one example https://www.hdfgroup.org)
 
 Presentation by Rebecca on FAIR:
 * specific citation for the data (not the instrument paper, but a data citation) should be a structured element that includes 4 key  / required fields: Author, Publisher, Year, Dataset Name, optional: Description, Data Version number
