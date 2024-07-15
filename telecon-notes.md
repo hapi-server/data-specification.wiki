@@ -15,6 +15,10 @@ Presentation by Rebecca on FAIR:
   * update verifier to allow for check for FAIR
   * work with existing servers to add updated info for licensing, extra data
 
+Action Items:
+* create ticket to update citation element (probably use same element structure for citation in both `about` and dataset `info`)
+
+
 # 2024-07-08
 
 Agenda:
