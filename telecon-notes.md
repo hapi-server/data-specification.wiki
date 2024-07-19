@@ -4,6 +4,7 @@ Agenda items:
 * name of repo for HAPI tools (since `hapitools` is already taken)
 * talks at AGU and DASH:
   * Jon: AGU: HAPI overview in one of these:
+    * I'd like to present more than the overview / update to also cover applications / analysis and instantiation of HAPI servers
     * IN039 Big Data and Open Sci. in Helio and Planetary https://agu.confex.com/agu/agu24/prelim.cgi/Session/226235
     * P042 Machine Learning and Data Science Methods for Planetary Science https://agu.confex.com/agu/agu24/prelim.cgi/Session/226555
     * R2O2R Space Weather Session SH034 https://agu.confex.com/agu/agu24/prelim.cgi/Session/227464
