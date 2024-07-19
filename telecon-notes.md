@@ -7,8 +7,8 @@ Agenda items:
     * IN039 Big Data and Open Sci. in Helio and Planetary https://agu.confex.com/agu/agu24/prelim.cgi/Session/226235
     * P042 Machine Learning and Data Science Methods for Planetary Science https://agu.confex.com/agu/agu24/prelim.cgi/Session/226555
     * R2O2R Space Weather Session SH034 https://agu.confex.com/agu/agu24/prelim.cgi/Session/227464
-  * Jon: DASH: Getting HAPI up and running on your Data Center (no specific session)
-  * Jon: IHDEA: options:
+  * Jon: DASH and IHDEA options
+    * Getting HAPI up and running on your Data Center (no specific session)
     * Current Reach and Potential of HAPI
     * Automated Testing of HAPI servers
     * Using HAPI Metadata to Populate other Metadata content 9would require some work to have something to say)
