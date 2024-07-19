@@ -1,6 +1,7 @@
 # 2024-07-22
 
 Agenda items:
+* Schedule meeting with WDC devel (10 am or 1 pm Eastern on Mondays). They have a running HAPI server.
 * name of repo for HAPI tools (since `hapitools` is already taken)
 * talks at AGU and DASH:
   * Jon: AGU: HAPI overview in one of these:
