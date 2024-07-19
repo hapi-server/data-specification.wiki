@@ -1,3 +1,24 @@
+# 2024-07-22
+
+Agenda items:
+* name of repo for HAPI tools (since `hapitools` is already taken)
+* talks at AGU and DASH:
+  * Jon: AGU: HAPI overview in R2O2R session SH034 https://agu.confex.com/agu/agu24/prelim.cgi/Session/227464
+  * Jon: DASH: Getting HAPI up and running on your Data Center (no specific session)
+  * Jon: IHDEA: options:
+    * Current Reach and Potential of HAPI
+    * Automated Testing of HAPI servers
+    * Using HAPI Metadata to Populate other Metadata content 9would require some work to have something to say)
+  * Sandy: HAPI Amalgamation poster?
+  * Bob: AGU
+  * Bob: DASH
+  * Bob: IHDEA
+  * Jeremy: AGU
+  * Jeremy: DASH
+  * ***
+  * FYI for AGU - Jon also doing HelioCloud poster in SM033 Dayside Magnetosphere Interactions 
+
+
 # 2024-07-15
 
 Notes:
