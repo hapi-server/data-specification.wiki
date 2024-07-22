@@ -5,7 +5,7 @@
 
 Agenda items:
 * Schedule meeting with WDC devel 1 pm Eastern, July 29 (extend regular  on Mondays, They have a running HAPI server and want feedback.
-* talks at AGU and DASH/IHDEA (Oct 14-16; IHDEA Oct 17-18 both in Madrid, Spain - with some remote participation):
+* talks at AGU (Dec 9-13) and DASH/IHDEA (Oct 14-16; IHDEA Oct 17-18 both in Madrid, Spain - with some remote participation):
   * focus at AGU - networking with people who could use HAPI (NOAA AI center folks, etc); set up several 1 hr meetings
   * Jon: AGU: HAPI overview in one of these:
     * I'd like to present more than the overview / update to also cover applications / analysis and instantiation of HAPI servers
@@ -21,8 +21,8 @@ Agenda items:
   * Bob: AGU
   * Bob: DASH
   * Bob: IHDEA
-  * Nobes: Caching?
-  * Calley with Sandy?
+  * Nobes / Jeremy: IN-018 Data Deluge (UCAR and HDF) https://agu.confex.com/agu/agu24/prelim.cgi/Session/226709 Caching presentation for DASH; generic capability that can assist clients in any language; also separate presentation at DASH
+  * Calley with Sandy? - for DASH only (since deadline is not until Aug 10)?
   * Jeremy: AGU
   * Jeremy: DASH
   * ***
