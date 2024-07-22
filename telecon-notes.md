@@ -56,7 +56,7 @@ Agenda:
   * AGU (Dec 9-13)
 
 Notes:
-* discussion with Zach and Rebecca; main presentation put off to Aug 9 telecon; Zach working in own repair for now; we will consider linking, using or moving to another repo under HAPI later once it's more mature; current location is: https://github.com/Kurokio/HDRL-Internship-2024
+* discussion with Zach and Rebecca; main presentation put off to Aug 5 telecon; Zach working in own repo for now; we will consider linking, using or moving to another repo under HAPI later once it's more mature; current location is: https://github.com/Kurokio/HDRL-Internship-2024
 * Bob talked to WDC people about their data and API; they have course data going back to 1900; their new API is close but still very programmer-focused; they are open to adding other endpoints and so will likely implement it themselves; Bob gave them the start of a command line program for them to flesh out
 * HAPI needs provenance info - see ticket 186; longer discussion needed; including provenance in HAPI info response makes that response time-dependent, which an mess up caching; but not every dataset has files, so listing files might not appropriate for every dataset
 * Sandy - we need a repo location for one-off, small tools (Python only); proposal is to create `hapitools` package where people could integrate elements as part of the package or maybe make a sub-package; Jeremy:  call it `tools-python` to follow conventions: Python client is in `client-python` and the import is `import hapiclient` so that the tools import will be 'import hapitools`
