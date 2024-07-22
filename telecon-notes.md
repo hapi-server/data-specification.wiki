@@ -1,27 +1,39 @@
-# 2024-07-22
+# 2024-07-29
+* name of repo for HAPI tools (since `hapitools` is already taken)
+
+
 
 Agenda items:
-* Schedule meeting with WDC devel (10 am or 1 pm Eastern on Mondays). They have a running HAPI server.
-* name of repo for HAPI tools (since `hapitools` is already taken)
-* talks at AGU and DASH:
+* Schedule meeting with WDC devel 1 pm Eastern, July 29 (extend regular  on Mondays, They have a running HAPI server and want feedback.
+* talks at AGU and DASH/IHDEA (Oct 14-16; IHDEA Oct 17-18 both in Madrid, Spain - with some remote participation):
+  * focus at AGU - networking with people who could use HAPI (NOAA AI center folks, etc); set up several 1 hr meetings
   * Jon: AGU: HAPI overview in one of these:
     * I'd like to present more than the overview / update to also cover applications / analysis and instantiation of HAPI servers
-    * IN039 Big Data and Open Sci. in Helio and Planetary https://agu.confex.com/agu/agu24/prelim.cgi/Session/226235
+    * **IN039 Big Data and Open Sci. in Helio and Planetary https://agu.confex.com/agu/agu24/prelim.cgi/Session/226235**
     * P042 Machine Learning and Data Science Methods for Planetary Science https://agu.confex.com/agu/agu24/prelim.cgi/Session/226555
     * R2O2R Space Weather Session SH034 https://agu.confex.com/agu/agu24/prelim.cgi/Session/227464
   * Jon: DASH and IHDEA options
+    * **forward looking talk: what could take HAPI to the next level? probs we've encountered; how to enable search, servers going up an down (true for any distributed system with an API approach); people building Visualizations - need more of that!! and this helps you future-proof your app -= your own Viz. tools may age, but if you are accessible via a std, other people's Viz. Apps might work; also looking at making things more FAIR; managing multiple server versions (handle automatically in clients that we distribute); metadata problem - caching of metadata, and fixing / patching of metadata with a possibly centralized overlay of metadata fixes; compelling story of things we can build on from here - what do we focus on next now that reading is becoming more standardized? Tools for data amalgamation are in fledgling state - next step is for more feature-rich set of HAPI-based data manipulations**
     * Getting HAPI up and running on your Data Center (no specific session)
     * Current Reach and Potential of HAPI
     * Automated Testing of HAPI servers
-    * Using HAPI Metadata to Populate other Metadata content 9would require some work to have something to say)
-  * Sandy: AGU or DASH or IHDEA: HAPI Amalgamation
+    * Using HAPI Metadata to Populate other Metadata content (would require some work to have something to say)
   * Bob: AGU
   * Bob: DASH
   * Bob: IHDEA
+  * Nobes: Caching?
+  * Calley with Sandy?
   * Jeremy: AGU
   * Jeremy: DASH
   * ***
+  * for later:
+  * Sandy / Calley: AGU or DASH or IHDEA: HAPI Amalgamation
   * FYI for AGU - Jon also doing HelioCloud poster in SM033 Dayside Magnetosphere Interactions 
+
+
+Action items:
+* Need to revisit (came up with WDC folks): OpenAPI is catching on and allows auto-generation of clients in any language; but it only deals in JSON, and does pagination for long responses, so an OpenAPI client might be good for interacting with metadata, and we'd still need custom code to deal with our long JSON responses and especially for binary and CSV
+
 
 
 # 2024-07-15
