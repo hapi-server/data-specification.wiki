@@ -19,8 +19,8 @@ Agenda items:
     * Automated Testing of HAPI servers
     * Using HAPI Metadata to Populate other Metadata content (would require some work to have something to say)
   * Bob: AGU
-  * Bob: DASH
-  * Bob: IHDEA
+  * Bob: DASH - latest capabilities: new data centers / sources and some of the new tools (relatively simple poster)
+  * Bob: IHDEA - creation of updated HAPI metadata; has revealed opportunities for improvement in metadata world; relapsed. to SPASE directions; what often gets missed and implications; press is similar to making code - needs evolution and lots of check, esp. overcoming human factors; summary of HAPI experience and recommendations; have Rebecca on this too (for use with her search interface); search only useful if it really has access to everything, and it also needs to not be broken!!, and needs to be more compelling than google!
   * Nobes / Jeremy: IN-018 Data Deluge (UCAR and HDF) https://agu.confex.com/agu/agu24/prelim.cgi/Session/226709 Caching presentation for DASH; generic capability that can assist clients in any language; also separate presentation at DASH
   * Calley with Sandy? - for DASH only (since deadline is not until Aug 10)?
   * Jeremy: AGU
