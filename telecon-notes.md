@@ -1,5 +1,12 @@
-# 2024-07-29
+# 2024-08-05
+
 * name of repo for HAPI tools (since `hapitools` is already taken)
+
+
+
+# 2024-07-29
+
+* today at 1pm: status of WDC server Adam and Oli; they've been working on this for a month on their own, integrating with existing system
 
 
 
