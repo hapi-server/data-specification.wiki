@@ -1,5 +1,6 @@
 # 2024-08-05
 
+* Zach to present on verification script that goes through SPASE and tests each mention of HAPI
 * name of repo for HAPI tools (since `hapitools` is already taken)
 
 
@@ -8,6 +9,8 @@
 
 * today at 1pm: status of WDC server Adam and Oli; they've been working on this for a month on their own, integrating with existing system
 
+TODO:
+ * Jon: email Zach and Rebecca about next week
 
 
 Agenda items:
