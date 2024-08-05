@@ -15,7 +15,7 @@ Notes:
   * consider looking at SpacePy since those developers have solutions for similar issues
   * consider a larger group discussion to facilitate ideas for functionality ideas
 * DASH/IHDEA talks:
-  * Jeremy: talk about two servers in development: SPDF and ESAC (same new Java server) and NOAA SWPC (own from scratch)
+  * Jeremy: talk about two servers in development: SPDF and ESAC (same new Java server) and NOAA SWPC (own from scratch); also the new ones for Mag data: SuperMAG and WDC
   * Sandy and Calley: HAPI Amalgamator basics
 
 
