@@ -15,9 +15,13 @@ Notes:
   * consider looking at SpacePy since those developers have solutions for similar issues
   * consider a larger group discussion to facilitate ideas for functionality ideas
 * DASH/IHDEA talks:
-  * Jeremy: talk about two servers in development: SPDF and ESAC (same new Java server) and NOAA SWPC (own from scratch); also the new ones for Mag data: SuperMAG and WDC
-  * Sandy and Calley: HAPI Amalgamator basics
-
+  * DASH: Jon - talk on forward looking view of HAPI; plans and needs to enhance interoperability 
+  * DASH: Jeremy: poster / talk about two servers in development: SPDF and ESAC (same new Java server) and NOAA SWPC (own from scratch); also the new ones for Mag data: SuperMAG and WDC
+  * DASH: Sandy and Calley: Poster for HAPI Amalgamator basics (need poster representative)
+  * DASH: poster by Nobes? or extra slide in Jeremy's talk?
+  * IHDEA: Jon HAPI status update (short)
+  * IHDEA: Bob covers more general topic about metadata
+* Consider Week of Sep 23 as in-person HAPI dev meeting; need venue in remote B&B with good wifi...
 
 # 2024-07-29
 
@@ -44,7 +48,7 @@ Agenda items:
     * Using HAPI Metadata to Populate other Metadata content (would require some work to have something to say)
   * Bob: AGU
   * Bob: DASH - latest capabilities: new data centers / sources and some of the new tools (relatively simple poster)
-  * Bob: IHDEA - creation of updated HAPI metadata; has revealed opportunities for improvement in metadata world; relapsed. to SPASE directions; what often gets missed and implications; press is similar to making code - needs evolution and lots of check, esp. overcoming human factors; summary of HAPI experience and recommendations; have Rebecca on this too (for use with her search interface); search only useful if it really has access to everything, and it also needs to not be broken!!, and needs to be more compelling than google!
+  * Bob: IHDEA - creation of updated HAPI metadata; has revealed opportunities for improvement in metadata world; relapsed. to SPASE directions; what often gets missed and implications; press is similar to making code - needs evolution and lots of check, esp. overcoming human factors; summary of HAPI experience and recommendations; have Rebecca on this too (for use with her search interface); search only useful if it really has access to everything, and it also needs to not be broken!!, and needs to be more compelling than google! **Also mention about FAIR aspects of HAPI**
   * Nobes / Jeremy: IN-018 Data Deluge (UCAR and HDF) https://agu.confex.com/agu/agu24/prelim.cgi/Session/226709 Caching presentation for DASH; generic capability that can assist clients in any language; also separate presentation at DASH
   * Calley with Sandy? - for DASH only (since deadline is not until Aug 10)?
   * Jeremy: AGU - IN039 Accessing PDS3 an PDS4 in Autoplot, plus some about HAPI
