@@ -5,7 +5,14 @@
 * confirm DASH / IHDEA submissions
 * Discuss Simon's email.
 
+Notes:
 
+* Zach presented on his FAIR analysis script, which also checks HAPI Servers from NASA's SPASE records
+  * his code is available in this repo: https://github.com/Kurokio/HDRL-internship-2024
+* next working meeting: this Fri 9am - 11am Eastern
+* instead of `hapitools` (which is taken) we will use `hapiutils` for the package name (different than repo name)
+* Bob suggests having development of HAPI amalgamation tool go through some code review / technique analysis to ensure it is re-using code form previously done solutions to common problems; have Calley reach out when starting a new problem? have discussion first on interface for any new capability (similar to what we did for caching)
+* 
 
 
 # 2024-07-29
