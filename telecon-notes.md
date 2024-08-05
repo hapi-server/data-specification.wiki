@@ -12,7 +12,8 @@ Notes:
 * next working meeting: this Fri 9am - 11am Eastern
 * instead of `hapitools` (which is taken) we will use `hapiutils` for the package name (different than repo name)
 * Bob suggests having development of HAPI amalgamation tool go through some code review / technique analysis to ensure it is re-using code form previously done solutions to common problems; have Calley reach out when starting a new problem? have discussion first on interface for any new capability (similar to what we did for caching)
-* 
+  * consider looking at SpacePy since those developers have solutions for similar issues
+  * consider a larger group discussion to facilitate ideas for functionality ideas
 
 
 # 2024-07-29
