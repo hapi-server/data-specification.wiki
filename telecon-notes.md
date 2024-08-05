@@ -14,6 +14,9 @@ Notes:
 * Bob suggests having development of HAPI amalgamation tool go through some code review / technique analysis to ensure it is re-using code form previously done solutions to common problems; have Calley reach out when starting a new problem? have discussion first on interface for any new capability (similar to what we did for caching)
   * consider looking at SpacePy since those developers have solutions for similar issues
   * consider a larger group discussion to facilitate ideas for functionality ideas
+* DASH/IHDEA talks:
+  * Jeremy: talk about two servers in development: SPDF and ESAC (same new Java server) and NOAA SWPC (own from scratch)
+  * Sandy and Calley: HAPI Amalgamator basics
 
 
 # 2024-07-29
