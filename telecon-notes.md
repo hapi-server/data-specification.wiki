@@ -1,8 +1,10 @@
 # 2024-08-05
 
-* Discuss Simon's email.
 * Zach to present on verification script that goes through SPASE and tests each mention of HAPI
 * name of repo for HAPI tools (since `hapitools` is already taken)
+* confirm DASH / IHDEA submissions
+* Discuss Simon's email.
+
 
 
 
