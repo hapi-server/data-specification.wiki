@@ -1,3 +1,13 @@
+# 2024-08-19
+
+Discuss prep things needed for 3-day meeting.
+
+Mandate - if you give a presentation, upload it to repo named `presentations` with naming `YYYY-Conference-AuthorLast-AuthorFirst-Title.PDF` PPT allowed if animations.
+
+Set up repo and have everyone upload most recent.
+
+# 2024-08-12
+
 # 2024-08-05
 
 * Zach to present on verification script that goes through SPASE and tests each mention of HAPI
