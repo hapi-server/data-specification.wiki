@@ -1,7 +1,7 @@
 # 2024-08-05
 
 * Zach to present on verification script that goes through SPASE and tests each mention of HAPI
-* name of repo for HAPI tools (since `hapitools` is already taken. **Decided on hapiutils for pypi**
+* name of repo for HAPI tools (since `hapitools` is already taken. **Decided on hapiutils for pypi. Won't change tools-python to utils-python; tools-python may not be a single package and may want "tools-matlab", so don't want to try to have as similar as possible to package name.**
 * confirm DASH / IHDEA submissions
 * Discuss Simon's email.
 
