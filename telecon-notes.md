@@ -1,5 +1,7 @@
 # 2024-08-19
 
+How are SPASE records synced with master CDFs? Automated process?
+
 Discuss prep things needed for 3-day meeting.
 
 Mandate - if you give a presentation, upload it to repo named `presentations` with naming `YYYY-Conference-AuthorLast-AuthorFirst-Title.PDF` PPT allowed if animations.
