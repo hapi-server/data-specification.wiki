@@ -4,9 +4,7 @@ How are SPASE records synced with master CDFs? Automated process?
 
 Discuss prep things needed for 3-day meeting.
 
-Mandate - if you give a presentation, upload it to repo named `presentations` with naming `YYYY-Conference-AuthorLast-AuthorFirst-Title.PDF` PPT allowed if animations.
-
-Set up repo and have everyone upload most recent.
+Mandate upload at least 2 presentations/abstracts to https://github.com/hapi-server/presentations
 
 # 2024-08-12
 
