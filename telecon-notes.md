@@ -1,3 +1,7 @@
+# 2024-08-26
+
+Need to put link to zenodo spec on web page. Link in https://hapi-server.github.io/docs/2021_COSPAR.pdf is broken.
+
 # 2024-08-19
 
 How are SPASE records synced with master CDFs? Automated process?
