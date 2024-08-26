@@ -1,7 +1,9 @@
 # 2024-08-26
 
 Discuss https://ivoa.net/documents/VOUnits/20231215/REC-VOUnits-1.1.html#tth_sEc2.4
-Need to put link to zenodo spec on web page. Link in https://hapi-server.github.io/docs/2021_COSPAR.pdf is broken.
+Need to put link to zenodo spec on web page. 
+
+* Link in https://hapi-server.github.io/docs/2021_COSPAR.pdf is broken. But text is correct. Problem is with their publication.
 
 * Bob will ask student about creating GitHub runner to generate list of presentations.
 
