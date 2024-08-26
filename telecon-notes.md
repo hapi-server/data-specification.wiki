@@ -1,5 +1,6 @@
 # 2024-08-26
 
+* When new cdaweb server is up, all spase records need to have ProductKey for HAPI server updated. Some will change.
 Discuss https://ivoa.net/documents/VOUnits/20231215/REC-VOUnits-1.1.html#tth_sEc2.4
 Need to put link to zenodo spec on web page. 
 
