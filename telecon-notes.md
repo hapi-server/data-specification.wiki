@@ -3,6 +3,8 @@
 Discuss https://ivoa.net/documents/VOUnits/20231215/REC-VOUnits-1.1.html#tth_sEc2.4
 Need to put link to zenodo spec on web page. Link in https://hapi-server.github.io/docs/2021_COSPAR.pdf is broken.
 
+* Bob will ask student about creating GitHub runner to generate list of presentations.
+
 # 2024-08-19
 
 How are SPASE records synced with master CDFs? Automated process?
