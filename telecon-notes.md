@@ -1,3 +1,7 @@
+# 2024-09-02
+
+* From Julie: "Any updates you’d like to present for HAPI at the upcoming PyHC Fall Meeting (looking for it on Day 1 (Nov 11th)? Purely updates, no overview."
+
 # 2024-08-26
 
 * When new cdaweb server is up, all spase records need to have ProductKey for HAPI server updated. Some will change. 
