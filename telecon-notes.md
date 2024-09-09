@@ -3,6 +3,8 @@ https://github.com/hapi-server/tasks
 # 2024-09-09
 
 * Jon gives updates on completed tasks
+* Bob to meet with Rebecca about FAIR request
+* merge in Bob's changes for notes and warnings messages.
 * Sandy update on SuperMag and also using Heliocloud for datashop, etc.
 
 # 2024-09-02
