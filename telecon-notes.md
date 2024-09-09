@@ -1,11 +1,16 @@
 https://github.com/hapi-server/tasks
 
-# 2024-09-09
+# 2024-08-16
 
 * Jon gives updates on completed tasks
+* Bob summarize his meeting with Rebecca and https://github.com/hapi-server/data-specification/pull/224
+* Rebecca will join meeting at 12:30 pm to answer questions
+* Sandy update on SuperMag and also using Heliocloud for datashop, etc.
+
+# 2024-09-09
+
 * Bob to meet with Rebecca about FAIR request
 * merge in Bob's changes for notes and warnings messages.
-* Sandy update on SuperMag and also using Heliocloud for datashop, etc.
 
 # 2024-09-02
 
