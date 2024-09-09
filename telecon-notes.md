@@ -2,6 +2,7 @@ https://github.com/hapi-server/tasks
 
 # 2024-09-02
 
+* Discuss https://github.com/hapi-server/data-specification/pull/223
 * From Julie: "Any updates you’d like to present for HAPI at the upcoming PyHC Fall Meeting (looking for it on Day 1 (Nov 11th)? Purely updates, no overview."
 * We discussed a few weeks ago some proposed changes to the HAPI metadata schema. I recall those changes being received well. Do you have any idea what the timeline looks like for a new version of the HAPI metadata schema to be released with those changes?
 * Can we get SuperMAG up (We were a month from having it running in 2020 and it would be good to have this finished finally!)
