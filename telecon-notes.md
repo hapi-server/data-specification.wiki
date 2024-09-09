@@ -1,5 +1,10 @@
 https://github.com/hapi-server/tasks
 
+# 2024-09-09
+
+* Jon gives updates on completed tasks
+* Sandy update on SuperMag and also using Heliocloud for datashop, etc.
+
 # 2024-09-02
 
 * Discuss https://github.com/hapi-server/data-specification/pull/223
