@@ -1,11 +1,29 @@
 https://github.com/hapi-server/tasks
 
-# 2024-08-16
+# 2024-09-23
+
+* Rebecca
+
+# 2024-09-16
 
 * Jon gives updates on completed tasks
 * Bob summarize his meeting with Rebecca and https://github.com/hapi-server/data-specification/pull/224
 * Rebecca will join meeting at 12:30 pm to answer questions
 * Sandy update on SuperMag and also using Heliocloud for datashop, etc.
+
+Notes: Rebecca joined at 12:30pm; lots of discussion about details of FAIR as it applies to services versus data. There are at least two kinds of identifiers, for example.  A persistent one, like a DOI, and HAPI should not use those as dataset identifiers. This should be provided in the optional `resourceID` field in the `info` response. Some FAIR principles apply to just this identifier (i.e., there should be one).  Other principles related to data identifiers apply across both the persistent id and the local HAPI server id for the dataset.
+
+For provenance, Rebecca suggested just going with something simple: Dataset Version and also HAPI version.
+
+The approach we are taking for a HAPI server to be FAIR:
+* make a few changes to the spec to allow for FAIR items not currently present; main ones seem to be: add `dataLicense`, add `provenanceDetails`
+* for HAPI to be FAIR, the underlying data must also already be FAIR, and HAPI can't really make up the difference if this is not true
+* Bob is nearly done with an Appendix to describe how to express FAIR data using HAPI
+
+Action items:
+* Bob works on appendix and we go over it next time with Rebecca starting at noon eastern
+* Jon to email Jeremy and Bob about potential longer meetings next week for making further progress on specific issues
+
 
 # 2024-09-09
 
