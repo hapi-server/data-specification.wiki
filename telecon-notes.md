@@ -2,7 +2,7 @@ https://github.com/hapi-server/tasks
 
 # 2024-09-23
 
-* Rebecca
+* Rebecca again visits at noon to talk about FAIR w.r.t HAPI
 
 # 2024-09-16
 
