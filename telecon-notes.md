@@ -10,6 +10,17 @@ working meetings this week:
 * Thu 9am to 11am - Jon and Jeremy
 * Fri 9am to noon? wait and see if needed
 
+Topics for this week:
+
+* CDAWeb server (Jeremy and Bob)
+* SuperMAG server (Sandy and Jon):  https://github.com/hapi-server/tasks/issues/9 and https://github.com/hapi-server/tasks/issues/20
+* dev ops and releases (Jon): https://github.com/hapi-server/tasks/issues/22  also issue 3 and also 4
+* closure on servers.all (Bob and Jeremy): https://github.com/hapi-server/tasks/issues/11
+* linkages for images, file listings, data availability, semantic types, etc: https://github.com/hapi-server/tasks/issues/19
+
+
+
+
 
 # 2024-09-23
 
