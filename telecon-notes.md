@@ -22,6 +22,14 @@ Topics for this week:
 * linkages for images, file listings, data availability, different cadences that are available, semantic types of science data, etc: https://github.com/hapi-server/tasks/issues/19
 
 
+For HAPI meeting at noon:
+
+* can SPDF or HDRL help manage one-off (pass-through) HAPI servers?
+  * HDRL might be willing to float specific, small requests for service sustainment (of HAPI servers)
+  * justifications would be needed:  how much usage? what are costs, and why is it running?  NASA dataset or personal?  (NASA gets priority) Is it hosted some other way (if it is nowhere else right now, HDRL more interested)?  How often used by community (metrics tbd)?
+  * heliophysics.net or helioanalytics.io could possibly host this
+  * 100,000 requests in a month with 50GB downloaded is $5/month, and this is a very reasonable level
+* (it's better for the archives to pull in services so that they become responsible for them working, especially when breaking changes get made - the other services need to be part of the test process after changes!)
 
 
 
