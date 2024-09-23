@@ -20,7 +20,7 @@ Topics for this week:
 * closure on servers.all (Bob and Jeremy): https://github.com/hapi-server/tasks/issues/11
 * recommendations / clarification on how to deal with: cadences, file listings, availability in the spec for now (without solving the full, general linkages problem)
 * for consideration (but risky as quagmire...):
-* linkages for images, file listings, data availability, different cadences that are available, semantic types of science data, etc: https://github.com/hapi-server/tasks/issues/19
+* linkages between dataset related by cadence; how the linkages are expressed will affect how to communicate that there are other types of things available for a dataset, such as images, file listings, data availability, semantic types of science data, etc: https://github.com/hapi-server/tasks/issues/19
 
 
 For HAPI meeting at noon:
