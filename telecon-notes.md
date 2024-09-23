@@ -2,6 +2,17 @@ https://github.com/hapi-server/tasks
 
 # 2024-09-23
 
+working meetings this week:
+
+* Mon 9am to 11am (Jon, Sandy, Jeremy, Bob)
+* Tues 9am to noon (Jon, Jeremy, Bob)
+* Wed 9am to noon (Jon, Bob, not much Jeremy)
+* Thu 9am to 11am - Jon and Jeremy
+* Fri 9am to noon? wait and see if needed
+
+
+# 2024-09-23
+
 * Rebecca again visits at noon to talk about FAIR w.r.t HAPI
 
 # 2024-09-16
