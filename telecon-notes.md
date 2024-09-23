@@ -12,6 +12,8 @@ working meetings this week:
 
 Topics for this week:
 
+* settle presentations for DASH and IHDEA
+* finish off the section on FAIR and how HAPI metadata is related
 * CDAWeb server (Jeremy and Bob)
 * SuperMAG server (Sandy and Jon):  https://github.com/hapi-server/tasks/issues/9 and https://github.com/hapi-server/tasks/issues/20
   * KNMI timeline viewer was already doing SuperMAG as a pass-through
