@@ -1,5 +1,9 @@
 https://github.com/hapi-server/tasks
 
+# 2024-09-30
+
+* Discuss Julie's/Alex's email about tutorials
+
 # 2024-09-23
 
 working meetings this week:
