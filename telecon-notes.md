@@ -2,6 +2,7 @@ https://github.com/hapi-server/tasks
 
 # 2024-09-30
 
+* 2025 Space Weather Workshop March 17-21, 2025 Boulder, CO - Save The Date! 
 * Discuss Julie's/Alex's email about tutorials
 
 # 2024-09-23
