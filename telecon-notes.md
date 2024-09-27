@@ -2,6 +2,7 @@ https://github.com/hapi-server/tasks
 
 # 2024-09-30
 
+* Allow unitsSchema to apply to only certain parameters? Will know more if need after CDAWeb units discussion.
 * Discuss https://iswat-cospar.org/clusters_teams
 * 2025 Space Weather Workshop March 17-21, 2025 Boulder, CO - Save The Date! 
 * Discuss Julie's/Alex's email about tutorials
