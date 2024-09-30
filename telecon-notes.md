@@ -7,7 +7,14 @@ https://github.com/hapi-server/tasks
 * 2025 Space Weather Workshop March 17-21, 2025 Boulder, CO - Save The Date! 
 * Discuss Julie's/Alex's email about tutorials
 
-Jon's notes about Rebecca'a answers to our FAIR questions (these have also been injected into section 8.6 FAIR on Bob's branch and PR for the relevant issue):
+Notes from today:
+* Some links from the Zoom chat:
+  * From Bernie: https://citeas.org/api
+  * From Jon: HAPI spec mods for FAIR: https://github.com/hapi-server/data-specification/blob/217-needed-elements-for-fair/hapi-dev/HAPI-data-access-spec-dev.md#86-fair
+  * From Rebecca: https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/subject/#subject
+  * From Bobby: https://github.com/IHDE-Alliance/ISTP_metadata/tree/main/v1.0.0
+  * From Rebecca: example of qualified ref: https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relatedidentifier/#b-relationtype
+* Jon's notes about Rebecca'a answers to our FAIR questions (these have also been injected into section 8.6 FAIR on Bob's branch and PR for the relevant issue):
 ```
 Notes about FAIR and HAPI:
 
