@@ -7,6 +7,89 @@ https://github.com/hapi-server/tasks
 * 2025 Space Weather Workshop March 17-21, 2025 Boulder, CO - Save The Date! 
 * Discuss Julie's/Alex's email about tutorials
 
+Jon's notes about Rebecca'a answers to our FAIR questions (these have also been injected into section 8.6 FAIR on Bob's branch and PR for the relevant issue):
+```
+Notes about FAIR and HAPI:
+
+on this branch:
+https://github.com/hapi-server/data-specification/blob/217-needed-elements-for-fair/hapi-dev/HAPI-data-access-spec-dev.md
+
+add 8.6 FAIR to the TOC
+
+
+list of known hapi servers could be mentioned in 8.6
+CDAWeb references several thousand datasets
+
+more description in point 4 under Accessible
+(HAPI is service)
+HPDE.io has SPASE metadata registries for Helio data, for example.
+
+Interoperable
+mention that the language is JSON
+indicate where JSON can be found:
+1. info 
+2. catalog?include=all 
+3. or with the data
+links to the document!
+and mention that we have a schema
+
+Interoperable:
+spell: acessiable
+
+Rebecca: what is definition of 'shared' and 'broadly applicable'?
+ans: a lot of people use this!
+
+2. (Meta)data use vocabularies that follow FAIR principles
+Rebecca: If we wanted to use vocabularies, what would it look like?
+
+To use FAIR vocab, you need to use something like:
+https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/subject/#subject
+note: this is mostly for the values of the attributes
+
+subjectScheme:  name of vocab
+schemeURI: 
+valueIRU:  MMS
+classificationCode: 
+
+This is mostly for being able to link keywords about a dataset (not datasets names) so that datasets can be linked more easily.
+Since it is focused on discovery, it's not as relevant for HAPI as a service focused on access.
+
+FAIR vocabulary is more about search-related terms
+
+really it's a scope decision - does HAPI really need to use this?
+best example of how to use this is how the Subject
+
+HAPI uses some controlled vocab, but not really in for formal way required by DataCite:
+
+(Meta)data include qualified references to other (meta)data
+
+Other metadata can be referenced using additionalMetadata. For units, an external schema can be referenced using unitsSchema. Rebecca: what does "qualified" mean?
+
+Ans:
+from DataCite:
+qualified ref. means that you choose the relationship type:
+this id is related to this other id by a defined relationship
+https://datacite-metadata-schema.readthedocs.io/en/4.5/properties/relatedidentifier/#b-relationtype
+
+Provenance bock could could mimic the "related dataset" relationship mechanism by using
+lots of prov. is taken care of by
+list of relationships allowed can constrain the metadata
+just used "derivedFrom" (..other files. for example)
+versus including cameFrom (..mission..) which would be harder to implement
+
+for #4:
+(Meta)data meet domain-relevant community standards
+HAPI is a community standard.
+
+Rebecca: yes, but what other standards are you using, leveraging
+Bob:  can we map this to something like OpenAPI mechanisms
+Bob: there is not another standard for timeseries in JSON,
+Point to specific pieces:  it's a REST PI; it uses JSON with schemas; we use HTTP; we use ISO8601; we follow what community was already using for data server access (hence)
+
+We do these things to support FAIR, and here is where we end (our scope). We are a data access service, and most of the FAIR aspects that we don't cover are covered by the formal pros.
+```
+
+
 # 2024-09-23
 
 working meetings this week:
