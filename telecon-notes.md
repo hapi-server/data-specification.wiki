@@ -1,5 +1,15 @@
 https://github.com/hapi-server/tasks
 
+# 2024-10-07
+
+Agenda:
+* Review of the FAIR updates from last week (I updated that branch with my version of Rebecca’s comments)
+* A review of some things from the HAPI focus week (which was 2 weeks ago):
+  * an idea for linkages using a separate endpoint
+  * there is a need to capture a schema (even an informal one) for file listings, event lists, and availability info
+* A preview of DASH and IHDEA talks about HAPI
+
+
 # 2024-09-30
 
 * Allow unitsSchema to apply to only certain parameters? Will know more if need after CDAWeb units discussion.
