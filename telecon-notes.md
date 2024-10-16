@@ -1,6 +1,8 @@
 https://github.com/hapi-server/tasks
 
 # 2024-10-21
+We need to start dealing with the fact that we keep on saying "Search and Discovery is for a different project" but such a project has not emerged. (Prompted by Speasy discussion).
+
 Follow up wiFth Ryan
 
 # 2024-10-07
