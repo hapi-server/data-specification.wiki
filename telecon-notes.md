@@ -1,6 +1,15 @@
 https://github.com/hapi-server/tasks
 
 # 2024-10-21
+
+Agenda:
+Highlights from IHDEA:
+* potential push to add HAPI as an officially recommended standard by IHDEA, which would first require IHDEA to create a standards promotion process, and HAP could be the first project to go through this
+* new HAPI servers:  Ralf Kiel has one in Germany for internal; SciQLop (via SpEasy tool by Alex J.; Speasy will become HAPI client first, then get used in server to expose data that is not otherwise avail. via HAPI)
+* consider supporting Japanese effort by making a pass-through HAPI server over this data:
+  * At IHDEA, Emoto Masahiko presented on Data Repository of Aurora Imaging Spectroscopy (DRAIS) and has an Open Data Server with an API for access to their time series data: HySCAI data from Japanese spectral observations; see  https://projects.nifs.ac.jp/aurora/en/repository.html  (can't get this site to respond)
+
+# 2024-10-21
 We need to start dealing with the fact that we keep on saying "Search and Discovery is for a different project" but such a project has not emerged. (Prompted by Speasy discussion).
 
 Follow up wiFth Ryan
