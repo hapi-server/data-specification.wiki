@@ -2,10 +2,21 @@ https://github.com/hapi-server/tasks
 
 # 2024-10-21
 
+Topics:
+* addressing HAPI uptime - Bob has a HAPI server that captures uptime; possibly write client code to leverage this info so other client writers can use it easily (and report server down time as needed)
+* Potential other HAPI servers:  Joey at SwRI for TRACERS (would be a C/C++ based implementation)
+* SOAR server at ESAC - this will become the main server for Heliophyiscs data at ESAC
+* Sandy: HAPI would benefit from more outreach to scientists 
+
+Actions:
+* Jon and Sandy meet to talk about outreach to scientists; Eric: replicate a paper - use a specific MMS one that SPEDAS has done before; see webinars for MMS examples for SPEDAS - how how to load and plot data from a specific study; https://www.science.org/doi/10.1126/science.aaf2939  lots of examples are created for or signed off by instrument teams; use data from specific events on Oct 6, 2015; try these: FPI and FGM and plasma beta calculations (that use FPI and FGM) 
+* Jon and Bob - prep for next week - finalize the FAIR pull request; go over recent surge-work on linkages
+
+
 Agenda:
 Highlights from IHDEA:
 * potential push to add HAPI as an officially recommended standard by IHDEA, which would first require IHDEA to create a standards promotion process, and HAP could be the first project to go through this
-* new HAPI servers:  Ralf Kiel has one in Germany for internal; SciQLop (via SpEasy tool by Alex J.; Speasy will become HAPI client first, then get used in server to expose data that is not otherwise avail. via HAPI)
+* new HAPI servers:  Ralf Kiel has one in Germany for internal; SciQLop (via SpEasy tool by Alexi J.; SpEasy will become HAPI client first, then get used in server to expose data that is not otherwise avail. via HAPI)
 * consider supporting Japanese effort by making a pass-through HAPI server over this data:
   * At IHDEA, Emoto Masahiko presented on Data Repository of Aurora Imaging Spectroscopy (DRAIS) and has an Open Data Server with an API for access to their time series data: HySCAI data from Japanese spectral observations; see  https://projects.nifs.ac.jp/aurora/en/repository.html  (can't get this site to respond)
 
