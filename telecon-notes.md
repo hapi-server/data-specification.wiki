@@ -4,6 +4,14 @@ https://github.com/hapi-server/tasks
 
 Discuss https://docs.google.com/document/d/1j8lMkvwFuJI8pdFK5K42XQL0Ua21aO3UkH8JtZSGqdQ/edit?tab=t.0
 
+Action items:
+* Jon and Bob to meet Tue 4pm for finishing FAIR updates to spec
+* HAPI Browse Tool needs official name
+* Bob to add status into to HAPI Browse Tool page (info for each server)
+* DASH outcomes and upcoming PyHC meeting on standards
+* Bob: focus on search could be done by making JSON-LD for every HAPI dataset; the focus here is creating rudimentary search mechanism based on the 10,000 HAPI records that now exist; moving to JSON-LD too, so that search engines (Google, etc) can find it; SPASE allows faceted search, which is hard for general Heliophysics - specific communities often have their own search GUIs
+* Bob's student has new web site HAPI home page - info density is a little low for people' liking right now; Bob will work with him on this; Bobby is using the "astro" framework for new static page generation
+
 # 2024-10-21
 
 Topics:
