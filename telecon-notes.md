@@ -1,5 +1,9 @@
 https://github.com/hapi-server/tasks
 
+# 2024-11-07
+
+Discuss http://radiojove.net/archive.html
+
 # 2024-10-28
 
 Discuss https://docs.google.com/document/d/1j8lMkvwFuJI8pdFK5K42XQL0Ua21aO3UkH8JtZSGqdQ/edit?tab=t.0
