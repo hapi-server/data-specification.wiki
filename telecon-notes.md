@@ -3,7 +3,7 @@ https://github.com/hapi-server/tasks
 # 2024-11-07
 
 * Discuss http://radiojove.net/archive.html
-* no meeting next week? (holiday for some and PyHC meeting)
+* no meeting next week - because of holiday for some and PyHC meeting
 * proposed spec changes to support FAIR principles are ready for some review:
   * `license` keyword will be short-phrase from SPDX.org
   * `provenance` info – need something simple for now; will eventually link to file listings
