@@ -2,7 +2,36 @@ https://github.com/hapi-server/tasks
 
 # 2024-11-07
 
-Discuss http://radiojove.net/archive.html
+* Discuss http://radiojove.net/archive.html
+* no meeting next week? (holiday for some and PyHC meeting)
+* proposed spec changes to support FAIR principles are ready for some review:
+  * `license` keyword will be short-phrase from SPDX.org
+  * `provenance` info – need something simple for now; will eventually link to file listings
+* upcoming talks:
+   * HAPI at PyHC next week: I’d like comments on my slides (unbelievably, a draft is ready now for quick review)
+   * HAPI at the Open Science Data System Workshop (Nove 14-15);  ideas welcome
+* planning for the future – we need to prioritize our current efforts and have some more intensive meeting episodes
+
+Here’s a list of some things we have going right now that needs to be organized / prioritized:
+* central location to find known HAPI servers and datasets
+* adding of JSON-LD to central landing page of known HAPI datasets
+* centrally track any outages of known HAPI servers
+* adding ability to link HAPI datasets together – especially for different cadences
+* HAPI caching mechanism
+* HAPI amalgamation / local data serving tool
+* generic plotting client via adapting of KNMI tool (Eelco Doornbos)
+* pursuing standard designation via IHDEA / PyHC
+* mapping of HAPI metadata to SPASE
+* standard templates for specific kinds of HAPI output
+  * file listings
+  * event lists
+  * data availability info
+* pursuing many other data centers for addition of HAPI:
+  * U Calgary site with lots of ground-based data
+  * Madrigal – the 600 lb gorilla of the CEDAR community (NSF)
+  * ESAC is moving to a centralized Heliophysics data system for all its missions that will include HAPI
+* integration within HelioCloud – using HAPI for cloud-to-cloud data transfers
+
 
 # 2024-10-28
 
