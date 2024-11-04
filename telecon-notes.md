@@ -1,6 +1,10 @@
 https://github.com/hapi-server/tasks
 
-# 2024-11-07
+# 2024-11-18
+
+* add recent presentations to GitHub repo
+
+# 2024-11-04
 
 * Discuss http://radiojove.net/archive.html
 * no meeting next week - because of holiday for some and PyHC meeting
@@ -11,6 +15,8 @@ https://github.com/hapi-server/tasks
    * HAPI at PyHC next week: I’d like comments on my slides (unbelievably, a draft is ready now for quick review)
    * HAPI at the Open Science Data System Workshop (Nove 14-15);  ideas welcome
 * planning for the future – we need to prioritize our current efforts and have some more intensive meeting episodes
+* work on caching is ramping up ahead of AGU
+* web page work (by Bob's student): start with current content and revamp CSS; presentation list to be auto-linked to github repo listing presentations
 
 Here’s a list of some things we have going right now that needs to be organized / prioritized:
 * central location to find known HAPI servers and datasets
