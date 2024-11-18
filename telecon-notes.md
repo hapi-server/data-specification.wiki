@@ -1,8 +1,24 @@
 https://github.com/hapi-server/tasks
 
+# 2024-11-25
+
+* discuss SuperMAG status
+* add recent presentations to GitHub repo
+
 # 2024-11-18
 
-* add recent presentations to GitHub repo
+* News:
+  * summary of PyHC meeting: new level coming for PyHC projects: bronze, silver gold, each with increasing requirements for things like testing, documentation, interoperability, etc;
+  * also was an Open Science Data Systems Workshop; summary: will be some papers on best practices, common terminology, and examples of science dat systems; Earth science has hySDS, an open-source and highly scalable system for managing the largest Earth science missions (75 TB/day plus surge capacity)
+* status of FAIR pull request:
+  * https://github.com/hapi-server/data-specification/pull/224
+  * we had a large discussion on provenance
+  * summary: just go with very simple free-text `provenance` attribute at the dataset level for now; need to talk to use-case owners (Baptiste) about anything more details; the linkages endpoint could support provenance info that is based on the time range of the request
+  * this is linked to the addition of a files endpoint, which could support fine-grained provenance for file-based data
+  * https://github.com/hapi-server/data-specification/issues/218
+* Wed. 1pm meeting to close out the FAIR pull request (by adding the agreed-upon `provenance` attribute and cleaning up and finalizing FAIR language
+* during AGU, we'd like to have a 6 hour block of time for an in-person HAPI meeting, probably Mon or Wed
+
 
 # 2024-11-04
 
