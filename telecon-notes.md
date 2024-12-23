@@ -1,5 +1,10 @@
 https://github.com/hapi-server/tasks
 
+# 2025-??-??
+
+* Meet with Masha about serving simulation data and challenge results via HAPI
+* Discuss [165](https://github.com/hapi-server/data-specification/issues/165)
+
 # 2024-11-25
 
 * discuss SuperMAG status
