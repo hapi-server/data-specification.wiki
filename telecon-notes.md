@@ -2,7 +2,7 @@ https://github.com/hapi-server/tasks
 
 # 2025-??-??
 
-* Space Weather Workshop, registration deadline of March 5, 2025 https://cpaess.ucar.edu/meetings/space-weather-workshop-2025, March 17-21, 2025 in Boulder, CO
+* Space Weather Workshop, abstract deadline February 17, 2025, registration deadline of March 5, 2025 https://cpaess.ucar.edu/meetings/space-weather-workshop-2025, March 17-21, 2025 in Boulder, CO
 * Meet with Masha about serving simulation data and challenge results via HAPI
 * Discuss [165](https://github.com/hapi-server/data-specification/issues/165)
 
