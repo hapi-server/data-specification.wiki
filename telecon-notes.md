@@ -1,7 +1,21 @@
 https://github.com/hapi-server/tasks
 
-# 2025-??-??
+# In-person meeting agenda
 
+Preparation: Study linkages
+
+* Finish linkages; white paper to help guide document decisions. Sandy to have ChatGPT summarize [association issues](https://github.com/hapi-server/data-specification/issues?q=label%3Aassociation+)
+* Long-term plans
+
+# 2025-01-20
+
+* Jon report on meeting with Jesper
+* If SuperMAG not up by end of month, use pass through?
+
+# 2025-01-13
+
+* Jon to submit to EGU meeting (virtual participation)
+* Paper ideas (Announce when SuperMAG magnetometer data available; open standards and documentation to facilitate AI generation of data access ... more of idea for presentation)
 * Space Weather Workshop, abstract deadline February 17, 2025, registration deadline of March 5, 2025 https://cpaess.ucar.edu/meetings/space-weather-workshop-2025, March 17-21, 2025 in Boulder, CO
 * Meet with Masha about serving simulation data and challenge results via HAPI
 * Discuss [165](https://github.com/hapi-server/data-specification/issues/165)
