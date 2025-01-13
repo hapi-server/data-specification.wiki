@@ -4,7 +4,7 @@ https://github.com/hapi-server/tasks
 
 Preparation: Study linkages
 
-* Finish linkages; white paper to help guide document decisions. Sandy to have ChatGPT summarize [association issues](https://github.com/hapi-server/data-specification/issues?q=label%3Aassociation+)
+* Finish linkages; white paper to help guide document decisions. Sandy to have ChatGPT summarize [association issues](https://github.com/hapi-server/data-specification/issues?q=label%3Aassociation+). **Done**: https://docs.google.com/document/d/1fnW8AJVWMfckfc5-59CYHBqaJg6knvTjbjzYzhPCw3E/edit?tab=t.0
 * Long-term plans
 * servers repo (indexing metadata)
 * Status page; mechanism for contacting admins.
