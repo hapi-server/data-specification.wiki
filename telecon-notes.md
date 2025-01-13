@@ -1,16 +1,23 @@
 https://github.com/hapi-server/tasks
 
-# In-person meeting agenda
+# 2025-01-27 through 2025-01-29 - In-person meeting agenda
 
 Preparation: Study linkages
 
 * Finish linkages; white paper to help guide document decisions. Sandy to have ChatGPT summarize [association issues](https://github.com/hapi-server/data-specification/issues?q=label%3Aassociation+)
 * Long-term plans
+* servers repo (indexing metadata)
+* Status page; mechanism for contacting admins.
+* Funding for keeping servers running - what mechanism. Discuss ideas with Brian. (IDIQs?)
+* add recent presentations to GitHub repo
 
-# 2025-01-20
+# 2025-01-23
 
+* Prepare agenda for 
+* Jeremy's pull request for https://github.com/hapi-server/data-specification/issues/232
 * Jon report on meeting with Jesper
 * If SuperMAG not up by end of month, use pass through?
+* Discuss [165](https://github.com/hapi-server/data-specification/issues/165)
 
 # 2025-01-13
 
