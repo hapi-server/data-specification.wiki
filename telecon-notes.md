@@ -10,6 +10,7 @@ Preparation: Study linkages
 * Finish linkages; white paper to help guide document decisions. Sandy to have ChatGPT summarize [association issues](https://github.com/hapi-server/data-specification/issues?q=label%3Aassociation+). **Done**: https://docs.google.com/document/d/1fnW8AJVWMfckfc5-59CYHBqaJg6knvTjbjzYzhPCw3E/edit?tab=t.0
 * Long-term plans and proposals
 * servers repo (indexing metadata); need schema for all.json and ways to keep the .txt. and .json in sync
+* need schema update for modified `info` response that now includes `altitude` and `location` and `geoLocation`; see issues 232 and mostly 165: https://github.com/hapi-server/data-specification/issues/165
 * make official / clean up / finish instructions for adding new server into our official list; requirements: pass validation; stability requirements?  active person behind contact email? acknowledge that we will be displaying status info of your server; future updates when HAPI spec changes; rules / guidelines for when your data changes?; FAIR version of HAPI
 * Status page; mechanism for contacting admins.
 * Funding for keeping servers running - what mechanism. Discuss ideas with Brian. (IDIQs?)
