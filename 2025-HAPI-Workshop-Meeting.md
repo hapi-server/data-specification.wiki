@@ -21,11 +21,11 @@
 
 ### Monday Afternoon: Continue working on crucial issues for 3.3
 
-### Tuesday: linkages
-* load all linkage-related issues into our heads
-* create envisioned use-cases, focusing on capabilities we know people want or that we want to push into
-* discuss ways to capture the use cases and meet all the constraints: keep HAPI simple, don't break backwards compatibility, allow HAPI to offer semantically recognizable entities
-### Tuesday afternoon: other topics
+### Tuesday: select set of harder, over-arching issues
+* linkages
+  * load all linkage-related issues into our heads
+  * create envisioned use-cases, focusing on capabilities we know people want or that we want to push into
+  * discuss ways to capture the use cases and meet all the constraints: keep HAPI simple, don't break backwards compatibility, allow HAPI to offer semantically recognizable entities
 * semantic representations of content (file listings, image lists, availability, good time intervals)
   * active semantics (you must represent it this way)N versus passive (describe your heterogenous content so it can be properly interpreted)
 * uploading of data to HAPI servers
@@ -65,4 +65,5 @@
 
 ### Tuesday Meeting Closeout
  * punch list of items for 3.3 release
+ * action items with people and dates
 
