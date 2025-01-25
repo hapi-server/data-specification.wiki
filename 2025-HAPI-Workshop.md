@@ -29,7 +29,7 @@
 * semantic representations of content (file listings, image lists, availability, good time intervals)
   * active semantics (you must represent it this way)N versus passive (describe your heterogenous content so it can be properly interpreted)
 * uploading of data to HAPI servers
-
+* automated FAIR assessment and other newer data center standards
 ## Wednesday: collaborations and proposals
 * List future ideas / opportunities for HAPI proposals:
   * HAPI for Zenodo
