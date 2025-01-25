@@ -49,7 +49,7 @@
 * Upcoming meetings:
   * ISWAT: Canaveral, Feb 10-14
   * HamSCI: NJIT, March 14-15
-  * Space Weather Workshop: Boulder, March 17-21
+  * Space Weather Workshop: Boulder, March 17-21;  abstracts due Feb 17
   * EGU: Online (Vienna), Apr 27-May 2
   * CEDAR: Des Moines, June 22-27
   * GEM: Des Moines, June 22-27
