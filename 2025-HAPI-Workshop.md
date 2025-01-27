@@ -29,7 +29,9 @@
   * active semantics (you must represent it this way)N versus passive (describe your heterogenous content so it can be properly interpreted)
 * uploading of data to HAPI servers
 * automated FAIR assessment and other newer data center standards
-## Wednesday: collaborations and proposals
+
+## Wednesday: collaborations and proposals - 10am Eastern if you want to join for this topic
+
 * List future ideas / opportunities for HAPI proposals:
   * HAPI for Zenodo
   * FAIROS opportunity for NSF (not just GEO, but GEO proposals are requested to have a specific focus)
