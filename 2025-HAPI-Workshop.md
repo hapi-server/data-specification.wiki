@@ -3,7 +3,7 @@
 **Homework:**
 * Read ticket about error message for time requests outside of advertised startDate and stopDate: https://github.com/hapi-server/data-specification/issues/97
  * Read NSF proposal opportunity: https://new.nsf.gov/funding/opportunities/fairos-findable-accessible-interoperable-reusable-open-science/nsf25-533/solicitation
-
+* One hour on clean-up.
 
 ## Agenda
 
