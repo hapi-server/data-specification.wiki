@@ -1,5 +1,40 @@
 This will hold old telecon notes, so that the current page can be shorter.  
 
+# 2023-12-20
+
+Discussion with James G of OPeNDAP
+
+Can OpENDAP support the HAPI-style of "dataset"
+
+What libraries are available for use on servers, and where are there plug-in points? (I just need to know if it's possible and where to point people to start looking for plug-in interfaces and options).
+
+Evaluator has ability to add server side functions: this string is an ISO8601 time and give me the time values between A and B
+
+But the Sequence data model is not used much.
+
+Other systems could use the server layer as the base layer and define their own domain-specific structures and constraints.
+
+So use of pydap (or any OPeNDAP server), esp. Pydap:
+every data is a table; time is always first column
+Pydap has 2 sub-libraries: one is about client side and working with data
+other is about providing data servers
+
+Server side is modular - reads from different things based on plugins (including SQL databases, meaning it can work with tables).
+
+Sequence started with JDOFS (ocean measurements, soundings, etc, with ancillary files)
+
+Pydap code is in GitHub in its own project: https://github.com/pydap
+
+Also of interest, Hyrax, used to support FITS and CDF (but it's dropped, tho still in the C++ code) and Hyrax can do tabular data, but it's not been given lots of attention. Hyrax is bigger beast, but now has Docker container method for installing (with right mount points for data).  None of these servers require making new catalogs - just look at the data.
+Hyrax links:
+* https://github.com/pydap
+* https://github.com/OPENDAP/cdf_handler
+* https://github.com/OPENDAP/bes
+* https://opendap.github.io/documentation/
+* https://opendap.github.io/hyrax_guide/Master_Hyrax_Guide.html
+* This is about using NCML for aggregation (Unidata created the NCML piece):
+* https://opendap.github.io/hyrax_guide/Master_Hyrax_Guide.html#_aggregation
+
 
 
 # 2023-12-18
