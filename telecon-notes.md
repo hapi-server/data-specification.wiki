@@ -1,5 +1,21 @@
 https://github.com/hapi-server/tasks
 
+# 2025-01-28
+
+**To Do list for releasing 3.3:**
+* make change log - use some AI?
+* new schema for 3.3 for verifier
+* test server with 3.3 features?
+* go through the dev ops process to execute the release:
+  * make PDF (Bob)
+  * update lots of links
+  * release to Zeonodo, including re-vamp of current Zeonodo DOI page, or start with new all-version zenodo
+* slides about new release
+
+Other to-do items:
+* make 2 slides for Jesper at ISWAT meeting
+
+
 # 2025-01-27 through 2025-01-29 - In-person meeting agenda
 
 * close issue on adding location (make branch from ticket, add mods using ideas from ticket, make PR, present to HAPI telecon on 1/27, possibly approve PR)
