@@ -1,13 +1,12 @@
-# Corrections or clarifications to point release
+All changes to the HAPI master branch worthy of showing up in the change log should come in via a Pull Request that is tied to the issue being addressed.
 
-* Create branch 3.X.Y
-* Squashed pull request
-* Merge edits into dev as appropriate
+When making a PR:
+* start from the issue to make the PR
+* the name of the PR ends up being visible, so make it this:  issue #: decent description for change log
+* immediately (manually) tag the PR with the correct milestone
+* when you merge, delete the branch
 
-# Typos/Clarifications/Restructuring
-
-* Commit message should start with `Typo`, `Clarifications`, `Restructuring`
-* Commit directly to master
+Notes on the version number:  the spec document (the .md file) and the PDF version should all have all three digits for semantic versioning. New minor versions start with a 0 for the point release number. (In contrast, in the HAPI header responses, on version X.Y should be returned.)
 
 # New Release
 
@@ -15,23 +14,26 @@ First, make a new branch for the release prep.
 
 In the dev folder
 1. make sure all the TOC links work in the dev spec document, especially if there were sections added in the middle that affect subsequent numbering
-1. make sure the JSON error codes in the appendix are consistent with the table earlier in the text
+1. if any error codes were changed, do a check: are the JSON error codes in the appendix are consistent with the table earlier in the text?
 1. update all the version numbers of HAPI in the examples to the soon-to-be-latest version.
 1. update the front matter with the right version info; if there are significant changes, those can be added to the front
 1. check out the project locally; create a new dir for the new release;
 1. copy the dev version of the spec into the new directory and rename it with the right version tag
-
-The changelog can be updated first in the dev folder, and once all mods are done, then copy it to the new directory.
+1. edit the change log first in the dev directory to add new changes, then copy it to the new version dir
 
 ## Changelog
-1. Put link to total diff since last release
-1. Itemized list pointing to diffs that require schema updates (each pull request has the link of changes in the pull request)
-1. Itemized list pointing to clarifications
-1. Itemized list of non-backwards compatible changes
-1. also update the changelog.md to list the changes, with potentially more details than are put into the spec document
+1. Put link to total diff since last release, unless there were major structural changes, in which case skip this step
+1. Use PRs linked to release milestone to get list of all changes for this version
+1. put them into the right categories in the change log: API changes, response changes, clarifications
+1. Note any non-backwards compatible changes
 1. copy the dev version of the changelog (no need to rename)
 1. commit and push the changes
-1. update the "Significant Changes to Specification" portion of the dev spec document to list all changes and point to location in changelog.md
+1. (we are slowly phasing this out) update the "Significant Changes to Specification" portion of the dev spec document to list all changes and point to location in changelog.md
+
+Once committed:
+1. make PDF (Bob does this)
+1. commit that too
+1. add PDF to Zenodo as new version
 
 ## Update references to new release
 1. update the [hapi-server.org web page](https://github.com/hapi-server/hapi-server.github.io)
@@ -40,3 +42,14 @@ The changelog can be updated first in the dev folder, and once all mods are done
 # After release
 
 Create a new branch, e.g., 3.2.0. Modify the dev README to have 3.2.0-dev in the header.
+
+
+# Typos/Clarifications/Restructuring
+
+* Every change should be tied to an issue - group restructuring or edits together if needed
+* Commit message should start with `Typo`, `Clarifications`, `Restructuring`
+
+
+# Corrections or clarifications: making a point release
+
+* Create branch with incremented 3rd digit in semantic version number (if latest is 3.3.0, then make 3.3.1)
