@@ -1,5 +1,24 @@
 # HAPI Developer’s Working Meeting, January 27 to 29, 2025
 
+
+Outcomes / next steps:
+* some proposal ideas generated - next is check with pam officer(s)
+* nearly done with 3.3 release; still left:
+  * test 3.3 schemas (and split) and integrate into verifier (Bob and Jeremy)
+  * test servers for 3.3 features (Bob and Jeremy)
+  * finalizing the CI/CD steps (Jon): make PDF, add to Zenodo, update web pages (Jon)
+* slides for Jesper for SuperMAG at ISWAT
+* keep pushing on SuperMAG install
+
+Things not covered that still need doing:
+* can HAPI serve digitalRF? (see GitHub for digitalRF)
+* aliveness testing and notifications
+* collection of all HAPI metadata
+* semantic overlays of HAPI data
+* who's going to which meetings?
+
+
+
 **Homework:**
 * Read ticket about error message for time requests outside of advertised startDate and stopDate: https://github.com/hapi-server/data-specification/issues/97
  * Read NSF proposal opportunity: https://new.nsf.gov/funding/opportunities/fairos-findable-accessible-interoperable-reusable-open-science/nsf25-533/solicitation
@@ -55,14 +74,14 @@
   * EGU: Online (Vienna), Apr 27-May 2
   * CEDAR: Des Moines, June 22-27
   * GEM: Des Moines, June 22-27
-  * Planetary Data Workshop: Cornell, 3rd week of June
+  * Planetary Data Workshop: Cornell, maybe happening in 3rd week of June
   * Helio Software Stds Workshop (less relevant, but we will be there anyway)
   * NASA's Data Repositories Workshop (not sure if happening and dates)
   * Any NSF / GEO data commons / workshop meetings?
   * DASH 2025: San Antonio, Oct 19-24
   * ADASS 2025: Goerlitz, Germany, Nov 9-13
   * AGU: New Orleans, Dec 15-19
-  * 2026: SMD-wide software workshop (not set yet - hopefully at APL)
+  * 2026: SMD-wide software workshop (not set yet - possibly at APL?)
 
 ### Wednesday Meeting Closeout
  * punch list of items for 3.3 release
