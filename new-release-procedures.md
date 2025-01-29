@@ -12,6 +12,8 @@ Notes on the version number:  the spec document (the .md file) and the PDF versi
 
 First, make a new branch for the release prep.
 
+The JSON schema and then the verifier need to be in place before announcing a new release.
+
 In the dev folder
 1. make sure all the TOC links work in the dev spec document, especially if there were sections added in the middle that affect subsequent numbering
 1. if any error codes were changed, do a check: are the JSON error codes in the appendix are consistent with the table earlier in the text?
