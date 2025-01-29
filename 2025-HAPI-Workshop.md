@@ -29,6 +29,7 @@
   * active semantics (you must represent it this way)N versus passive (describe your heterogenous content so it can be properly interpreted)
 * uploading of data to HAPI servers
 * automated FAIR assessment and other newer data center standards
+* Aliveness testing (Jeremy added)
 
 ## Wednesday: collaborations and proposals - 10am Eastern if you want to join for this topic
 
@@ -63,8 +64,7 @@
   * AGU: New Orleans, Dec 15-19
   * 2026: SMD-wide software workshop (not set yet - hopefully at APL)
 
-
-### Tuesday Meeting Closeout
+### Wednesday Meeting Closeout
  * punch list of items for 3.3 release
  * action items with people and dates
 
