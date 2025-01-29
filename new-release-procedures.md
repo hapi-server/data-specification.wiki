@@ -2,7 +2,7 @@ All changes to the HAPI master branch worthy of showing up in the change log sho
 
 When making a PR:
 * start from the issue to make the PR
-* the name of the PR ends up being visible, so make it this:  issue #: decent description for change log
+* the name of the PR ends up being visible, so make it this:  issue #: decent description for use in change log
 * immediately (manually) tag the PR with the correct milestone
 * when you merge, delete the branch
 
