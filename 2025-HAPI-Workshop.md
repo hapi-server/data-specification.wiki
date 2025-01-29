@@ -2,7 +2,7 @@
 
 
 Outcomes / next steps:
-* some proposal ideas generated - next is check with pam officer(s)
+* some proposal ideas generated - next is check with Program Officer(s)
 * nearly done with 3.3 release; still left:
   * test 3.3 schemas (and split) and integrate into verifier (Bob and Jeremy)
   * test servers for 3.3 features (Bob and Jeremy)
