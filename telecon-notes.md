@@ -1,5 +1,13 @@
 https://github.com/hapi-server/tasks
 
+# 2025-02-03
+
+* review of HAPI offsite meeting last week
+* version 3.3 nearly ready for release: go over last steps
+* proposal ideas
+* meetings this year
+
+
 # 2025-01-28
 
 **To Do list for releasing 3.3:**
