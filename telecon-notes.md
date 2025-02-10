@@ -1,5 +1,12 @@
 https://github.com/hapi-server/tasks
 
+
+# 2025-02-10
+
+Went over detailed wording in two open pull requests regarding `location` and `vectorComponents`
+* https://github.com/hapi-server/data-specification/pull/255
+* https://github.com/hapi-server/data-specification/pull/252
+
 # 2025-02-03
 
 * review of HAPI offsite meeting last week
