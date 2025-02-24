@@ -5,6 +5,7 @@ https://github.com/hapi-server/tasks
 * creating a conda package
 * what to present / showcase / teach at combined CEDAR & GEM meetings (June 22-27, 2025, Des Moines, IA)?
 * meetings this week to continue the release path for 3.3
+* proposal to NSF for HAPI data package ingester / standardizer for Zenodo or similar
 
 # 2025-02-10
 
