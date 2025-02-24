@@ -1,5 +1,9 @@
 https://github.com/hapi-server/tasks
 
+# 2025-03-03
+
+* SuperMAG update - status of HAPI server
+
 # 2025-02-24
 
 * creating a conda package?
