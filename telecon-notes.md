@@ -3,8 +3,8 @@ https://github.com/hapi-server/tasks
 # 2025-02-24
 
 * creating a conda package
-* what to present / showcase / teach at combined CEDAR & GEM meetings (June 2025)?
-
+* what to present / showcase / teach at combined CEDAR & GEM meetings (June 22-27, 2025, Des Moines, IA)?
+* meetings this week to continue the release path for 3.3
 
 # 2025-02-10
 
