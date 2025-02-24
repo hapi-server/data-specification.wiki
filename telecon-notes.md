@@ -1,5 +1,10 @@
 https://github.com/hapi-server/tasks
 
+# 2025-02-24
+
+* creating a conda package
+* what to present / showcase / teach at combined CEDAR & GEM meetings (June 2025)?
+
 
 # 2025-02-10
 
