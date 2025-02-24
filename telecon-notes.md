@@ -3,9 +3,13 @@ https://github.com/hapi-server/tasks
 # 2025-03-03
 
 * SuperMAG update - status of HAPI server
+* confirm 3.3 ready for release
+* HAPI server for ephem and pointing data
+* proposal to NSF for HAPI data package ingester / standardizer for Zenodo or similar
 
 # 2025-02-24
 
+* we will meet Tue, 3:30pm Eastern for last ticket for 3.3 release: https://github.com/hapi-server/data-specification/issues/251
 * creating a conda package?
   * conda becoming the de-facto way of managing different Python projects with different dependencies - this is a topic of debate
   * conda allows binaries (which we don't need?)
@@ -19,7 +23,8 @@ https://github.com/hapi-server/tasks
   * GEM tutorials day (Bob):  1-2 hours of HAPI in Python notebooks, or similar (like what SPEDAS does routinely); focus is just "taste test" - not enough time for full tutorial
   * also focus on mini-GEM tutorial on day before Fall AGU 2025; ways to combine Gannon storm data from NASA and ESA missions, SuperMAG, etc
 * meetings this week to continue the release path for 3.3
-* proposal to NSF for HAPI data package ingester / standardizer for Zenodo or similar
+* question: what is the KNMI plotting library?  Ans: d3js (which does SVG - slower?); HighCharts; Plotly (NOAA / NESDIS?  spot plotting system)
+* for Sandy: send slides on HC access to Bobby
 
 # 2025-02-10
 
