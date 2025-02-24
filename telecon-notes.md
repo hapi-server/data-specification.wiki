@@ -8,9 +8,11 @@ https://github.com/hapi-server/tasks
   * pip and conda incompatibility is less now - Bob uses this as his primary mode of packages
   * conda package needs a maintainer (password for conda account, updates for new HAPI versions, unit tests)
   * PyOpenSci has PyPi to conda conversion process that is automated (Bernie uses this, but it has been fragile as the YAML requirements at conda change from underneath you)
-  * action item:  survey people to find out more about popularity of conda versus pip
-
+  * PyOpenSci's advice on going from in-PyPi to Conda forge: https://www.pyopensci.org/python-package-guide/tutorials/publish-conda-forge.html
+  * action item (Jon):  research / survey people to find out more about popularity of conda versus pip
 * what to present / showcase / teach at combined CEDAR & GEM meetings (June 22-27, 2025, Des Moines, IA)?
+  * GEM tutorials day (Bob):  1-2 hours of HAPI in Python notebooks, or similar (like what SPEDAS does routinely); focus is just "taste test" - not enough time for full tutorial
+  * also focus on mini-GEM tutorial on day before Fall AGU 2025; ways to combine Gannon storm data from NASA and ESA missions, SuperMAG, etc
 * meetings this week to continue the release path for 3.3
 * proposal to NSF for HAPI data package ingester / standardizer for Zenodo or similar
 
