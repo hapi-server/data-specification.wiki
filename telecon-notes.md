@@ -2,7 +2,14 @@ https://github.com/hapi-server/tasks
 
 # 2025-02-24
 
-* creating a conda package
+* creating a conda package?
+  * conda becoming the de-facto way of managing different Python projects with different dependencies - this is a topic of debate
+  * conda allows binaries (which we don't need?)
+  * pip and conda incompatibility is less now - Bob uses this as his primary mode of packages
+  * conda package needs a maintainer (password for conda account, updates for new HAPI versions, unit tests)
+  * PyOpenSci has PyPi to conda conversion process that is automated (Bernie uses this, but it has been fragile as the YAML requirements at conda change from underneath you)
+  * action item:  survey people to find out more about popularity of conda versus pip
+
 * what to present / showcase / teach at combined CEDAR & GEM meetings (June 22-27, 2025, Des Moines, IA)?
 * meetings this week to continue the release path for 3.3
 * proposal to NSF for HAPI data package ingester / standardizer for Zenodo or similar
