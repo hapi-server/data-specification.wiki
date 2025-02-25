@@ -2,6 +2,7 @@ https://github.com/hapi-server/tasks
 
 # 2025-03-03
 
+* Discuss Bob's Unit email
 * SuperMAG update - status of HAPI server
 * confirm 3.3 ready for release
 * HAPI server for ephem and pointing data
