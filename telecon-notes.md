@@ -2,10 +2,22 @@ https://github.com/hapi-server/tasks
 
 # 2025-03-03
 
+* Discussion about conda-forge package:
+  * there is one already! maintained by D. Stansby; it comes from a fully separate repo with it's own copy of the client
+  * hapi-client has an issue about this: https://github.com/hapi-server/client-python/issues/68
+* S. Poulson doing build for PyHC and hapi-client unit tests were failing; one was for time parser tests; some time strings which used to parse OK are now considered errors
 * Discuss Bob's Unit email
+  * the IHDEA units working group is now recommending that if you don't have a schema for units, then use VOUnits as the default schema
+  * several tickets created... 
 * SuperMAG update - status of HAPI server
+  * Jon to talk to M. Friel today
 * confirm 3.3 ready for release
+  * vote on license PR
+  * one more ticket
 * HAPI server for ephem and pointing data
+  * underlying SPICE-specific server (not a HAPI interface)
+  * HAPI server wraps underlying server and provides simple table view of pre-canned values (PSP position, planets, other S/C, etc, and also velocities?) and cadences and frames
+  * one thing to address is how a science user should know which ephemeris source is the best to use: metadata / provenance problem and the way different communities handle updates to this kind of auxiallary information
 * proposal to NSF for HAPI data package ingester / standardizer for Zenodo or similar
 
 # 2025-02-24
