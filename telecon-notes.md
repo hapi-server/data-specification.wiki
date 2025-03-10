@@ -1,5 +1,14 @@
 https://github.com/hapi-server/tasks
 
+# 2025-03-10
+
+* approve PR on addition of new units schema in list of allowed schemas
+* short discussion on units - where things stand
+* note: the CODATA meeting is this October in Australia - maybe send a HAPI person? (or see if IHDEA can send someone)
+* request from Jon: need a list of all the time series data that NSF cares about (for the NSF proposal)
+
+
+
 # 2025-03-03
 
 * Discussion about conda-forge package:
