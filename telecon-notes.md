@@ -3,10 +3,13 @@ https://github.com/hapi-server/tasks
 # 2025-03-10
 
 * approve PR on addition of new units schema in list of allowed schemas
+  * done - no more PRs
 * short discussion on units - where things stand
+  * IHDEA Units working group will recommend VOUnits for machine-readable unit strings in Heliophysics
+  * if you don't have a units schema already, start using VOUnits; SPASE and ISTP, for example could start using this
 * note: the CODATA meeting is this October in Australia - maybe send a HAPI person? (or see if IHDEA can send someone)
-* request from Jon: need a list of all the time series data that NSF cares about (for the NSF proposal)
-
+* request from Jon: need a list of all the time series data that **NSF** cares about (for the NSF proposal):
+  * most of what's in Madrigal, SuperMAG, AMPERE, MANGO, earthquakes (SEEDS file format; see https://ds.iris.edu/ds/ for some , stream flow, atmospheric info(?)
 
 
 # 2025-03-03
