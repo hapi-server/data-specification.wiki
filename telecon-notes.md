@@ -1,5 +1,9 @@
 https://github.com/hapi-server/tasks
 
+# 2025-03-17
+
+* Make plan for finishing linkages; white paper to help guide document decisions. [See our and ChatGPT's proposal](https://docs.google.com/document/d/1fnW8AJVWMfckfc5-59CYHBqaJg6knvTjbjzYzhPCw3E/edit?tab=t.0)
+
 # 2025-03-10
 
 * approve PR on addition of new units schema in list of allowed schemas
@@ -88,7 +92,7 @@ Other to-do items:
 
 Preparation: Study linkages
 
-* Finish linkages; white paper to help guide document decisions. Sandy to have ChatGPT summarize [association issues](https://github.com/hapi-server/data-specification/issues?q=label%3Aassociation+). **Done**: https://docs.google.com/document/d/1fnW8AJVWMfckfc5-59CYHBqaJg6knvTjbjzYzhPCw3E/edit?tab=t.0
+* Finish linkages; white paper to help guide document decisions. [See our and ChatGPT's proposal](https://docs.google.com/document/d/1fnW8AJVWMfckfc5-59CYHBqaJg6knvTjbjzYzhPCw3E/edit?tab=t.0)
 * Long-term plans and proposals
 * servers repo (indexing metadata); need schema for all.json and ways to keep the .txt. and .json in sync
 * need schema update for modified `info` response that now includes `altitude` and `location` and `geoLocation`; see issues 232 and mostly 165: https://github.com/hapi-server/data-specification/issues/165
