@@ -1,4 +1,7 @@
 https://github.com/hapi-server/tasks
+# 2025-04-08
+
+Discuss Masha's email and [linkages table](https://docs.google.com/spreadsheets/d/1-qx5W9dBAOWI72vJfOMZFGNrk2ZxtQCr/edit?gid=591064279#gid=591064279)
 
 # 2025-03-17
 
