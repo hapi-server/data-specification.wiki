@@ -1,7 +1,19 @@
 https://github.com/hapi-server/tasks
 # 2025-04-08
 
-Discuss Masha's email and [linkages table](https://docs.google.com/spreadsheets/d/1-qx5W9dBAOWI72vJfOMZFGNrk2ZxtQCr/edit?gid=591064279#gid=591064279)
+* Discuss Masha's email and [linkages table](https://docs.google.com/spreadsheets/d/1-qx5W9dBAOWI72vJfOMZFGNrk2ZxtQCr/edit?gid=591064279#gid=591064279)
+* have Masha talk to us next week about how to handle multiple copies of data at different service
+* CCMC also has a separate server for model output / prediction data - could this be HAPI? (or could the result of the more complex query be a HAPI server or datasets)
+* CCMC thinking about publishing simulation fly-throughs - this could definitely be HAPI!
+
+At APL:
+* PSP making a HAPI server for ephemeris data using SPICE
+
+Coordinate system discussion:
+* European system (AMDA) has ephemeris access too - again, there is duplication but not exact and little provenance
+
+Getting back to 3.3 release
+* highest priority (after discussion with Masha)
 
 # 2025-03-17
 
