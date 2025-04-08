@@ -1,4 +1,8 @@
 https://github.com/hapi-server/tasks
+# 2025-04-28
+
+Chiu and Alexsandre
+
 # 2025-04-15
 
 Discuss [unitsSchema issue](https://github.com/hapi-server/data-specification/issues/259)
