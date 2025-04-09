@@ -5,6 +5,8 @@ Chiu and Alexsandre
 
 # 2025-04-15
 
+Discuss https://github.com/uri-templates-time/uri-templates/wiki/Specification (and fact that it has been revised) and https://github.com/spase-group/spase-base-model/issues/39#issuecomment-2790657072
+
 Discuss [unitsSchema issue](https://github.com/hapi-server/data-specification/issues/259)
 
 # 2025-04-08
