@@ -22,6 +22,9 @@ Related to URI Templates:
  * the full ISTP Standard is now also in GitHub: https://github.com/IHDE-Alliance/ISTP_metadata/tree/draft_AK/v1.0.0/docs
 
 Discussion about templates for CDF content, and viability of JSON schema for the skeleton info / master JSON files.
+ * JSON still changing and used internally only so far
+ * PyScript now useful for running Python in browser: sSCWeb example: https://sscweb.gsfc.nasa.gov/WebServices/REST/pyscript/
+
 
 Discuss [unitsSchema issue](https://github.com/hapi-server/data-specification/issues/259)
 
