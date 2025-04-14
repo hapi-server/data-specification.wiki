@@ -10,6 +10,18 @@ So far, here are the concepts: have tried different names of physical parameters
 
 Discuss https://github.com/uri-templates-time/uri-templates/wiki/Specification (and fact that it has been revised) and https://github.com/spase-group/spase-base-model/issues/39#issuecomment-2790657072
 
+Notes about relationship of URI Templates to HAPi: include the URI template in the info response such as `x_URITemplate` with a link to how to use it?
+
+To make the URI templates a more officially supported and referenced standard:
+ * create new repo "specification" in current project and move wiki to a document that is the main document in the specification repo
+ * create release of version 1.0 and snap a PDF and put it in Zenodo - GitHub has a way to connect a release to a Zenodo entry (GitHub has instructions on where to click to pass it - tricky part is versions)
+ * put each implementation in it's own repo for that specific language
+
+Related to URI Templates:
+ * the file naming conventions from SPDF, which are online here: https://spdf.gsfc.nasa.gov/guidelines/filenaming_recommendations.html
+ * the full ISTP Standard is now also in GitHub: https://github.com/IHDE-Alliance/ISTP_metadata/tree/draft_AK/v1.0.0/docs
+
+
 Discuss [unitsSchema issue](https://github.com/hapi-server/data-specification/issues/259)
 
 # 2025-04-08
