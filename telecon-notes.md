@@ -3,7 +3,7 @@ https://github.com/hapi-server/tasks
 
 Chiu and Alexsandre
 
-# 2025-04-15
+# 2025-04-14
 
 CCMC - discussion with Sandro T. about ways to use HAPI for display of parameters in CCMC and especially comparing them to existing data at other sites (Bob has been in discussion with Masa about this and it relates to our linkages issue)
 So far, here are the concepts: have tried different names of physical parameters from different databases. Starting place is hapi-server.org; meeting set up for next Mon, 11am Eastern
@@ -21,6 +21,7 @@ Related to URI Templates:
  * the file naming conventions from SPDF, which are online here: https://spdf.gsfc.nasa.gov/guidelines/filenaming_recommendations.html
  * the full ISTP Standard is now also in GitHub: https://github.com/IHDE-Alliance/ISTP_metadata/tree/draft_AK/v1.0.0/docs
 
+Discussion about templates for CDF content, and viability of JSON schema for the skeleton info / master JSON files.
 
 Discuss [unitsSchema issue](https://github.com/hapi-server/data-specification/issues/259)
 
