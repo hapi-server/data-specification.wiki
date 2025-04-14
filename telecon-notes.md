@@ -27,6 +27,12 @@ Discussion about templates for CDF content, and viability of JSON schema for the
 
 
 Discuss [unitsSchema issue](https://github.com/hapi-server/data-specification/issues/259)
+ * could switch to having very generic name (just `udunits`) for the units spec and then require there to also be a URL in the `info` so that people have to go look it up (right now the URK is in the spec, which is harder to look up); we would require that this URL be to a description of some kind of API doc about how to read the units strings (although we can't really enforce that) since we really only want HAPI to list units specs that have a computer API
+ * One specific thing: for the SPASE list of coordinate frames: 
+   * could switch to `spase2` instead of `spase2.4.1`
+   * then reference this: https://spase-group.org/data/schema/spase-latest.xsd
+   * instead of the much more specific https://spase-group.org/data/schema/spase-2.4.1.xsd
+
 
 # 2025-04-08
 
