@@ -10,6 +10,10 @@ Chiu and Alexsandre
 * prep for discussion with Chiu - understanding what was missing from HAPI: search part?  looks like if they collapse into a more flat set of dataset names, we would be pretty compatible, it looks like
 * release of HAPI 3.3 - verifier and schemas are done; ready for PDF to Zenodo
 
+Action items:
+* Jon: make PDF of 3.3
+* Jon:  transition HAPI 3.0 Zenodo page to multi-version 
+
 # 2025-04-14
 
 CCMC - discussion with Sandro T. about ways to use HAPI for display of parameters in CCMC and especially comparing them to existing data at other sites (Bob has been in discussion with Masa about this and it relates to our linkages issue)
