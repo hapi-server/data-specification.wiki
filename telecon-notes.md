@@ -1,4 +1,9 @@
 https://github.com/hapi-server/tasks
+
+# 2025-05-05
+
+unitsSchemaName, unitsSchemaVersion, unitsSchemaURL
+
 # 2025-04-28
 
 Chiu and Alexsandre
