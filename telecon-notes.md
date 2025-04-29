@@ -16,8 +16,6 @@ Chiu and Sandro
 * issue with CCMC is partly about HAPI needed too many dates IDs; also CCMC model dat is episodic, so HAPI needs a good-time-interval mechanism for these kinds of datasets
 * we offered to look at their CAMEL API and meet and talk more with Rich and Chiu and Sando
 
-Chiu and Alexsandre
-
 # 2025-04-21
 
 * summary of conversation with Sandro - CCMC standing up HAPI Server for data / model comparison
