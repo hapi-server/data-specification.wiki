@@ -4,9 +4,26 @@ https://github.com/hapi-server/tasks
 
 Chiu, Richard, Sandro follow-up
 
+
+
+
 # 2025-05-05
 
-unitsSchemaName, unitsSchemaVersion, unitsSchemaURL
+Discussion:  several teams looking at HAPI are trying to use it for there entire web back end; need to separate this from HAPI which is retrieval only, and a separate mechanism is needed for search
+
+* `modificationDate` - needs updating when
+
+
+Based on units working group, we need these attributes:
+* unitsSchemaName
+* unitsSchemaVersion
+* unitsSchemaURL
+
+Right now, we only have `unitsSchema` - see issue https://github.com/hapi-server/data-specification/issues/259
+* a similar issue exists for `coordinateSystemSchema`
+
+
+
 
 # 2025-04-28
 
