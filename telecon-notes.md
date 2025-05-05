@@ -22,6 +22,13 @@ Based on units working group, we need these attributes:
 Right now, we only have `unitsSchema` - see issue https://github.com/hapi-server/data-specification/issues/259
 * a similar issue exists for `coordinateSystemSchema`
 
+Action items:
+* meet on Wed 3-5pm for HAPI 3.3
+* Jon: send email to New Zealand project and ask for a presentation in June
+* some references to the effort:
+  * https://tilde.geonet.org.nz
+  * `curl --header "Accept: text/csv" -o dart.csv https://tilde.geonet.org.nz/v4/data/dart/NZE/water-height/40/15s/nil/2021-03-05/2021-03-05`
+* all / Bob: look over slides about Tilde project to understand API
 
 
 
