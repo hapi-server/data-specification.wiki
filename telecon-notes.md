@@ -6,7 +6,7 @@ Chiu, Richard, Sandro follow-up
 
 # 2025-05-12
 
-10-minute PyHC presentation on June 2nd. Jon give update on spec?
+Finish uri-time-templates Zendo
 
 # 2025-05-05
 
