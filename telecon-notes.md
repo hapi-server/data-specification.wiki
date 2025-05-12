@@ -10,24 +10,32 @@ Chiu, Richard, Sandro follow-up
 
 # 2025-05-12
 
-* approved PR for clarification of vectorComponents size
 
-Finish uri-time-templates Zendo
+TODO: Finish uri-time-templates Zendo
+* Jeremy made some progress on this
+
+Meeting summary:
+* approved PR for clarification of vectorComponents size
+* discussed issue #65: https://github.com/hapi-server/data-specification/issues/65
+* migrating to more automated Zenodo releases:
+   * this is now pretty easy to set up right from GitHub
+   * in the repo, create an official release for each version, and then Zenodo can be told about those; if you have the GitHub-Zenodo connection set up, the act of making a new release will push it to Zenodo (presumably as a separate version all under the same DOI)
+   * this would be WAY easier than our current approach
+   * Question: it is possible to add older, already-released releases from GitHub into Zenodo?
+   * Answer: there's a script for it here https://github.com/zenodo/zenodo/issues/1463
+   * Some details: we need to create an official release in GitHub for every HAPI version (which we should have done anyway), and then push them one at a time to Zenodo, either as they are created as a previously non-existent release (for ones we don't have yet) or using the above script for existing releases
+   * some coordination is needed to get all this done in the right order
+   * if you get the order wrong, then some version gets improperly deprecated
+
+
+
+
+
+
 
 # 2025-05-05
 
 Discussion:  several teams looking at HAPI are trying to use it for there entire web back end; need to separate this from HAPI which is retrieval only, and a separate mechanism is needed for search
-
-* discussed issue #65: https://github.com/hapi-server/data-specification/issues/65
-* migrating to a more automated Zenodo:
-   * in the repo, create an official release for each version, and then Zenodo should pick up each release as a separate version all under the same DOI
-   * this would be easier than our current approach
-   * it is possible to add older, already-released releases from GitHub into Zenodo; there's a script for it here:
-   * https://github.com/zenodo/zenodo/issues/1463
-   * we need to create an official release in GitHub for every HAPI version, and then push them one at a time to Zenodo, either as they are created as a previously non-existent release (for ones we don't have yet) or using the above script for existing releases
-   * some coordination is needed to get all this done in the right order
-   * if you get the order wrong, then some version get improperly deprecated
-
 
 Based on units working group, we need these attributes:
 * unitsSchemaName
