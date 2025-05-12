@@ -1,10 +1,16 @@
 https://github.com/hapi-server/tasks
 
+# For future meetings:
+
+* Bob has a demo of some real-time data service capabilities for HAPI servers
+
 # 2025-05-19
 
 Chiu, Richard, Sandro follow-up
 
 # 2025-05-12
+
+* approved PR for clarification of vectorComponents size
 
 Finish uri-time-templates Zendo
 
@@ -12,7 +18,15 @@ Finish uri-time-templates Zendo
 
 Discussion:  several teams looking at HAPI are trying to use it for there entire web back end; need to separate this from HAPI which is retrieval only, and a separate mechanism is needed for search
 
-* `modificationDate` - needs updating when
+* discussed issue #65: https://github.com/hapi-server/data-specification/issues/65
+* migrating to a more automated Zenodo:
+   * in the repo, create an official release for each version, and then Zenodo should pick up each release as a separate version all under the same DOI
+   * this would be easier than our current approach
+   * it is possible to add older, already-released releases from GitHub into Zenodo; there's a script for it here:
+   * https://github.com/zenodo/zenodo/issues/1463
+   * we need to create an official release for every HAPI version, and then release them one at a time to Zenodo, either as they are created (for ones we don't have yet) or using the above script
+   * some coordination is needed to get all this done in the right order
+   * if you get the order wrong, then some version get improperly deprecated
 
 
 Based on units working group, we need these attributes:
