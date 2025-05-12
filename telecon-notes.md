@@ -24,7 +24,7 @@ Discussion:  several teams looking at HAPI are trying to use it for there entire
    * this would be easier than our current approach
    * it is possible to add older, already-released releases from GitHub into Zenodo; there's a script for it here:
    * https://github.com/zenodo/zenodo/issues/1463
-   * we need to create an official release for every HAPI version, and then release them one at a time to Zenodo, either as they are created (for ones we don't have yet) or using the above script
+   * we need to create an official release in GitHub for every HAPI version, and then push them one at a time to Zenodo, either as they are created as a previously non-existent release (for ones we don't have yet) or using the above script for existing releases
    * some coordination is needed to get all this done in the right order
    * if you get the order wrong, then some version get improperly deprecated
 
