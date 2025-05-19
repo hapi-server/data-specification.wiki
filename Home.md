@@ -1,9 +1,10 @@
 # HAPI data specification Wiki
 
-Discussion topics that are broader or longer lived than [issues](https://github.com/hapi-server/data-specification/issues).
+Discussion topics that are broader or longer-lived than [issues](https://github.com/hapi-server/data-specification/issues).
 
-[[Telecon Notes|telecon-notes]]
-* [[Telecon Notes 2017-2023|Telecon-Notes-‐-2017‐2023]]
+[[Telecon Notes Recent|telecon-notes]]
+
+[[Telecon Notes Archive: 2017-2023|Telecon-Notes-‐-2017‐2023]]
 
 [[New Release Procedures|new-release-procedures]]
 
