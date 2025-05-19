@@ -6,10 +6,11 @@ https://github.com/hapi-server/tasks
 
 # 2025-05-19
 
-Chiu, Richard, Sandro follow-up
+* Jeremy update on Zenodo
+* Sandy update on SuperMAG
+* Chiu, Richard, Sandro follow-up
 
 # 2025-05-12
-
 
 TODO: Finish uri-time-templates Zendo
 * Jeremy made some progress on this
@@ -26,11 +27,6 @@ Meeting summary:
    * Some details: we need to create an official release in GitHub for every HAPI version (which we should have done anyway), and then push them one at a time to Zenodo, either as they are created as a previously non-existent release (for ones we don't have yet) or using the above script for existing releases
    * some coordination is needed to get all this done in the right order
    * if you get the order wrong, then some version gets improperly deprecated
-
-
-
-
-
 
 
 # 2025-05-05
