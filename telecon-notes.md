@@ -6,7 +6,7 @@ https://github.com/hapi-server/tasks
 
 # 2025-06-02
 
-* SuperMAG
+* SuperMAG discussion: https://hapi-server.org/servers-dev/#server=SuperMAG
 * Updates to
   * https://hapi-server.org/
   * https://hapi-server.org/servers
