@@ -4,9 +4,18 @@ https://github.com/hapi-server/tasks
 
 * Bob has a demo of some real-time data service capabilities for HAPI servers
 
+# 2025-06-02
+
+* SuperMAG
+* Updates to
+  * https://hapi-server.org/
+  * https://hapi-server.org/servers
+  * https://github.com/hapi-server/server-metadata
+* Recent meetings with CCMC
+* Jeremy and Jon update on Zenodo (see "migrating" note in 2025-05-12 notes for HAPI)
+
 # 2025-05-19
 
-* Jeremy update on Zenodo
 * Sandy update on SuperMAG
 * Chiu, Richard, Sandro follow-up
 
