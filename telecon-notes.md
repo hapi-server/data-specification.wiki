@@ -13,6 +13,8 @@ https://github.com/hapi-server/tasks
   * https://github.com/hapi-server/server-metadata
 * Recent meetings with CCMC
 * Jeremy and Jon update on Zenodo (see "migrating" note in 2025-05-12 notes for HAPI)
+* 
+* Need to spend a few hours planning next steps. Several urgent issues: [associations](https://docs.google.com/document/d/1MUsriCfQXVHkM9DkCSK8-YeTd9gRhL8nwMiYFfOVhz0/edit?tab=t.0) for one, due to CCMC discussions.
 
 # 2025-05-19
 
