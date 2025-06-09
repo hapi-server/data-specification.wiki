@@ -1,8 +1,25 @@
 https://github.com/hapi-server/tasks
 
+
 # For future meetings:
 
 * Bob has a demo of some real-time data service capabilities for HAPI servers
+
+
+# 2025-06-09
+
+Discussion on getting HAPI releases into Zenodo
+* Jim L. of PySPEDAS has an approach; BUT - can't get DOI into materials that get uploaded!
+* see PyHC meeting link: https://drive.google.com/drive/folders/15TokCCAi4XQcYhKxvoYqx7aAhjyrnR_9
+* also see YouTube channel for PyHC for his talk:  
+* Jeff G at APL has a script that can automate the Gitlab to Zenodo connection
+
+For getting HAPI releases into , we probably only need something simple:
+* go back and create past releases based on repo state at proper time for that release
+* for each release, follow instructions here: https://github.com/zenodo/zenodo/issues/1463  (this describes a simple call to curl to invoke a web service that makes the connection)
+
+
+
 
 # 2025-06-02
 
