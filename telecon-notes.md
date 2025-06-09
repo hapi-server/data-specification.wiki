@@ -18,8 +18,16 @@ For getting HAPI releases into , we probably only need something simple:
 * go back and create past releases based on repo state at proper time for that release
 * for each release, follow instructions here: https://github.com/zenodo/zenodo/issues/1463  (this describes a simple call to curl to invoke a web service that makes the connection)
 
+InterMAGNET and WDC:
+* both using `vectorComponents` (in the parameter metadata) but neither has the required `coordinateSystemName` to go along with that so it's not clear what frame the vectors are in
 
+SuperMAG:
+* Bob described several issues with the server and the data; Sandy to examine those
 
+TODO:
+* Jon: reach out to Jeremy for possible info or video on using Autoplot for PDS data on particles and fields
+* Jon: submit single slide for CEDAR (one-slide info about HAPI to be shown on continuous slide show during breaks, etc)
+* Jon: look at Github to Zenodo links on this Friday
 
 # 2025-06-02
 
