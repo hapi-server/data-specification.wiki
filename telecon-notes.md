@@ -5,6 +5,14 @@ https://github.com/hapi-server/tasks
 
 * Bob has a demo of some real-time data service capabilities for HAPI servers
 
+# 2025-06-30
+
+Updates:
+* CDAWeb server: Jeremy to move some processing toe GSFC server; metadata stays on his server for now but eventually will also move to GSFC side
+* CEDAR report: Interest in HAPI from NCAR people who develop models (see this session for names: https://cedarscience.org/workshop/2025-workshop-waccm-x-tutorial; key contact is Hanli Liu); Calgary people also still interested in(Darren C. and Emma S.)
+* SuperMAG status: 5 of 6 changes implemented; move to vector components is next (requires code changes, so more care is needed; much discussion about how 1) dataset names for different baselines (versus datasets with extra cols for diff. coords or baselines) - decision: use 3 simple baseline named datasets; 2) how to get right descriptive info - decision: within the `info` response: a) inside `datasetCitation` should be a link to rules of the road; b) inside the `description` is the paper reference (Gjerloev, 2012)
+
+
 
 # 2025-06-09
 
