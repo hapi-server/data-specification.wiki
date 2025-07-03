@@ -5,6 +5,10 @@ https://github.com/hapi-server/tasks
 
 * Bob has a demo of some real-time data service capabilities for HAPI servers
 
+# 2025-07-07
+
+We need another in-person working session to catch up.
+
 # 2025-06-30
 
 Updates:
