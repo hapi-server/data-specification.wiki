@@ -5,6 +5,35 @@ https://github.com/hapi-server/tasks
 
 * Bob has a demo of some real-time data service capabilities for HAPI servers
 
+# 2025-07-14
+
+*  Ideas for DASH talks: (deadline is August 10?)
+  * review step for server metadata
+  * DASH / IHDEA:  for HAPI: ideas about standards and collaborations, lessons learned, user-perspective issues (things we wished were better to make standards work better)
+  * longer-term potential paper topic: design of community data analysis systems / libraries / collectively developed code bases with a data model so that the plotting is truly separate from the data reading; separate any data reading from other things; community tools to consider: SunPy, SPEDAS, PySPEDAS, PySat, Speasy, SpacePy (has data model!), QDataSet inside Autoplot, MIDL uses Autoplot graphics, in Python: XArray as data model option; our approach would involve schemas on top of a generic read capability
+* Specific DASH presentations
+  * Jeremy: Autoplot poster; usefulness of data models
+  * Jon: General State of HAPI - recent features, recent servers
+  * Bob: big picture aspects; lessons learned; user-perspectives about HAPI servers and the spec
+  * Bob at IHDEA (coord sys, units)
+  * All?   Steps to making HAPI (and Units, and Coord Sys?) an official standard
+* AGU Abstracts (July 30) - need to see what sessions there are first
+
+Status items:
+* CDAWeb server - meeting Tuesday; need sysadmin support; config. generalizations done and need doc; installation instructions needed (for new sys admins - they are asking for this!); prob. not a virtual host; config describes data storage, etc
+* SuperMAG HAPI - no changes; still not validating (units are array; plotting doesn't work - plot tools assume clean schema; fills still need updating to series of 9's; dataset names are OK; description of names needs to clarify HAPI dataset names relative to SuperMAG names; incorrect vector component "A" instead of "Z")
+* HAPI Release - still need get PDFs in Zenodo, including 3.3; will just be putting in past PDFs in by hand; we are not linking the GitHub repo at this time; timestamps will not be right since we are uploading them all now, i.e., after the fact); need document describing the process
+
+* Association meeting - next Monday's HAPI meeting will be 2 hours and devoted to adding associations; will have another follow-up later in the week;
+  * All: associations google doc: https://docs.google.com/document/d/1MUsriCfQXVHkM9DkCSK8-YeTd9gRhL8nwMiYFfOVhz0/edit?tab=t.0
+  * All: Also see related Issue (top level one with links)
+  * Use case prep:
+  * Bob: related ground mag data from different sites
+  * Jon: KNMI examples for cadence 
+  * Jeremy: file listings
+
+
+
 # 2025-07-07
 
 We need another in-person working session to catch up.
