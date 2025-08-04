@@ -5,6 +5,13 @@ https://github.com/hapi-server/tasks
 
 * Bob has a demo of some real-time data service capabilities for HAPI servers
 
+# 2025-08-04
+
+Next steps for promulgation:
+* Bob looking to create a HAPI-hour on Fridays for previous PyHC students and others to give demos on real-life problems: finding data, comparing sites;
+* Jeremy: re-look at search? ability to find data using the conceptual elements HAPI metadata; "Show me all HAPI data related to plasma density from Cassini"; Bob - start with the SPASE-based search to find datasets, and then go from there, and this is clunky; the field is still in the state of needing an expert to guide you in getting started in terms of where to find the best data for a specific problem; consolidated search through all of HAPI `info/`
+
+
 # 2025-07-28
 
 
