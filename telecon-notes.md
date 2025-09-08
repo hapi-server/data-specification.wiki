@@ -35,8 +35,8 @@ Next steps for promulgation:
   * DASH / IHDEA:  for HAPI: ideas about standards and collaborations, lessons learned, user-perspective issues (things we wished were better to make standards work better)
   * longer-term potential paper topic: design of community data analysis systems / libraries / collectively developed code bases with a data model so that the plotting is truly separate from the data reading; separate any data reading from other things; community tools to consider: SunPy, SPEDAS, PySPEDAS, PySat, Speasy, SpacePy (has data model!), QDataSet inside Autoplot, MIDL uses Autoplot graphics, in Python: XArray as data model option; our approach would involve schemas on top of a generic read capability
 * Specific DASH presentations
-  * Jeremy: Autoplot poster; usefulness of data models
-  * Jon: General State of HAPI - recent features, recent servers
+  * Jeremy: Autoplot poster; usefulness of data models and APIs for layered, durable, re-usable analysis systems
+  * Jon: General State of HAPI - recent features, recent servers; emphasize stds and data models and API too
   * Bob: big picture aspects; lessons learned; user-perspectives about HAPI servers and the spec
   * Bob at IHDEA (coord sys, units)
   * All?   Steps to making HAPI (and Units, and Coord Sys?) an official standard
