@@ -5,6 +5,18 @@ https://github.com/hapi-server/tasks
 
 * Bob has a demo of some real-time data service capabilities for HAPI servers
 
+# 2025-09-08
+
+* CDAWeb server - now at and slightly above Nand's server in capability and performance
+* SuperMAG - Bob's issues resolved; ready for DASH demo
+  * good splash page:
+  * https://hapi-server.org/plot/viviz/ab64#catalog=https://supermag.jhuapl.edu/hapi/indices_all&id=SME&mode=thumb
+* ideas for involving sustaining HAPI and new people in HAPI development (put into tasks):
+  * find more early career people - find tickets of interest
+  * Mark N. at SWPC and his group
+  * Eelco's group - would they be interested?  (talk to him at DASH? or European Space Weather Week, or US Space Weather Workshop)
+
+
 # 2025-08-04
 
 Next steps for promulgation:
