@@ -3,7 +3,9 @@ https://github.com/hapi-server/tasks
 
 # For future meetings:
 
-* Bob has a demo of some real-time data service capabilities for HAPI servers
+# 2025-09-15
+
+* Missing Zenodo buttons on md files.
 
 # 2025-09-08
 
