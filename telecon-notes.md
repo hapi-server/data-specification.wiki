@@ -7,6 +7,24 @@ https://github.com/hapi-server/tasks
 
 * Missing Zenodo buttons on md files.
 
+Jon's DASH talk:
+* announce DCAWeb
+* new updates in clients
+*success stories: SuperMAG, inter comparison across magnetometers
+* Madrigal - a few slides from proposal (HAPI + SPASE)
+
+* Future needs:  common variable names for similar things!
+* final goal - semantic integration of data at the science level:  same data structure for all mag data, and particle data, and ephemeris data, and plasma wave data, and plasma parameters, and possibly model output
+
+
+Bob's IHDEA talk - things encountered during HAPI spec development
+* units issue (for CDAWeb server - ISTP does not have units spec, neither does SPASE)
+* next layer to be made: is semantic or similar layer on top of HAPI
+* benefit is having the applications be developed in parallel with the spec that they are using, such as these:  Autoplot, SPEDAS, Python client, KNMI timeline viewer
+* the three "C"s of search:  comprehensive, correctness, clarity
+
+
+
 # 2025-09-08
 
 * CDAWeb server - now at and slightly above Nand's server in capability and performance
