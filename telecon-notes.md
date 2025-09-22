@@ -3,6 +3,12 @@ https://github.com/hapi-server/tasks
 
 # For future meetings:
 
+# 2025-09-22
+
+* Work on https://github.com/hapi-server/data-specification/issues/269
+* Work on https://github.com/hapi-server/data-specification/issues/268
+* Discuss https://github.com/hapi-server/data-specification/issues/226
+
 # 2025-09-15
 
 * Missing Zenodo buttons on md files.
