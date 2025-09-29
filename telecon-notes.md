@@ -1,12 +1,15 @@
 https://github.com/hapi-server/tasks
 
+# 2025-10-06
+* Discuss https://github.com/hapi-server/data-specification/issues/262
 
-# For future meetings:
+# 2025-09-29
+* Continue discussion of https://github.com/hapi-server/data-specification/issues/226
 
 # 2025-09-22
 
-* Work on https://github.com/hapi-server/data-specification/issues/269
-* Work on https://github.com/hapi-server/data-specification/issues/268
+* Work on https://github.com/hapi-server/data-specification/issues/269 (done)
+* Work on https://github.com/hapi-server/data-specification/issues/268 (done)
 * Discuss https://github.com/hapi-server/data-specification/issues/226
 
 # 2025-09-15
