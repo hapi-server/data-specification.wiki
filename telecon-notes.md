@@ -2,6 +2,7 @@ https://github.com/hapi-server/tasks
 
 # 2025-10-27
 
+* Follow-up with Bill Engleke
 * Invite India Jackson (Helio-Lite and many new projects; asked about where to get started during Jon's presentation)
 * Discuss one-week meeting
 * Upload presentations
