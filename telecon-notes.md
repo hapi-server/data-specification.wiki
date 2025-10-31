@@ -2,7 +2,7 @@ https://github.com/hapi-server/tasks
 
 # 2025-11-03
 
-* Merge for 3.3.1 https://github.com/hapi-server/data-specification/issues/276. Jon needs to update Zenodo.
+* Merge for 3.3.1 https://github.com/hapi-server/data-specification/issues/276. Jon needs to update Zenodo. Need new DOI before Bob can create PDF.
 
 # 2025-10-27
 
