@@ -1,5 +1,9 @@
 https://github.com/hapi-server/tasks
 
+# 2025-11-03
+
+* Merge for 3.3.1 https://github.com/hapi-server/data-specification/issues/276. Jon needs to update Zenodo.
+
 # 2025-10-27
 
 * Follow-up with Bill Engleke
