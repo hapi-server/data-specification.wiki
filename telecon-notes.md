@@ -1,5 +1,27 @@
 https://github.com/hapi-server/tasks
 
+# 2025-11-12
+
+Discussion about future efforts:
+* work with Madrigal team to make sure what they do is truly generic
+* caching effort - Jeremy will look at Autoplot integration some in the next few months
+* need to generate coordinated set of proposals for next year's HAPI efforts; focus on verifier (re-write in Python)
+
+Status:
+* CDAWeb server; update sent to tech person, who does the install; latest install of new Java version (at custom URL) is now dead - need gov to re-open...; good swath of virtual variables implemented within the Java (helps with reliability - doesn't depend on other server); some parameters in certain CDFs are derived (computed conditionally from other variables; examples: MMS and THEMIS have conditional variables / filters based on quality indicator) and the Java server now implements many of these
+* ESA server - original Cluster HAPI server now has new version, with new API (for how times are represented internally - now all as ISO8601 strings); not deployed yet;  SOAR server is also updated but not deployed - looking like early next year
+* Next week: PyHC meeting; Jon to present HAPI on Tuesday at ??
+* SuperMAG server - needs some attention; does not verify yet ("desc" instead of "description"); need dedicated person to pick this up very soon
+* PDS Server - starting to go through verifier and clear out issues
+
+
+About Madrigal: they have SuperDARN data (Jeremy got request for it at Iowa), and most SuperDARN data is accessible at the main Madrigal site: https://cedar.openmadrigal.org
+
+Actions:
+* Jon to contact Dan Welling and David Hartley about getting some Heliophysics software  / data system tutorials on the GEM schedule (and also think about for CEDAR and SHINE)
+* Jon to contact other potential tutorial providers (look over PyHC list of tutorials: SunPy, SWMF, CGS / MAGE, CCMC, 
+
+
 # 2025-11-03
 
 * Merge for 3.3.1 https://github.com/hapi-server/data-specification/issues/276. Jon needs to update Zenodo. Need new DOI before Bob can create PDF.
