@@ -2,6 +2,7 @@ https://github.com/hapi-server/tasks
 
 # 2025-11-17
 
+* Autoplot VAP
 * Plan for critical SuperMAG issues
 * Discuss India's email
 
