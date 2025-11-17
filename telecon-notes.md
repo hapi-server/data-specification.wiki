@@ -1,5 +1,10 @@
 https://github.com/hapi-server/tasks
 
+# 2025-11-17
+
+* Plan for critical SuperMAG issues
+* Discuss India's email
+
 # 2025-11-12
 
 Discussion about future efforts:
