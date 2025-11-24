@@ -1,5 +1,10 @@
 https://github.com/hapi-server/tasks
 
+# 2025-12-08
+
+* talk with I. Jackson from GSU about collaboration opportunities on Heliophysics data and computing infrastructure  (first 30 minutes) 
+
+
 # 2025-11-17
 
 * Autoplot VAP
