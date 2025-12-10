@@ -2,7 +2,9 @@ https://github.com/hapi-server/tasks
 
 # 2025-12-15
 
-Look into having Zoom meeting transcripts and summaries
+* Look into having Zoom meeting transcripts and summaries
+
+* Ask Andriy about what SPASE 3.0 will involve in terms of provenance
 
 # 2025-12-08
 
