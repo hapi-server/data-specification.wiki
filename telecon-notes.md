@@ -1,5 +1,9 @@
 https://github.com/hapi-server/tasks
 
+# 2025-12-15
+
+Look into having Zoom meeting transcripts and summaries
+
 # 2025-12-08
 
 * talk with I. Jackson from GSU about collaboration opportunities on Heliophysics data and computing infrastructure  (first 30 minutes) 
