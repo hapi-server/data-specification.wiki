@@ -3,7 +3,7 @@ https://github.com/hapi-server/tasks
 # 2026-01-05
 
 * CSA server - `catalog/` and `about/` not working
-* ESA's SWE has adopted HAPI; Bob requesting a meeting to ask them about it
+* ESA's SWE has adopted HAPI and it is evidently their main data API; Bob requesting a meeting to ask them about it; it still requires authentication, which makes it hard to integrate with there rest of the HAPI universe, which has no authentication 
 * Katherine at Madrigal and their experimental HAPI server; conversation about metadata; they have code for getting metadata, but it is slow (1 day for getting MD from 18 ground magnetometers); she seems OK with using our server that can leverage her plug-in (either a function or command-line program)
 * Bob talked to Bill E. at HamSCI - implementing a HAPI server, but JSON format was not quite right; he could also use a generic server; Bob suggests looking how to couple the two frameworks (Django, which Bill is using, plus our generic Python server)
 * Eric is a day or so away from fixing the SuperMAG server, then will start on the generic server
