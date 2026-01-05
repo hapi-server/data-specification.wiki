@@ -1,5 +1,12 @@
 https://github.com/hapi-server/tasks
 
+# 2026-01-05
+
+* CSA server - `catalog/` and `about/` not working
+* ESA's SWE has adopted HAPI; Bob requesting a meeting to ask them about it
+* Catherine at Madrigal and their experimental HAPI server
+
+
 # 2025-12-15
 
 * Look into having Zoom meeting transcripts and summaries
