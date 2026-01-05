@@ -4,6 +4,8 @@ Discussion topics that are broader or longer-lived than [issues](https://github.
 
 [[Telecon Notes Recent|telecon-notes]]
 
+[[AI Meeting Summaries|ai-telecon-summaries]]
+
 [[Telecon Notes Archive: 2017-2023|Telecon-Notes-‐-2017‐2023]]
 
 [[Server config conventions|HAPI-server-conventions]]
