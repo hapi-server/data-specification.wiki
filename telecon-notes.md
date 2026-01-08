@@ -1,5 +1,9 @@
 https://github.com/hapi-server/tasks
 
+# 2026-01-13
+
+* Follow-up with Masha on relations/linkages discussions. Ask her about CCMC workshop in June and our participation.
+
 # 2026-01-05
 
 * CSA server - `catalog/` and `about/` not working
