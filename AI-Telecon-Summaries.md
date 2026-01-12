@@ -1,8 +1,65 @@
+# 2026-01-12
+
+Meeting Summary for HAPI weekly tag-up 2026
+
+Jan 12, 2026 Noon Eastern US Time
+
+## Quick recap
+The team discussed provenance and dictionary terms, including various data standards and their potential implications for consistency across Heliophysics. They identified issues with the SuperMag server API, including incorrect results and lack of documentation, and discussed potential solutions and improvements to the SuperMAG Python client. The team also addressed how to advertise new HAPI servers via the `abouts.json` file (in the servers repo), discussed processes for adding new servers.
+
+## Next steps
+* Eric to send another message to Matt about the SuperMag server issue and proceed with creating a patch if no response is received
+* Bob to follow up with Eelco regarding the CCM workshop and linkage discussions
+* Bob to have student work on converting HAPI data to Pandas DataFrames and adding time variable renaming options to the Python client
+* Jon to send calendar invite for Thursday 9am meeting to discuss server list organization
+* Jon to set up meeting with Eelco for week of 26th
+* Bob to ensure proper citation information is included in HAPI server responses regarding data source origins
+* Jeremy to make next Autoplot release use `abouts.json`
+* Bob may add an `x_` field to `abouts.json` to account for testing-only servers
+* Jon to send meeting description to HAPI cev list regarding Thursday's extended discussion session
+
+## Summary
+
+Provenance and Dictionary Term Analysis
+
+The team discussed provenance and dictionary terms, including DC terms, IVOA, PROV, and data site. They noted some overlap between IVOA terms and identified that [isDerivedFrom](https://www.ivoa.net/rdf/voresource/relationship_type/2016-08-17/relationship_type.html#IsDerivedFrom) was an independent concept not linked to a DataCite entity so it might not be connected to other dictionary systems. Jon planned to send a meeting request to Andriy referencing these terms and their potential implications for consistency across Heliophysics.
+
+SuperMag API Documentation Challenges
+
+The team discussed issues with the SuperMAG server API, where Eric identified that the server returns incorrect results that don't match the request parameters. Bob noted that the API lacks documentation and proper parameter checks, while Jon emphasized the value of the HAPI team's rigorous testing approach. Also discussed: the need for better documentation and potential fixes, with Eric revealing he uploaded the SuperMag API to PiPy last summer. They considered creating a GitHub repository for the SuperMAG Python client, though concerns were raised about repository management and keeping it synchronized with the official source.
+
+SuperMag Server Test Bug Fix
+
+The team discussed a bug in the SuperMag server that causes test failures. Eric and Jon considered patching the client code to work around the issue, but Bob advocated for a hotfix to make the tests pass. They agreed that Eric should implement a patch that makes the happy data more useful, while also adding checks to detect when the server is fixed. Eric will follow up with Matt about a previous message and begin working on the patch.
+
+Enhancing Model Data Accessibility
+
+Bob discussed following up on linkage discussions and the CCM workshop, where they plan to attend and ask questions to encourage the use of more standards. Jon suggested presenting a method for making model data more accessible for comparisons, referencing Darren's previous work at the CCMC. Eric mentioned previous interest in using HAPI for model data comparisons but noted a lack of resources to implement it for the GAMERA model. Bob shared an experience with a student using HAPI to address data discrepancies in a paper, highlighting documentation issues and the importance of anticipating user needs in data accessibility.
+
+HAPI Python Client Enhancements
+
+Bob discussed improvements to the Python client for HAPI, including making it easier to convert client output to data frames and handling time variables. He plans to have a contributor work on these features for the latest version. The group also discussed the need to clearly attribute data sources in citations, particularly for datasets obtained through HAPI. Jeremy raised concerns about contacting data providers for client-related issues, and Bob agreed to clarify this in the documentation. Jon mentioned the upcoming PyHC summer school May 18-22, and Bob plans to incorporate the new client features so they can be part of the PyHC HAPI tutorial.
+
+AI Caching and GitHub Updates
+
+The team discussed Eelco's positive response to AI summary features and his caching implementation, which was demonstrated to be impressive with a visible cache population. They agreed to schedule a follow-up meeting with Eelco, potentially at a different time due to time zone differences, to discuss his caching approach and AI assistance for code reusability. Bob and Jeremy noted that the GitHub server list fetching functionality was nearly complete, with only a few test servers remaining to be organized into a more structured system.
+
+How to Organize Server Listings and Manage New Servers and Test Servers
+
+The team discussed how to handle server listings in `abouts.json` and how to organize the list of different types of servers, leaning towards separate files for production and development servers to avoid confusion (we would not want people expecting performance from dev servers - this ruins the HAPI brand). They agreed that new servers should be added through new server owners submitting a new Issue (rather than a pull request), with production servers requiring vetting before acceptance. The team also discussed adding a "server type" attribute to `abouts.json` entries to clearly indicate whether servers are production-ready or in development.
+
+The team discussed adding a server description tag to each server entry in `abouts.json`, and there was debate on this versus separate files (for prod and dev servers), since there still is value in having all servers in one list.  Test servers (which are production level, but don't really have science data - just content to use when trying / validating a new client) are good to have around. 
+
+They agreed to hold a follow-up meeting on Thursday at 9 AM to further discuss server organization and prepare for an upcoming discussion with Katherine. The team also noted that Eelco would be invited to a separate meeting on the 26th, as APL will be closed on the 19th.
+
+
+
+
 # 2026-01-05
 
 Meeting Summary for HAPI weekly tag-up 2026
 
-_Jan 05, 2026 11:58 AM Eastern Time (US and Canada) ID: 161 778 5560_
+Jan 05, 2026 11:58 AM Eastern Time (US and Canada)
 
 ## Quick recap
 
