@@ -5,8 +5,17 @@ https://github.com/hapi-server/tasks
 * SuperMAG update from Eric: the error in the HAPI server was traced back to an inconsistency in the SuperMAG native API itself; also the native API is not documented and does not have error responses for bad input requests (asking for an unknown parameter does not result in an error); error in metadata (local time is not time but is expressed in terms of degrees); bottom line: we need to fix some things upstream; question: does Eric work around, or can we get support on SuperMAG side; there is a a PyPi package, but not really source code for the Python client (this needs to be open-sourced!!); maybe Eric can get deputized to 1) open source the SuperMAG client 2) see if the project can start using that repo for their own code; 3) get a fix in there for the client!
 * for now, Eric can add a hot fix on our side;
 
-* Follow-up with Masha on relations/linkages discussions. Ask her about CCMC workshop in June and our participation.
+* Follow-up with Masha on relations/linkages discussions. Ask her about CCMC workshop in June and our participation
+  * mostly go to listen and see what modelers need
+  * could also present about HAPI as a way to get to lots of data since that facilitates data-model comparisons
 
+* Bob's student experience: easy to use HAPI, but had trouble finding the best source (temp cadence - could only find one hour; could not verify Kp values and student was confused about AE and AL indices - SuperMAG versus traditional); need better ways to help people find stuff!
+  * action item:  make more clear about citations so that people don't cite HAPI but rather the ultimate data provider
+
+* Upcoming meetings:
+  * Thu, Jan 15, 9am (Eastern US) to 4:30pm extended HAPI work session; hope to include Eelco if we can
+  * next Mon (Jan 19) - no HAPI telecon for US federal Holiday
+  * Mon, Jan 26 - meet with Eelco if possible (might be too late in day though..)
 
 # 2026-01-05
 
@@ -16,7 +25,8 @@ https://github.com/hapi-server/tasks
 * Bob talked to Bill E. at HamSCI - implementing a HAPI server, but JSON format was not quite right; he could also use a generic server; Bob suggests looking how to couple the two frameworks (Django, which Bill is using, plus our generic Python server)
 * Eric is a day or so away from fixing the SuperMAG server, then will start on the generic server
 * Action items:
-  * Jon to contact Andiry for a meeting to line up ontology vocabulary
+  * Jon to contact Andriy for a meeting to line up ontology vocabulary (IVOA items for isDerivedFrom seem isolated from DataCite - what is SPASE doing? See this issue: https://www.ivoa.net/rdf/voresource/relationship_type/2016-08-17/relationship_type.html#IsDerivedFrom )
+
 
 
 
