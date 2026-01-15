@@ -1,5 +1,9 @@
 https://github.com/hapi-server/tasks
 
+# 2026-01-15
+
+Jon will follow up with Eelco about travel after GEM plans are complete.
+
 # 2026-01-12
 
 * SuperMAG update from Eric: the error in the HAPI server was traced back to an inconsistency in the SuperMAG native API itself; also the native API is not documented and does not have error responses for bad input requests (asking for an unknown parameter does not result in an error); error in metadata (local time is not time but is expressed in terms of degrees); bottom line: we need to fix some things upstream; question: does Eric work around, or can we get support on SuperMAG side; there is a a PyPi package, but not really source code for the Python client (this needs to be open-sourced!!); maybe Eric can get deputized to 1) open source the SuperMAG client 2) see if the project can start using that repo for their own code; 3) get a fix in there for the client!
