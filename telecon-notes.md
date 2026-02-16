@@ -8,7 +8,7 @@ https://github.com/hapi-server/tasks
   * How do we develop a SunPy-like community in the long run?
   * White paper for NSF on what it takes to HAPIfy a data provider and why they should support proposals to do this.
 
-
+https://github.com/hapi-server/data-specification/issues/269
 
 # 2026-01-15
 
