@@ -10,6 +10,12 @@ https://github.com/hapi-server/tasks
 
 https://github.com/hapi-server/data-specification/issues/269
 
+# 2026-02-23
+
+* Eelco's email
+* Jon - post AI summaries on this page?
+* Updates to https://github.com/hapi-server/servers
+
 # 2026-01-15
 
 Jon will follow up with Eelco about travel after GEM plans are complete.
