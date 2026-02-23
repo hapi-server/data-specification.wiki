@@ -10,6 +10,11 @@ https://github.com/hapi-server/tasks
 
 https://github.com/hapi-server/data-specification/issues/269
 
+# 2026-03-02
+
+* Come up with priority list for 3.4. Decide on release data.
+* Review file listing issues.
+
 # 2026-02-23
 
 * Reach out to servers and ask them for citation information. Ask if they will update metadata.
