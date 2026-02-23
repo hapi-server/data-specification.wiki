@@ -12,9 +12,15 @@ https://github.com/hapi-server/data-specification/issues/269
 
 # 2026-02-23
 
+* Reach out to servers and ask them for citation information. Ask if they will update metadata.
 * Eelco's email
 * Jon - post AI summaries on this page?
 * Updates to https://github.com/hapi-server/servers
+
+<details>
+<summary>Hello</summary>
+abc
+</details>
 
 # 2026-01-15
 
