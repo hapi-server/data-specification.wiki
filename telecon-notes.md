@@ -8,11 +8,15 @@ https://github.com/hapi-server/tasks
   * How do we develop a SunPy-like community in the long run?
   * White paper for NSF on what it takes to HAPIfy a data provider and why they should support proposals to do this.
 
-https://github.com/hapi-server/data-specification/issues/269
-
 # 2026-03-02
 
-* Come up with priority list for 3.4. Decide on release data.
+* Eric - SuperMAG update?
+* Bob - Update on Eelco's email
+* Bob - Update on WDC emails (Adam)
+* Jon - https://github.com/hapi-server/data-specification/issues/280
+* Jon - post AI summaries on this page?
+* Plan for doc mods for https://github.com/hapi-server/data-specification/issues/269
+* Come up with a priority list for 3.4. Decide on the release data.
 * Review file listing issues.
 
 # 2026-02-23
