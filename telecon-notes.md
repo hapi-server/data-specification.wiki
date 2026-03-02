@@ -19,6 +19,10 @@ https://github.com/hapi-server/tasks
 * Jon - https://github.com/hapi-server/data-specification/issues/280
 * Jon - post AI summaries on this page?
 * Come up with a priority list for 3.4. Decide on the release data.
+  * Ground magnetometer schema
+  * File listing schema
+  * Other smaller issues
+  * Not linkages
 * Review file listing issues.
 
 # 2026-02-23
