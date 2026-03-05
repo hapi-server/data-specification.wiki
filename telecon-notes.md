@@ -10,6 +10,7 @@ https://github.com/hapi-server/tasks
 
 # 2026-03-09
 * Bob - Discuss https://github.com/hapi-server/data-specification/pull/281
+* Continue discussion of [dataset schema](https://github.com/hapi-server/data-specification/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22dataset%20schema%22) issues.
 
 # 2026-03-02
 
