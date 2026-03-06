@@ -55,3 +55,6 @@
 
   }
 ```
+
+See also:
+* https://github.com/hapi-server/data-specification/issues/273
