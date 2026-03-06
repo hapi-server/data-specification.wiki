@@ -1,8 +1,8 @@
-# Base class
+# String listing class
 * time isotime
 * string
 
-# File listing ( extension of Base )
+# File listing ( extension of String listing )
 * time - start of time coverage (isotime, required)
 * filename (string, required, stringType used for base URI)
 * modificationTime (isotime, required)
@@ -12,7 +12,7 @@
 * accessTime (isotime)
 * stopTime - (isotime) stop of time coverage
 
-# Event List ( extension of Base )
+# Event List ( extension of String listing )
 * time - of time coverage (required,time)
 * stopTime - of time coverage (time)
 * label (required)
