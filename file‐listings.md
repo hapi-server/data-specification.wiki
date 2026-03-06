@@ -3,13 +3,14 @@
 * string
 
 # File listing ( extension of Base )
-* time - start of time coverage (required)
-* filename (required)
-* modificationTime (required)
-* fileSize (required, note units must be "byte", "kilobyte", "megabyte")
-* md5sum/hash
+* time - start of time coverage (isotime, required)
+* filename (string, required, stringType used for base URI)
+* modificationTime (isotime, required)
+* fileSize (required, note units must be "byte", "kilobyte", "megabyte", "gigabyte","terabyte", "petabyte")
+* md5sum/hash (stringType used to constrain checkSumAlgorithm)
 * creationTime (isotime)
-* stopTime - stop of time coverage
+* accessTime (isotime)
+* stopTime - (isotime) stop of time coverage
 
 # Event List ( extension of Base )
 * time - of time coverage (required,time)
