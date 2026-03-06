@@ -20,3 +20,38 @@
 Extensions:
 * latitude
 * longitude
+
+# What does a schema look like?
+```
+{
+    "HAPI": "3.0",
+    "x_createdAt": "2017-02-21T17:27Z",
+    "modificationDate": "lastyear",
+    "dataSetSchema": "stringList>fileList", # could we indicate class heirarchy
+    "parameters": [
+        {
+            "length": 20,
+            "name": "Time",
+            "type": "isotime",
+            "x_format": "$Y-$m-$d_$H:$M:$S",
+            "fill": null,
+            "units": "UTC"
+        },
+        {
+            "description": "Picture of the creek, unmodified",
+            "fill": null,
+            "name": "picture",
+            "length": 26,
+            "type": "string",
+            "units": null,
+            "stringType": { "uri":{ "base":"https://cottagesystems.com/data/hapi/pics/", "mediaType":"image/jpeg" } }
+        }
+    ],
+    "sampleStartDate": "2023-01-01T00:00Z",
+    "sampleStopDate": "2023-02-01T00:00Z",
+    "startDate": "2022-11-01",
+    "stopDate": "lastday",
+    "cadence": "PT10M"
+
+  }
+```
