@@ -21,12 +21,13 @@
 * latitude
 * longitude
 
-# What does a schema look like?
+# Example proposed output, note x_parameterSchema
 ```
 {
     "HAPI": "3.2",
     "x_createdAt": "2017-02-21T17:27Z",
     "modificationDate": "2026-01-01T00:00Z",
+    "x_parameterSchema": "fileList",
     "parameters": [
         {
             "length": 20,
