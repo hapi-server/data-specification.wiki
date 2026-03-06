@@ -17,7 +17,7 @@
 * stopTime - of time coverage (time)
 * label (required)
 
-Extensions:
+# Extensions to Event List
 * latitude
 * longitude
 
