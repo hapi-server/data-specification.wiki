@@ -1,7 +1,21 @@
-* start of time coverage
+# Base class
+* time 
+* string
+
+# File listing ( Base )
+* start of time coverage (required)
 * stop of time coverage
+* filename (required)
+* mod time (required)
+* size in bytes (required)
+* md5sum/hash
 * creation time
-* mod time
-* size in bytes
-* mime-type
-* filename
+
+# Event List ( Base )
+* start of time coverage (time)
+* stop of time coverage
+* filename (required)
+
+Extensions:
+* latitude
+* longitude
