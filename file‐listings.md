@@ -31,7 +31,7 @@ Extensions:
     "parameters": [
         {
             "length": 20,
-            "name": "Time",
+            "name": "time",
             "type": "isotime",
             "x_format": "$Y-$m-$d_$H:$M:$S",
             "fill": null,
