@@ -24,14 +24,13 @@
 # What does a schema look like?
 ```
 {
-    "HAPI": "3.0",
+    "HAPI": "3.2",
     "x_createdAt": "2017-02-21T17:27Z",
-    "modificationDate": "lastyear",
-    "dataSetSchema": "stringList>fileList", # could we indicate class heirarchy
+    "modificationDate": "2026-01-01T00:00Z",
     "parameters": [
         {
             "length": 20,
-            "name": "time",
+            "name": "Time",
             "type": "isotime",
             "x_format": "$Y-$m-$d_$H:$M:$S",
             "fill": null,
@@ -40,20 +39,45 @@
         {
             "description": "Picture of the creek, unmodified",
             "fill": null,
-            "name": "picture",
+            "name": "filename",
             "length": 26,
             "type": "string",
             "units": null,
-            "stringType": { "uri":{ "base":"https://cottagesystems.com/data/hapi/pics/", "mediaType":"image/jpeg" } }
+            "stringType": {
+                "uri": {
+                    "base": "https://cottagesystems.com/data/hapi/pics/",
+                    "mediaType": "image/jpeg"
+                }
+            }
+        },
+        {
+            "description": "File modification time",
+            "name": "modificationTime",
+            "type": "isotime",
+            "fill": null,
+            "x_format": "$Y-$m-$d_$H:$MZ",
+            "length": 17,
+            "units": "UTC"
+        },
+        {
+            "description": "File size in kilobytes",
+            "name": "fileSize",
+            "fill": null,
+            "type": "integer",
+            "units": "kilobytes"
         }
     ],
     "sampleStartDate": "2023-01-01T00:00Z",
     "sampleStopDate": "2023-02-01T00:00Z",
-    "startDate": "2022-11-01",
-    "stopDate": "lastday",
-    "cadence": "PT10M"
+    "startDate": "2022-11-01T00:00Z",
+    "stopDate": "2026-03-06T00:00Z",
+    "cadence": "PT10M",
+    "status": {
+        "code": 1200,
+        "message": "OK"
+    }
+}
 
-  }
 ```
 
 See also:
