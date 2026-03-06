@@ -15,7 +15,7 @@
 # Event List ( extension of Base )
 * time - of time coverage (required,time)
 * stopTime - of time coverage (time)
-* filename (required)
+* label (required)
 
 Extensions:
 * latitude
