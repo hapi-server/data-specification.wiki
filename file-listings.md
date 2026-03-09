@@ -40,7 +40,7 @@ Some example extensions to Event List:
     "HAPI": "3.2",
     "x_createdAt": "2017-02-21T17:27Z",
     "modificationDate": "2026-01-01T00:00Z",
-    "x_parameterSchema": "list>fileList",
+    "x_parameterSchema": "list>fileList>jpgFileList",
     "parameters": [
         {
             "length": 20,
