@@ -40,13 +40,13 @@ Some example extensions to Event List:
     "HAPI": "3.2",
     "x_createdAt": "2017-02-21T17:27Z",
     "modificationDate": "2026-01-01T00:00Z",
-    "x_parameterSchema": "fileList",
+    "x_parameterSchema": "list>fileList",
     "parameters": [
         {
             "length": 20,
             "name": "Time",
             "type": "isotime",
-            "x_format": "$Y-$m-$d_$H:$M:$S",
+            "x_format": "$Y-$m-$dT$H:$M:$SZ",
             "fill": null,
             "units": "UTC"
         },
@@ -69,7 +69,7 @@ Some example extensions to Event List:
             "name": "modificationTime",
             "type": "isotime",
             "fill": null,
-            "x_format": "$Y-$m-$d_$H:$MZ",
+            "x_format": "$Y-$m-$dT$H:$MZ",
             "length": 17,
             "units": "UTC"
         },
