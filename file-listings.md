@@ -15,15 +15,15 @@ We start with a base class which is just a "String Listing":
 Then we extend this to include items we feel are reasonable to require, to 
 make a "File Listing":
 * time - start of time coverage (isotime, required)
-* filename (string, required, stringType used for base URI)
-* modificationTime (isotime, required)
+* fileURI (string, required, stringType used for base URI)
+* modificationDate (isotime, required)
 * fileSize (required, note units must be "byte", "kilobyte", "megabyte", "gigabyte","terabyte", "petabyte")
 
 We also identify other optional fields which can be made available:
 * md5sum/hash (stringType used to constrain checkSumAlgorithm)
-* creationTime (isotime)
-* accessTime (isotime)
-* stopTime - (isotime) stop of time coverage
+* creationDate (isotime)
+* accessDate (isotime)
+* stopDate - (isotime) stop of time coverage
 
 Events Lists are also extensions of String Listings:
 * time - of time coverage (required,isotime)
