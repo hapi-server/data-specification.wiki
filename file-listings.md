@@ -48,7 +48,8 @@ Some example extensions to Event List:
             "type": "isotime",
             "x_format": "$Y-$m-$dT$H:$M:$SZ",
             "fill": null,
-            "units": "UTC"
+            "units": "UTC",
+            "timeStampLocation" : "begin"
         },
         {
             "description": "Picture of the creek, unmodified",
@@ -78,7 +79,7 @@ Some example extensions to Event List:
             "name": "fileSize",
             "fill": null,
             "type": "integer",
-            "units": "kilobytes"
+            "units": "KiB"
         }
     ],
     "sampleStartDate": "2023-01-01T00:00Z",
