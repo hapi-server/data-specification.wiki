@@ -1,23 +1,34 @@
-# String listing class
+File listings and events lists are similar types of data which can be represented in HAPI.  For a while HAPI 
+has been able to represent files, using the "stringType" metadata to identify strings as URIs.  File listings were
+then colloquially just a time and a URI.  But we would like to represent file listings as a specific schema 
+in HAPI.  This document explores this.
+
+Events lists are more generally just a time stamp and a message associated with the time stamp.  Often events
+lists will have a time range with a start and end time.  
+
+We start with a base class which is just a "String Listing":
 * time isotime
 * string
 
-# File listing ( extension of String listing )
+Then we extend this to include items we feel are reasonable to require, to 
+make a "File Listing":
 * time - start of time coverage (isotime, required)
 * filename (string, required, stringType used for base URI)
 * modificationTime (isotime, required)
 * fileSize (required, note units must be "byte", "kilobyte", "megabyte", "gigabyte","terabyte", "petabyte")
+
+We also identify other optional fields which can be made available:
 * md5sum/hash (stringType used to constrain checkSumAlgorithm)
 * creationTime (isotime)
 * accessTime (isotime)
 * stopTime - (isotime) stop of time coverage
 
-# Event List ( extension of String listing )
-* time - of time coverage (required,time)
-* stopTime - of time coverage (time)
+Events Lists are also extensions of String Listings:
+* time - of time coverage (required,isotime)
+* stopTime - of time coverage (isotime, not required)
 * label (required)
 
-# Extensions to Event List
+Some example extensions to Event List:
 * latitude
 * longitude
 
@@ -82,4 +93,5 @@
 ```
 
 See also:
+* [https://](https://cottagesystems.com/server/ct/hapi/info?dataset=creek_pics)
 * https://github.com/hapi-server/data-specification/issues/273
