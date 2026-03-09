@@ -20,14 +20,14 @@ make a "File Listing":
 * fileSize (required, note units must be "byte", "kilobyte", "megabyte", "gigabyte","terabyte", "petabyte")
 
 We also identify other optional fields which can be made available:
-* md5sum/hash (stringType used to constrain checkSumAlgorithm)
+* checkSum (stringType used to constrain checkSumAlgorithm)
 * creationDate (isotime)
 * accessDate (isotime)
 * stopDate - (isotime) stop of time coverage
 
 Events Lists are also extensions of String Listings:
 * time - of time coverage (required,isotime)
-* stopTime - of time coverage (isotime, required)
+* stopDate - of time coverage (isotime, required)  (Documentation acknowledges that this should be the same for an instant)
 * label (required)
 
 Some example extensions to Event List:
