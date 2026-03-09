@@ -54,7 +54,7 @@ Some example extensions to Event List:
         {
             "description": "Picture of the creek, unmodified",
             "fill": null,
-            "name": "filename",
+            "name": "fileURI",
             "length": 26,
             "type": "string",
             "units": null,
@@ -67,7 +67,7 @@ Some example extensions to Event List:
         },
         {
             "description": "File modification time",
-            "name": "modificationTime",
+            "name": "modificationDate",
             "type": "isotime",
             "fill": null,
             "x_format": "$Y-$m-$dT$H:$MZ",
