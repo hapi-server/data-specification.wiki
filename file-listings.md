@@ -27,7 +27,7 @@ We also identify other optional fields which can be made available:
 
 Events Lists are also extensions of String Listings:
 * time - of time coverage (required,isotime)
-* stopTime - of time coverage (isotime, not required)
+* stopTime - of time coverage (isotime, required)
 * label (required)
 
 Some example extensions to Event List:
