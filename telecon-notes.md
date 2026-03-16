@@ -70,13 +70,13 @@ The team discussed progress on the SuperMag server and website refresh, with Eri
 
 ## Next Steps
 
-Eric to complete verification of fixes for SuperMag server this week
-Jon to tag up with Eric next week to scope out remaining work within funding
-Jeremy to implement file listing with required columns using Bernie's web services
-Bob to create issue regarding fill values breaking parsers
-Bob to meet with Elsa tomorrow to iterate more quickly on GitHub issues
-Jeremy to update file listing schema to use "file URI" instead of "file name
-Team to consider adding "long" and "float" data types for 8-byte integers and floating point numbers
+* Eric to complete verification of fixes for SuperMag server this week
+* Jon to tag up with Eric next week to scope out remaining work within funding
+* Jeremy to implement file listing with required columns using Bernie's web services
+* Bob to create issue regarding fill values breaking parsers
+* Bob to meet with Elsa tomorrow to iterate more quickly on GitHub issues
+* Jeremy to update file listing schema to use "file URI" instead of "file name
+* Team to consider adding "long" and "float" data types for 8-byte integers and floating point numbers
 
 ## Summary
 
@@ -141,6 +141,54 @@ The team discussed schema handling for file listings and event lists, particular
 <summary>Hello</summary>
 abc
 </details>
+
+
+# 2026-02-16
+
+<details>
+<summary>Lightly Edited AI Summary for Feb 16, 2026 Meeting</summary>
+## Quick recap
+
+The team discussed technical debt and architecture concerns related to AI coding tools, including their potential impact on the business model and proper JSON format representations for arrays and scalars. They clarified rules around array and scalar specifications while maintaining consistency with existing documentation, and agreed to add clear examples to prevent future confusion. The team also addressed issues with the Verifier code failing on the HAPI server for SuperMag, traced to incorrect variable name mapping, and discussed implementation challenges with the SuperMag API in HAPI regarding parameter name mapping and data retrieval.
+
+## Next Steps
+
+* Eric to fix the SuperMag variable name mapping issue by implementing a better column drop function that doesn't ignore errors
+* Eric to test the fix first with indices_base before attempting indices_all
+* Eric to verify the SuperMag server's case sensitivity behavior by turning off the ignore flag
+* Sandy to post the SuperMag API documentation link in the chat
+* Jon to send meeting times to Bob for follow-up discussion
+* Bob to commit the clarified spec for single dimension sizes
+* Bob to add examples to the spec showing what's allowed and what's not for single dimension sizes
+* Eric to create unit tests for the SuperMag server using AI assistance
+* Team to formalize the standardization process for Happy as a test case for the new standards working group
+
+## Summary
+
+### AI Development and JSON Standards
+
+The team discussed technical debt and architecture concerns related to AI coding, with Jon expressing concerns about scientists using AI tools like ChatGPT and Codex for development, which could impact their business model. They also debated the correct way to represent arrays and scalars in JSON format, with Bob and Jeremy discussing specific cases and dimensions. The team agreed to make the specification strict but allow for some flexibility in client implementations, with Jon suggesting that clients should accept both formats while the spec should prefer one.
+
+### JSON Size Specification Consistency
+
+The team discussed how to handle size specifications in JSON responses, particularly when dealing with arrays and matrices. They agreed that if no size is specified, it should be interpreted as an array with one element, consistent with existing documentation. Bob noted that most clients are already interpreting size=1 without brackets as an array, and Jeremy expressed concern about potential ambiguity in the specification. The team decided to maintain consistency with existing documentation while considering MATLAB users who may expect matrix behavior, though they agreed to be strict about preventing incorrect interpretations of size specifications.
+
+### Array and Scalar Representation Clarification
+
+The team discussed and clarified rules around array and scalar representations in their specification, particularly focusing on size=1 arrays which were confirmed to be allowed but discouraged. They agreed to deprecate ambiguous cases where arrays are incorrectly labeled as scalars, and decided to add clear examples to the specification to prevent future confusion. Bob mentioned he would commit the clarified specifications, and the team noted that having proper verification tests would help prevent similar ambiguities in the future.
+
+### Verifier Code Case Sensitivity Issues
+
+The team discussed issues with the Verifier code failing on the HAPI server for SuperMag, traced to incorrect variable name mapping between HAPI and SuperMag. Eric explained that the problem stems from case-sensitive variable names in internal tables, which need to be fixed in the existing code. Jon mentioned the formation of a new standards working group, with HAPI potentially serving as a test case for standardization processes. The team agreed to investigate whether SuperMag's column names are case-sensitive and to ensure consistency with SuperMag's documentation.
+
+### SuperMag API Column Mapping Issues
+
+The team discussed issues with the SuperMag API implementation in HAPI, specifically regarding parameter name mapping and data retrieval. Eric explained that most columns associated with indices are affected by a problem where unwanted columns are not being discarded, particularly when requesting non-unit size columns. The team agreed to proceed with fixing the issue by implementing a better column dropping mechanism that doesn't ignore errors, starting with testing on the simpler "indices base" dataset before addressing "indices all". They decided to maintain the current variable naming convention rather than changing it to match SuperMag's inconsistent naming scheme across different interfaces.
+</details>
+
+
+
+
 
 # 2026-01-15
 
@@ -251,7 +299,7 @@ Server Transition and API Access
 
 The team discussed the transition of a server to a multi-mission platform, addressing scaling issues for survey missions. Bob shared updates on his communication with ESA's SWE portal team, noting a lack of response and plans to follow up. Jon and Bob discussed the need for non-password protected API access and metadata to streamline data interfaces. Bob also provided an update on his collaboration with Katherine, who is developing an experimental server using Sandy's code. They discussed metadata generation challenges and Katherine's progress on an efficient metadata system, with Bob emphasizing the importance of aligning her work with existing solutions. Katherine seems willing to leverage a generic solution that we provide. She's very competent and also super busy, and so seems amenable to the right kind of help.  
 
-Happy Server and Plugin Progress
+HAPI Server and Plugin Progress
 
 The team discussed progress on implementing a HAPI server and plugins, with Bob confirming that Katherine is amenable to using their generated code while writing the plugin. Bob shared that Bill E. had encountered challenges with Python server implementation and suggested exploring framework integration (our code with Django) rather than reimplementation. Eric reported working on SuperMAG issues and mentioned he would identify the root cause soon, while also discussing his debugging approach using breakpoints in the verifier code. Bob asked for Eric to note any potential improvements to the verifier so future people could use it without have to add breakpoints.
 
