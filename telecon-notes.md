@@ -118,6 +118,61 @@ The team discussed schema handling for file listings and event lists, particular
 
 # 2026-03-02
 
+<details>
+<summary>Lightly edited AI summary for Mar 2, 2026 meeting</summary>
+## Quick recap
+
+The team addressed issues with the SuperMag API and discussed potential solutions for data consistency, with Bob advocating for server-side fixes while Eric raised concerns about API complexity. Bob provided updates on relations code development and metadata documentation efforts, including discussions with World Data Center representatives about improving data availability and review processes. The team concluded with planning discussions around version 3.4 release timing, schema development for various data types, and upcoming meetings including a GEM conference in Portland, while also addressing server configuration challenges and AI-generated meeting summaries.
+
+
+## Next Steps
+
+* Eric to investigate option of requesting full indices table and filtering/extracting needed columns
+* Bob to update documentation regarding discouraged but allowed JSON size=1 case
+* Jon and Jeremy to meet Friday 9am to discuss file listing schema
+* Bob to fix file listing URL path issue
+* Jon to organize meeting with people interested in GEM software/data discussion
+* Jon to work on AI meeting summaries
+* Bob to meet with Adam Emsley regarding metadata improvements and new datasets
+* Jon to coordinate with Baptiste regarding IVOA registry
+* Bob to work on ground magnetometer schema and file listing schema
+* Bob to coordinate with CCMC regarding linkages effort
+
+## Summary
+
+### SuperMag API Data Mapping Issues
+
+The team discussed issues with the SuperMag API, where Eric discovered that parameter requests to SuperMag sometimes return unexpected and incorrect data due to mapping quirks in the API. Bob advocated for fixing these issues in the HAPI server code, while Eric expressed concerns about the complexity and potential for future API changes. The team agreed to explore a solution where the HAPI server would request the full indices table from SuperMag and then subset and filter the results to ensure consistent and correct data responses.
+
+### Relationship Updates and Testing Plans
+
+Bob discussed updates to the relations code, which now produces relationships for Intermagnet and World Data Center datasets, focusing on inter-relationships between datasets. He mentioned sending example relationship files to Eelco for testing but noted that Eelco had not responded yet. Jon suggested creating a sample file for Eelco's specific site to make it more directly applicable, and Bob agreed to ask Eelco about this in his next response.
+
+### Enhancing Metadata Documentation Practices
+
+Bob discussed ongoing efforts to improve metadata documentation and data availability with Adam Emsley from the World Data Center. They explored creating new datasets, such as timelines of data availability and file listings, to enhance querying capabilities. Bob emphasized the need for a review process to ensure accurate and comprehensive metadata, highlighting the challenges of current documentation practices. Jon acknowledged the difficulty of metadata review due to the specialized nature of the content.
+
+### IVOA Registry and Version Planning
+
+The team discussed several topics, including the IVOA registry task that Jon needs to coordinate with Baptiste, and the implementation of AI-generated meeting summaries. They reviewed issue #269 regarding JSON representation ambiguity, confirming that while size=1 arrays are technically allowed, they are discouraged due to potential confusion with scalars. The team agreed to document these special cases. They also discussed planning for version 3.4, deciding to aim for an end-of-June release to align with summer schedules and pre-semester updates, with Jon suggesting this would allow time for fall adjustments if needed.
+
+### Sub-schemas Development and Standardization
+
+Bob and Jon discussed the development of sub-schemas, with a focus on standardizing variable names and creating JSON templates for ground magnetometer data and file listing schemas. They agreed to collaborate on the file listing schema independently of Bob's efforts, with Jeremy potentially joining to help scope out the revision. Bob noted that the linkages component would require further discussion with CCMC and other stakeholders, as it was a significant and complex effort that might be better handled by others.
+
+### Event List Alignment Discussion
+
+Bob, Jon, and Jeremy discussed aligning the event list and file listing work, focusing on parameter naming conventions and interpretations. Jeremy highlighted the complexity of handling time intervals within files, suggesting a potential new endpoint. Jon and Jeremy agreed to collaborate further, with a meeting scheduled for Friday at 9 AM to work on the event-related tasks. Bob noted that the file listing work was more complex due to additional requirements, such as file listing parameters.
+
+### Data Linking and Schema Challenges
+
+The team discussed the challenges of linking events and file listings, with Jon emphasizing the need for descriptive headers and schemas to clarify data types and purposes. They debated the balance between using schemas to assert data types and relying on semantic labeling, with Jeremy expressing concerns about over-reliance on schemas. Jeremy also confirmed plans to work on the SSC web server, which was postponed from a previous grant, and clarified an issue with file listings that was resolved by ensuring the correct file path was being accessed.
+
+### Server Config and Event Planning
+
+The team discussed server configuration issues, with Bob explaining he uses a Python file listening server rather than Apache, which led to a discussion about server management challenges. Jon announced plans for a meeting at GEM in Portland, Maine, which will be scheduled during student day rather than competing with regular sessions, and confirmed Jeremy's attendance. The team also learned about the Helio Winter School being postponed to January due to funding issues, and Jon mentioned he would work on AI summaries.
+</details>
+
 * Eric - SuperMAG update?
 * Bob - Update on Eelco's email. Waiting for his response on INTERMAGNET and WDC. Ask him if he wants us to do for his server.
 * Bob - Update on WDC emails (Adam)
