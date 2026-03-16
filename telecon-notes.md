@@ -132,6 +132,43 @@ The team discussed schema handling for file listings and event lists, particular
 
 # 2026-02-23
 
+<details>
+<summary>Lightly edited AI summary for Feb 23, 2026 meeting</summary>
+## Quick recap
+
+The team discussed creating testing schemas and integrating AI summaries into agenda items for better visibility, with plans for a demo at the upcoming COSPAR meeting. They explored formatting requirements and naming conventions for file listings, event lists, and availability information, deciding to use "dataset schema" as a unifying term to describe these related concepts. The group agreed to codify these implementations to ensure consistency across different data sources and planned future discussions on event listings and version updates.
+
+## Next Steps
+
+Bob to create testing schema for ground magnetometer cadences within a week
+Jon to try placing AI summaries in the agenda item details section
+Team to review availability, file listing, and event list documentation before next meeting
+Team to schedule dedicated meeting to discuss event list nuances and requirements
+Bob to write up proposal for dataset schema/constraints
+Team to create new issue for "dataset schema for HAPI responses" that links to related issues
+Bob to send Teams meeting invite to Eric
+Team to develop timeline and plan for version 3.4/3.5 features
+Team to get feedback from Eelco regarding linkages before finalizing integration into spec
+
+## Summary
+
+### Testing Schema and Demo Planning
+
+Bob and Jon discussed creating a testing schema for Jason LD, focusing on ground magnetometer cadences, which Bob will complete within a week. They also agreed to integrate AI summaries directly into agenda items for better visibility. Jon suggested having a demo of linkages ready for the COSPAR meeting in August, and Bob proposed discussing the file schema for events to stay ahead of future discussions.
+
+### HAPI Protocol Data Schema Discussion
+
+The team discussed defining schemas for file listings and event lists in the HAPI protocol. Jon and Bob explored two approaches: either mandating a specific structure for info responses or providing a mapping to transform existing data into the desired format. They agreed that event lists would likely need to include start and stop times, though there could be flexibility for single-time events. Bobby shared examples of existing event lists, which typically include time ranges and descriptive text. The group concluded that for file listings, they should consider columns like file URL, size, and modification date, while for HAPI responses, they should focus on defining column order and interpretation.
+
+### Data Response Formatting and Planning
+
+The team discussed formatting requirements for data responses and info responses, with Jon explaining that the info response should indicate it describes a HAPI stream file listing with specific constraints. They debated whether to create a new endpoint for events with duplicate time intervals, with Jeremy and Jon agreeing that a dedicated meeting was needed to fully explore this topic. Bob proposed writing up a proposal for event listings and availabilities, while noting that feedback from Eelco was still pending regarding linkages. The team agreed to make planning for version 3.4 or 3.5 a future agenda item, including a timeline for implementation.
+
+### Dataset Schema Standardization Discussion
+
+The team discussed naming conventions for file listings, event lists, and availability information, ultimately deciding to use "dataset schema" as a unifying term to describe these related concepts. They agreed that these schemas would help constrain and standardize responses, particularly for time-range events and file listings. Bob and Jon noted that while these implementations might be similar, they should be codified to ensure consistency across different data sources, including Madrigal and personal space weather stations.
+</details>
+
 * Reach out to servers and ask them for citation information. Ask if they will update metadata.
 * Eelco's email
 * Jon - post AI summaries on this page?
