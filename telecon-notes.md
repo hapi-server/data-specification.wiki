@@ -64,7 +64,53 @@ The team discussed ongoing work on data connections and linkages, with Bob repor
 
 <details>
 <summary>Lightly edited AI summary for Mar 9, 2026 meeting</summary>
+## Quick recap
 
+The team discussed progress on the SuperMag server and website refresh, with Eric making fixes. It looks like the underlain server will get a complete overhaul to pay down technical debt. They reviewed file listing requirements and data schema specifications, including discussions on mandatory columns, time representation, and unit specifications for file size and other parameters. The team also addressed issues related to handling time strings, checksum algorithms, and unit schemas for datasets, while noting the ongoing server move and its impact on system availability.
+
+## Next Steps
+
+Eric to complete verification of fixes for SuperMag server this week
+Jon to tag up with Eric next week to scope out remaining work within funding
+Jeremy to implement file listing with required columns using Bernie's web services
+Bob to create issue regarding fill values breaking parsers
+Bob to meet with Elsa tomorrow to iterate more quickly on GitHub issues
+Jeremy to update file listing schema to use "file URI" instead of "file name
+Team to consider adding "long" and "float" data types for 8-byte integers and floating point numbers
+
+## Summary
+
+### SuperMag Server Refresh Discussion
+
+The team discussed progress on the SuperMag server, where Eric reported making progress last week and is currently verifying fixes by testing column-by-column requests. Jon shared that other team members, including Rafael and Rob, are looking at a deeper refresh of the SuperMag website and server due to accumulated technical debt. Bob raised concerns about backward compatibility and potential API changes, suggesting that Eric could help by writing unit tests for the Python and IDL clients to ensure compatibility. Eric confirmed he could assist with writing test code, given his current immersion in the project.
+
+### SuperMag Server Funding Discussion
+
+Jon and Bob discussed the SuperMag server and agreed to tag Eric for funding discussions next week. They also reviewed a schema mechanism for file listings, which Jeremy and Jon had previously discussed. Bob presented some error cases for file size and dimension representations, which Jeremy and Jon confirmed were mostly correct, though they advised against overly complex cases.
+
+### File Listing Schema Requirements
+
+The team discussed file listing requirements and data schema specifications. They agreed on mandatory columns including time, file name, modification time, and file size, with file URI as the string type and units could be specified in VO format - this is still not decided, however. Jeremy noted that the implementation could be simplified by using the LS command, though there were concerns about handling different kilobyte definitions (1000 vs 1024 bytes). The team also discussed the need to link to a standard for unit specifications and considered the possibility of a base class for file listings and event lists, though they decided to focus on other aspects for now.
+
+### Schema Parameter Order and Time
+
+The team discussed file listing and event list schemas, focusing on parameter ordering and time representation. They agreed that required parameters must be in a fixed order, while optional parameters can be in any order. For event lists, they decided to require both start and stop times, with instantaneous events represented by repeating the start time. The team also discussed including JSON schemas or links to documentation for sub-schemas, though they noted this would require further development.
+
+### Checksum Algorithm String Handling
+
+The team discussed issues with handling time strings and checksum algorithms in their data processing system. They agreed to create a new string type in the HAPI spec for checksum algorithms, which would allow them to easily add new algorithms as they become available. Jeremy noted that this mechanism could also be useful for constraining other string types, like file names. The team also discussed the need to be consistent with units, particularly within a file listing, where any extra columns added by a data provider would need to reference a units schema specific to that data, so it is awkward to use a VO-based units schema for the file size units, since that could mean there are two potentially conflicting units schemas for one dataset - this is not tenable.
+
+### Dataset Unit Schema Standardization
+
+The team discussed unit schemas for datasets, focusing on file size and metadata. They suggested that file size should be expressed in VO units (e.g., kilobytes) to avoid conflicts with other unit schemas. However, they recognized that this doesn't fully solve the problem of mixed schemas in the dataset. Bob suggested making file size optional to address this issue, but Jeremy and Jon expressed concerns about removing it. The discussion also touched on the availability of modification date and file size through Bernie's web services.
+
+### Clarifying File Size Units
+
+The team discussed file size units and data types. They clarified that for bytes, both uppercase B (for thousands) and lowercase b (for 1024) are valid, but for network throughput, lowercase b is used. Jeremy suggested introducing 8-byte integers and floats to address file size limitations, and Bobby confirmed that some datasets already use 8-byte integers. The team agreed to prioritize file size over modification date in their implementation, with file size in bytes being the preferred units.
+
+### Schema Handling and Server Downtime
+
+The team discussed schema handling for file listings and event lists, particularly regarding label requirements and unit handling. Bobby reported that the server move was underway but encountered delays, with the system expected to be down until the end of the week, and the team discussed how to handle about page responses during server downtime using cached data.
 </details>
 
 * Bob - Discuss https://github.com/hapi-server/data-specification/pull/281
