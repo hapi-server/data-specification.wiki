@@ -8,7 +8,65 @@ https://github.com/hapi-server/tasks
   * How do we develop a SunPy-like community in the long run?
   * White paper for NSF on what it takes to HAPIfy a data provider and why they should support proposals to do this.
 
+# 2026-03-16
+<details>
+<summary>Lightly edited AI summary for Mar 16, 2026 meeting</summary>
+Meeting Summary for HAPI weekly tag-up 2026
+
+Mar 16, 2026 11:58 AM Eastern Time (US and Canada) ID: 161 778 5560
+
+## Quick recap
+
+The team discussed coordinating various demos, including HAPI and Autoplot at the GEM meeting (Portland, July potential HelioCloud demonstrations and serverless webpage presentations. They explored the use of ChatGPT for coding tasks and discussed implementing web servers as proxies, while addressing issues with the SuperMag server and its security rebuilds. The group scheduled several follow-up meetings to discuss file listings, data connections, and ongoing server maintenance, including plans to modify the Happy Data Explorer and address metadata challenges from data providers.
+
+## Next steps
+
+* Jon to send email to Daniel about Helioviewer HAPI server status and CC Jeremy
+* Jon to send meeting invite for HAPI Dev meeting on Friday at 10am
+* Jon to send meeting invite for Jeremy and Jon's follow-up meeting on Wednesday at 10am
+* Jon to check with Rob Barnes or Raphael about SuperMag server status
+* Jeremy and Jon to meet Wednesday at 10am to discuss file listing
+* Jeremy and Jon to provide update on file listing progress at Friday's meeting
+* Sandy and team to update SuperMAG HAPI server to allow pass-through capabilities to work again
+* Bob to continue work on HAPI to SPASE metadata and mapping with data providers
+
+## Summary
+
+Demo Planning  For the GEM meeting, Jon noted that while HelioCloud-related demos from the newly started CGS and PSP HelioCloud project were still uncertain, they could potentially include a HAPI client demo, with other tool providers also expressing interest. The group also briefly discussed a proposal for file listings, with Jon and Jeremy planning to meet about it later in the week.  
+
+### Formalizing Data Access Working Group
+Jon discussed plans to formalize the data access working group with Jack and Jonathan, aiming to establish a charter and GitHub page. He mentioned his involvement in three idea working groups with potential formal participation. Jon also noted that APL has an internal ChatGPT license, allowing for customized contexts to enhance discussions.
+
+### ChatGPT Enhances Coding Efficiency
+
+Jon shared his experience using ChatGPT to create a script that efficiently counted datasets, highlighting its speed and accuracy compared to previous methods. Jeremy noted improvements in ChatGPT's ability to write working Autoplot scripts over time, suggesting its potential to assist scientists in coding tasks. Bob raised concerns about the need to revisit summer school content due to the ease with which ChatGPT can generate code, and discussed the potential for using ChatGPT to develop a caching tool for Python, with Jeremy noting an existing Java version.
+
+### Web Server Proxy Implementation Discussion
+
+The team discussed implementing a caching web server as a proxy and the potential benefits of rewriting it in Python, with Jeremy noting that unit tests are becoming increasingly important. They explored the use of OpenAPI specifications for RESTful services, with Jon mentioning that Scott ephemeris server successfully integrated with AI to answer natural language questions. The team also addressed issues with the SuperMag server, which is currently down, with Sandy explaining that they are waiting for the SuperMag team to resolve their API issues later in the week.
+
+### Team Scheduling and System Updates
+
+The team discussed upcoming meetings and scheduling. Jon mentioned a Madrigal session on data systems and asked Jeremy about CEDAR in Des Moines. Bob and Jon agreed to decide on COSPAR attendance soon. They also discussed the helioviewer.org HAPI server being down for at least 4 days. The group scheduled a follow-up meeting for Friday at 10 AM Eastern, and Jon and Jeremy planned to meet on Wednesday at 10 AM to discuss file listing matters.
+
+### Data Connections and Server Updates
+
+The team discussed ongoing work on data connections and linkages, with Bob reporting progress but noting some quirks that need addressing. They agreed to modify the HAPI Data Explorer to query and display related datasets, though Bob emphasized the need for clear metadata from data providers. The group also addressed issues with the Helioviewer server, which has been down for several days due to a disk replacement delay, and Jon will reach out to Daniel about the situation. Finally, they scheduled follow-up meetings for Friday at 10 AM and Wednesday at 10 AM to discuss file listing updates and other developments.
+</details>
+
+
+
+
+
+
+
 # 2026-03-09
+
+<details>
+<summary>Lightly edited AI summary for Mar 9, 2026 meeting</summary>
+
+</details>
+
 * Bob - Discuss https://github.com/hapi-server/data-specification/pull/281
 * Continue discussion of [dataset schema](https://github.com/hapi-server/data-specification/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22dataset%20schema%22) issues.
 
