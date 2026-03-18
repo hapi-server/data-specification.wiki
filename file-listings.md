@@ -95,6 +95,9 @@ Some example extensions to Event List:
 
 ```
 
+One issue is how to deal with the units on the file size.  We could use IEEE units, which seem to be similar (the same?) as what is used in VO units, and astropy units, and probably also IEEE units: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9714443
+
+
 See also:
 * https://cottagesystems.com/server/ct/hapi/info?dataset=creek_pics
 * https://github.com/hapi-server/data-specification/issues/273
