@@ -17,7 +17,7 @@ make a "File Listing":
 * time - start of time coverage (isotime, required)
 * fileURI (string, required, stringType used for base URI)
 * modificationDate (isotime, recommended)
-* fileSize (recommended, note units must be "B", "KB", "KiB", "MB", "GB","TB", "PB")
+* fileSize (recommended, note units must be "B", "KB", "KiB", "MB", "GB","TB", "PB". Would like a Long type so this can be represented as bytes.)
 
 We also identify other optional fields which can be made available:
 * checkSum (stringType used to constrain checkSumAlgorithm)
