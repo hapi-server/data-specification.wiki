@@ -16,8 +16,8 @@ Then we extend this to include items we feel are reasonable to require, to
 make a "File Listing":
 * time - start of time coverage (isotime, required)
 * fileURI (string, required, stringType used for base URI)
-* modificationDate (isotime, required)
-* fileSize (required, note units must be "B", "KB", "KiB", "MB", "GB","TB", "PB")
+* modificationDate (isotime, recommended)
+* fileSize (recommended, note units must be "B", "KB", "KiB", "MB", "GB","TB", "PB")
 
 We also identify other optional fields which can be made available:
 * checkSum (stringType used to constrain checkSumAlgorithm)
