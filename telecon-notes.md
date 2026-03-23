@@ -16,7 +16,7 @@ https://github.com/hapi-server/tasks
   * https://www.ncei.noaa.gov/cloud-access/space-weather-portal/api/v1/openapi/
   * https://hapi.swhv.oma.be/SWHV_Timelines/hapi/catalog
   * https://hapi.swhv.oma.be/#server=SWHV_Timelines
-  * http://data.spaceweather.acc.knmi.cloud/
+  * http://data.spaceweather.acc.knmi.cloud/about/  or  http://data.spaceweather.acc.knmi.cloud/catalog/
   * https://gitlab.com/KNMI-OSS/spaceweather/parquet-hapi-server
 * Eelco was interested in the schema concept for images too (sub-schemas to describe specific types of image listings in HAPI)
 * Jeremy and Jon: current suggested option for file listings: just have two items required; all else options, with some "suggested"
