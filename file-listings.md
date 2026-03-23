@@ -26,7 +26,19 @@ Optional elements (if present, use these keywords):
 * `accessDate` (isotime)
 * `stopDate` - (isotime) stop of time coverage
 
+Ordering of "fileListing" columns:
+* required columns must be present in the order given (`time`, then `fileURI`)
+* optional columns must follow required columns and can be in any order
+* any number of user-added columns can be present (other than the listed optional columns) and these can be interleaved among the optional columns
+
 Need a new `stringType` for checksum - see ticket #273
+There are curated lists of hash algorithm names (for use in HTTP headers, for example):
+* https://www.iana.org/assignments/http-digest-hash-alg/http-digest-hash-alg.xhtml
+  * CSV file with names: https://www.iana.org/assignments/http-digest-hash-alg/digest-fields.csv
+* https://datatracker.ietf.org/doc/html/rfc9530
+The first link has a CSV file with agreed on names - the algorithm name must be one of the items in the first column of that CSV file.
+
+
 
 A `long` would be helpful here, but that should be a separate discussion (and maybe we also add `float` too, for HAPI 4.0; also complex numbers?
 
