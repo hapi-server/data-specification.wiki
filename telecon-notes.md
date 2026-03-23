@@ -21,6 +21,11 @@ https://github.com/hapi-server/tasks
 * Eelco was interested in the schema concept for images too (sub-schemas to describe specific types of image listings in HAPI)
 * Jeremy and Jon: current suggested option for file listings: just have two items required; all else options, with some "suggested"
 
+# 2026-03-30
+
+* Discuss https://github.com/hapi-server/data-specification/issues/282
+* Remove [AI Meeting Summaries](https://github.com/hapi-server/data-specification/wiki/AI-Telecon-Summaries) at https://github.com/hapi-server/data-specification/wiki given they are now on this page?
+
 # 2026-03-16
 <details>
 <summary>Lightly edited AI summary for Mar 16, 2026 meeting</summary>
