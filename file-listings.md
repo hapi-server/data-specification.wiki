@@ -12,18 +12,34 @@ We start with a base class which is just a "String Listing":
 * time isotime
 * string
 
-Then we extend this to include items we feel are reasonable to require, to 
-make a "File Listing":
-* time - start of time coverage (isotime, required)
-* fileURI (string, required, stringType used for base URI)
-* modificationDate (isotime, recommended)
-* fileSize (recommended, note units must be "B", "KB", "KiB", "MB", "GB","TB", "PB". Would like a Long type so this can be represented as bytes.)
+"File Listing" required elements:
+* `time` - start of time coverage (isotime, required)
+* `fileURI` (string, required, stringType used for base URI)
 
-We also identify other optional fields which can be made available:
-* checkSum (stringType used to constrain checkSumAlgorithm)
-* creationDate (isotime)
-* accessDate (isotime)
-* stopDate - (isotime) stop of time coverage
+Optional and recommended elements:
+* `modificationDate` (isotime, recommended)
+* `fileSize` (recommended; however, if present, `type` is `integer` and `units` must be one of: "B", "KB", "KiB", "MB", "MiB", "GB", "GiB", "TB", "TiB", "PB", "PiB", "EB", "EiB")
+
+Optional elements (if present, use these keywords):
+* `checkSum` (stringType used to constrain checkSumAlgorithm)
+* `creationDate` (isotime)
+* `accessDate` (isotime)
+* `stopDate` - (isotime) stop of time coverage
+
+Need a new `stringType` for checksum - see ticket #273
+
+A `long` would be helpful here, but that should be a separate discussion (and maybe we also add `float` too, for HAPI 4.0; also complex numbers?
+
+Question (analysis needed): how many units-processing libraries use the same strings for these file size units?
+
+Examples of standards for prefixes used with file sizes
+* https://physics.nist.gov/cuu/Units/binary.html
+* https://mynasadata.larc.nasa.gov/print/pdf/node/273#:~:text=Data%20Volumes:,a%20Yottabyte%20is%201%2C000%20Zettabytes.
+* https://en.wikipedia.org/wiki/Binary_prefix#Definitions
+
+We will eventually have to specify which standard we use for these prefixes.
+
+
 
 Events Lists are also extensions of String Listings:
 * time - of time coverage (required,isotime)
