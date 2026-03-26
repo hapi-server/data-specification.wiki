@@ -8,7 +8,11 @@ https://github.com/hapi-server/tasks
   * How do we develop a SunPy-like community in the long run?
   * White paper for NSF on what it takes to HAPIfy a data provider and why they should support proposals to do this.
 
-# 2023-03-23
+# 2026-03-30
+
+* Discuss HAPI posters at https://hamsci.org/; how to link to from our site.
+
+# 2026-03-23
 
 * some updates after conversation with Eelco from last Friday; multiple other HAPI servers are appearing!
   * https://hapi.spaceweather.knmi.nl/hapi/info?id=geomagnetic_alerts_noaa
