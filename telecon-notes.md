@@ -11,6 +11,7 @@ https://github.com/hapi-server/tasks
 # 2026-03-30
 
 * Discuss HAPI posters at https://hamsci.org/; how to link to from our site.
+* Jon - EZ Mag units
 
 # 2026-03-23
 
