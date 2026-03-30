@@ -9,3 +9,5 @@ This bot runs once per hour, reaching out to known servers (in [all.txt](https:/
 Please contact Jeremy Faden (faden at cottagesystems.com) to report any problems or inconvenience caused by this bot.
 
 # hapibot-mirror
+
+See https://github.com/hapi-server/server-metadata
