@@ -12,6 +12,7 @@ https://github.com/hapi-server/tasks
 
 * Discuss HAPI posters at https://hamsci.org/; how to link to from our site.
 * Jon - EZ Mag units
+* Jeremy - TestData server updates
 
 # 2026-03-23
 
