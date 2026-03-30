@@ -10,4 +10,6 @@ Please contact Jeremy Faden (faden at cottagesystems.com) to report any problems
 
 # hapibot-mirror
 
+Mirrors all metadata from all servers on a nightly basis to enable http://hapi-server.org/search
+
 See https://github.com/hapi-server/server-metadata
