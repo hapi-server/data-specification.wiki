@@ -12,7 +12,7 @@ https://github.com/hapi-server/tasks
 * https://github.com/hapi-server/data-specification/issues/283
 * https://github.com/hapi-server/data-specification/issues/282
 * https://github.com/hapi-server/data-specification/issues/280
-* Discuss HAPI posters at https://hamsci.org/; how to link to from our site.
+* Discuss HAPI posters at https://hamsci.org/; how to link to from our site. TODO: Next in-person meeting, add section to web page on recent activity and projects.
 * Jon - EZ Mag units
 
 # 2026-03-30
