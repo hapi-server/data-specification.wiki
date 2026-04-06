@@ -1,12 +1,16 @@
 https://github.com/hapi-server/tasks
 
-* Discuss https://github.com/hapi-server/data-specification/issues/280
 * Discuss ISWAT meeting: This is the final reminder for the COSPAR PSW ISWAT Roadmap session entitled: [COSPAR-26-PSW.5: International Space Weather Action Teams: Addressing Space-Weather Roadmap Recommendations](https://nam11.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.cospar-assembly.org%2Fadmin%2Fsession_cospar.php%3Fsession%3D1548&data=05%7C02%7Crweigel%40gmu.edu%7Cd4cc82c333714870524208de63056af0%7C9e857255df574c47a0c00546460380cb%7C0%7C0%7C639057072103768065%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=guGc95nE49EyiSglDBEOwI0j9fetvLfpWoJfsm4o5mo%3D&reserved=0).  Please think about submitting your abstracts very soon if you have not done so already. COSPAR will take place 01-09 August 2026 in Florence, Italy.  The [abstract deadline](https://nam11.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.cospar-assembly.org%2Fuser%2Fmypapers.php%3Flog%3D1&data=05%7C02%7Crweigel%40gmu.edu%7Cd4cc82c333714870524208de63056af0%7C9e857255df574c47a0c00546460380cb%7C0%7C0%7C639057072103794186%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=zOFYDo1qYl1qzKI53UCEWTUxpvEeOYU0KBttqOXHmWw%3D&reserved=0) for this and all [other COSPAR sessions ](https://nam11.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.cospar-assembly.org%2Fshow_infopage.php%3Finfo%3D76&data=05%7C02%7Crweigel%40gmu.edu%7Cd4cc82c333714870524208de63056af0%7C9e857255df574c47a0c00546460380cb%7C0%7C0%7C639057072103812288%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=AkaN2IdsXwMM2OqdWSSZYmzdLS0r8squv4ev5ixm%2F5w%3D&reserved=0)is 13 February 2026 – so please don’t delay too long in your submissions.
 * From Bob's meeting with Brian
   * Discuss steering committee
   * Look into AO for Heliophysics tools (Alex Fletcher?) and see if we can get HAPI development on it explicitly. Only route now is unsolicited proposal.
   * How do we develop a SunPy-like community in the long run?
   * White paper for NSF on what it takes to HAPIfy a data provider and why they should support proposals to do this.
+
+# 2026-04-06
+* Discuss https://github.com/hapi-server/data-specification/issues/280
+* Discuss HAPI posters at https://hamsci.org/; how to link to from our site.
+* Jon - EZ Mag units
 
 # 2026-03-30
 
