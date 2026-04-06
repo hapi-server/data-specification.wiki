@@ -7,6 +7,12 @@ https://github.com/hapi-server/tasks
   * How do we develop a SunPy-like community in the long run?
   * White paper for NSF on what it takes to HAPIfy a data provider and why they should support proposals to do this.
 
+# 2026-04-13
+
+* Discuss in person meeting.
+* GEM July 12-16 in Portland, Maine. Jon will attend.
+* Jeremy CEDAR meeting in Des Moines IA June 21-26. Jeremy will participate.
+
 # 2026-04-06
 * https://github.com/hapi-server/data-specification/issues/279
 * https://github.com/hapi-server/data-specification/issues/283
