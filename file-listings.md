@@ -130,3 +130,19 @@ See also:
 * https://cottagesystems.com/server/ct/hapi/info?dataset=creek_pics
 * https://github.com/hapi-server/data-specification/issues/273
 
+
+Message sent 2026-04-06 to HAPI dev mailing list with status update:
+----------------
+For a summary of where we are now:
+We would like there to be a schema to indicate that a HAPI response is a listing of files that are available as URIs.
+(We did not provide this or encourage it so far because we don’t want providers just offering a file listing and saying they made their data available via HAPI.)
+If people do list files using HAPI, we would prefer that they all use the same format, so that it becomes possible to interpret file listings interoperably from any HAPI service.
+Therefore, we will offer a schema, that if followed, will allow clients to: a) know that they are getting a file listing, and b) be able to interpret such a listing from any server with computer precision using a single client.
+
+The most basic file listing will be a HAPI dataset that has only 2 required columns:
+ 1. a time column as the first column (required by HAIP for any dataset); for a file listing, this represents the start time of the data in the file
+ 2. filename as a URI; this is a string column that has a special string sub-type of URI (this URI sub-type is part of the existing HAPI spec as of version 3.2) with a link to the file the start time of the data in the file. See here for URI string types: https://github.com/hapi-server/data-specification/blob/master/hapi-3.2.0/HAPI-data-access-spec-3.2.0.md#3616-the-stringtype-object
+
+There can be optional elements after this for: file size, end time of data in the file, file modification time, file creation time, last file access time, checksum
+If any of these items are included, there are constraints that must be followed for them to be recognized by HAPI.
+Following any of these optional but constrained items, a dataset may include any number of other, additional columns relevant for these files, such as wavelength, frequency range, observed target, DOI, image type, quality flag, data version, processing level, etc.  HAPI does not place any restriction on the number or structure of these additional columns. They just need to be valid HAPI parameters. Any “x_” items in these parameters are of course allowed, as always.
