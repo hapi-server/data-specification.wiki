@@ -10,6 +10,7 @@ https://github.com/hapi-server/tasks
 # 2026-04-13
 
 * Bill Engleke joins us
+* Reach out to Katherine?
 * Discuss in person meeting.
 * GEM July 12-16 in Portland, Maine. Jon will attend.
 * Jeremy CEDAR meeting in Des Moines IA June 21-26. Jeremy will participate.
