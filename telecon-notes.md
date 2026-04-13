@@ -10,7 +10,7 @@ https://github.com/hapi-server/tasks
 # 2026-04-20
 
 * Jon update on https://github.com/hapi-server/data-specification/issues/282
-* Jon update on https://github.com/hapi-server/data-specification/issues/280
+* Jon update on https://github.com/hapi-server/data-specification/issues/280 - put update describing his IHDEA working group efforts in issue.
 
 # 2026-04-13
 
