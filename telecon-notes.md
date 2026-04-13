@@ -17,8 +17,9 @@ https://github.com/hapi-server/tasks
 * Discuss in person meeting.
 * GEM July 12-16 in Portland, Maine. Jon will attend.
 * Jeremy CEDAR meeting in Des Moines IA June 21-26. Jeremy will participate.
-* Bob update on JSON schema for https://github.com/hapi-server/data-specification/issues/282
-# 2026-04-06 (done)
+* Bob update on JSON schema for https://github.com/hapi-server/data-specification/issues/282 (done)
+
+# 2026-04-06 
 * https://github.com/hapi-server/data-specification/issues/279
 * https://github.com/hapi-server/data-specification/issues/283
 * https://github.com/hapi-server/data-specification/issues/282
