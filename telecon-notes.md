@@ -7,6 +7,9 @@ https://github.com/hapi-server/tasks
   * How do we develop a SunPy-like community in the long run?
   * White paper for NSF on what it takes to HAPIfy a data provider and why they should support proposals to do this.
 
+# 2026-04-20
+* Jon update on https://github.com/hapi-server/data-specification/issues/282
+
 # 2026-04-13
 
 * Bill Engleke joins us
@@ -14,9 +17,8 @@ https://github.com/hapi-server/tasks
 * Discuss in person meeting.
 * GEM July 12-16 in Portland, Maine. Jon will attend.
 * Jeremy CEDAR meeting in Des Moines IA June 21-26. Jeremy will participate.
-* Jon update on https://github.com/hapi-server/data-specification/issues/282
 * Bob update on JSON schema for https://github.com/hapi-server/data-specification/issues/282
-# 2026-04-06
+# 2026-04-06 (done)
 * https://github.com/hapi-server/data-specification/issues/279
 * https://github.com/hapi-server/data-specification/issues/283
 * https://github.com/hapi-server/data-specification/issues/282
