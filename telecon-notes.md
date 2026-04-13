@@ -8,7 +8,9 @@ https://github.com/hapi-server/tasks
   * White paper for NSF on what it takes to HAPIfy a data provider and why they should support proposals to do this.
 
 # 2026-04-20
+
 * Jon update on https://github.com/hapi-server/data-specification/issues/282
+* Jon update on https://github.com/hapi-server/data-specification/issues/280
 
 # 2026-04-13
 
