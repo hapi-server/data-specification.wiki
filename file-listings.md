@@ -146,3 +146,12 @@ The most basic file listing will be a HAPI dataset that has only 2 required colu
 There can be optional elements after this for: file size, end time of data in the file, file modification time, file creation time, last file access time, checksum
 If any of these items are included, there are constraints that must be followed for them to be recognized by HAPI.
 Following any of these optional but constrained items, a dataset may include any number of other, additional columns relevant for these files, such as wavelength, frequency range, observed target, DOI, image type, quality flag, data version, processing level, etc.  HAPI does not place any restriction on the number or structure of these additional columns. They just need to be valid HAPI parameters. Any “x_” items in these parameters are of course allowed, as always.
+
+
+# 2026-04-20
+
+Discussion about `fileSize`: 
+* JavaScript does not even have integers, so what should size be? Pandering to JSON and JavaScript is hard since it doesn't have integers (or comments!)
+* So what about using `double`?  
+* Discussed and abandoned: We could suggest that people add their own `x_exactFileSize` as a clandestine `long` by actually being a `string` type JSON; such as "123456789012345" (quotes make it a string to JSON, and then it requires special parsing, like a BigInt)
+* What about making `fileSize` as a `string`
