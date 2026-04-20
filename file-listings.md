@@ -154,7 +154,8 @@ Discussion about `fileSize`:
 * JavaScript does not even have integers, so what should size be? Pandering to JSON and JavaScript is hard since it doesn't have integers (or comments!)
 * Current thinking: use `double` and recommend that it be shown as an integer with as full precision as possible so that you get the exact value; if you are above 2GB (more digits than fits in double)
 * JavaScript: may lose precision for integers larger than 9007199254740991 (2^53 - 1)
-* If it's in this range: +/- 9,007,199,254,740,991 then represent it exactly, and this value will be represented exactly s a double
+* see this binary presentation converter: https://www.binaryconvert.com/result_double.html
+* If a double is in this range: +/- 9,007,199,254,740,991 then represent it exactly, and this value will be represented exactly s a double
 * Discussed and abandoned: We could suggest that people add their own `x_exactFileSize` as a clandestine `long` by actually being a `string` type JSON; such as "123456789012345" (quotes make it a string to JSON, and then it requires special parsing, like a BigInt)
 * What about making `fileSize` as a `string`
 * Will summarize and clean this up tomorrow.
