@@ -12,6 +12,7 @@ https://github.com/hapi-server/tasks
 * Discuss if https://hapi-server.org/search/datasets/#_cols_show=nonempty could be used in GEM demos.
 * Jon update on https://github.com/hapi-server/data-specification/issues/282
 * Jon update on https://github.com/hapi-server/data-specification/issues/280 - put update describing his IHDEA working group efforts in issue.
+* Update on meeting attendance:  GEM (Jon, Bob?), CEDAR (Jeremy?), COSPAR (Jon)
 
 # 2026-04-13
 
