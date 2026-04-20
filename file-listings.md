@@ -159,5 +159,5 @@ Discussion about `fileSize`:
 * Discussed and abandoned: We could suggest that people add their own `x_exactFileSize` as a clandestine `long` by actually being a `string` type JSON; such as "123456789012345" (quotes make it a string to JSON, and then it requires special parsing, like a BigInt)
 * What about making `fileSize` as a `string`
 * Will summarize and clean this up tomorrow.
-
+* This is useful to show that most file sizes (much bigger than 2GB) would be precisely represented: https://www.binaryconvert.com/convert_double.html
 
