@@ -10,6 +10,8 @@ https://github.com/hapi-server/tasks
 # 2026-04-20
 
 * Discuss if https://hapi-server.org/search/datasets/#_cols_show=nonempty could be used in GEM demos.
+  * some search features still require knowing the right abbreviations; example: Geotail=gtl at AMDA and Geotail=GE and CDAWeb; SPASE does not help fully with this; Bob to discuss with Rebecca as she guides development of a new data center
+  * note: AMDA site is copy of SPDF but you cannot tell this from their SPASE record (it looks sourced at AMDA in acknowledgements)
 * Jon update on https://github.com/hapi-server/data-specification/issues/282
 * Jon update on https://github.com/hapi-server/data-specification/issues/280 - put update describing his IHDEA working group efforts in issue.
 * Update on meeting attendance:  GEM (Jon), CEDAR (Jeremy - maybe attend; Jon to send into to Jeremy), COSPAR (Jon)
