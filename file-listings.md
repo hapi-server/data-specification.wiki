@@ -174,7 +174,7 @@ Sample `info` response for a file listing
    "startDate": "1998-001Z",
    "stopDate" : "2017-100Z",
    "parameters": [
-       { "name": "Time",
+       { "name": "time",
          "type": "isotime",
          "units": "UTC",
          "fill": null,
