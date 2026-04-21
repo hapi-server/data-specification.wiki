@@ -162,3 +162,4 @@ Discussion about `fileSize`:
 * Will summarize and clean this up tomorrow.
 * This is useful to show that most file sizes (much bigger than 2GB) would be precisely represented: https://www.binaryconvert.com/convert_double.html
 
+See also: https://github.com/hapi-server/data-specification/issues/218
