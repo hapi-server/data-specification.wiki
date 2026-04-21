@@ -163,3 +163,41 @@ Discussion about `fileSize`:
 * This is useful to show that most file sizes (much bigger than 2GB) would be precisely represented: https://www.binaryconvert.com/convert_double.html
 
 See also: https://github.com/hapi-server/data-specification/issues/218
+
+
+Sample `info` response for a file listing
+```
+{
+   "HAPI": "3.3",
+   "status": { "code": 1200, "message": "OK"},
+   "$schema": "https://hapi-server.org/schemas/HAPI-3.2.json#info-fileListing",
+   "startDate": "1998-001Z",
+   "stopDate" : "2017-100Z",
+   "parameters": [
+       { "name": "Time",
+         "type": "isotime",
+         "units": "UTC",
+         "fill": null,
+         "length": 24 },
+       { "name": "fileURI",
+         "type": "string",
+         "stringType": {"uri": { "base": "https://sample.com/listing", "mediaType": "image/fits" } },
+         "fill": null,
+         "description": "solar images at 580 nm",
+         "label": "filename"},
+       { "name": "checksum",
+         "type": "string",
+         "length": 32,
+         "stringType": {"checksum": { "algorithm": "md5" } },
+         "fill": null,
+         "description": "pre-calculated checksum using MD5 algorithm"},
+       { "name": "stopDate",
+         "type": "isotime",
+         "length": 24,
+         "units": "UTC",
+         "fill": null,
+         "description": "end date and time when the image was taken; integration times range from 10s to 30s",
+         "label": "image stop date"}
+   ]
+}
+```
