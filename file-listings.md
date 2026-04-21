@@ -20,6 +20,7 @@ Optional and recommended elements:
 * `modificationDate` (isotime, recommended)
 * `fileSize` (recommended; however, if present, `type` is `double` and `units` must be "B"; this allows for possible future expansion, where options would be: "KB", "KiB", "MB", "MiB", "GB", "GiB", "TB", "TiB", "PB", "PiB", "EB", "EiB")
   * for file sizes less than 9,007,199,254,740,991 (about 9 PB), the exact integer representation should be used. Above this, exponential notation can be used.
+
 Optional elements (if present, use these keywords):
 * `checkSum` (stringType used to constrain checkSumAlgorithm)
 * `creationDate` (isotime)
