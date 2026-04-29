@@ -13,18 +13,20 @@ We start with a base class which is just a "Listing of Times":
 
 
 "File Listing" required elements:
-* `time` - start of time coverage (isotime, required)
-* `fileURI` (string, required, stringType used for base URI)
+* `startDate` - start date/time of coverage (isotime, required)
+* `uri` (string, required, stringType used for base URI)
 
 Optional and recommended elements:
 * `modificationDate` (isotime, recommended)
-* `fileSize` (recommended; Units must be in `B` and values formatted as an integer, unless the fileSize is greater than 9,007,199,254,740,991 (~9 PB), in which case scientific notation should be used (if file size is greater than ~9 PB, the exact number of bytes cannot be communicated).
+* `size` (recommended; Units must be in `B` and values formatted as an integer, unless the fileSize is greater than 9,007,199,254,740,991 (~9 PB), in which case scientific notation should be used (if file size is greater than ~9 PB, the exact number of bytes cannot be communicated).
 
 Optional elements (if present, use these keywords):
-* `checkSum` (stringType used to constrain checkSumAlgorithm)
+* `checksum` (stringType used to constrain checkSumAlgorithm)
 * `creationDate` (isotime)
 * `accessDate` (isotime)
-* `stopDate` - (isotime) stop of time coverage
+* `stopDate` - (isotime) stop date/time of coverage
+
+Comment on column names:  we tried to be consistent with the names used in the `info` response.
 
 Ordering of "fileListing" columns:
 * required columns must be present in the order given (`time`, then `fileURI`)
@@ -212,7 +214,23 @@ We decided to keep the query mechanism and rules the same, and will just add a s
 
 Repeated time tags are allowed in `fileListing` or `eventList` data schemas.  Equivalently, we could say that data must never be decreasing.
 
-We just noticed that the HAPI spec never actually states that HAPI times must only ever increase. **So we need to add that to the spec!** The definitions for "monotonically increasing: vary, so we will avoid that language. The spec shoudl say that values can only ever icrease, with no duplicates.
+We just noticed that the HAPI spec never actually states that HAPI times must only ever increase. **So we need to add that to the spec!** The definitions for "monotonically increasing: vary, so we will avoid that language. The spec shoudl say that values can only ever increase, with no duplicates.
 
+## Comments on case and capitalization
+
+Three places where we have specific capitalization:
+* http query parameters: we use snake case, such as `include_parameters`
+* camelCase everywhere else
+* AlertCamelCase for the name of the first column, the `Time` parameter (sort of, since it's only one word) 
+
+
+## Defining the schema for what the parameters are
+
+Like the `unitsSchema` and `coordinateSystemSchema`, we will use `parameterSchema` as the keyword.
+
+Other options: `datasetSchema` - this means keywords outside the parameters have extra requirements
+
+Could `datsetSchema` be an array?
+So far, these potential values are envisioned:
 
 
