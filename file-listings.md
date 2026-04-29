@@ -8,9 +8,9 @@ in HAPI.  This document explores this.
 Events lists are more generally just a time stamp and a message associated with the time stamp.  Often events
 lists will have a time range with a start and end time.  
 
-We start with a base class which is just a "String Listing":
+We start with a base class which is just a "Listing of Times":
 * time isotime
-* string
+
 
 "File Listing" required elements:
 * `time` - start of time coverage (isotime, required)
@@ -200,3 +200,19 @@ Sample `info` response for a file listing
    ]
 }
 ```
+
+## How to handle duration of files and events
+
+How to handle the fact that event listing and file listings involve content that has an intrinsic time range. Regular HAIP data content has each row associated with a point in time, at least with respect to the query for data.  
+
+We decided to keep the query mechanism and rules the same, and will just add a statement about the need to expand a query time range to include potential edge cases, something like:  Because event lists and file listings refer to items with an implied durations, a HAPI query for items in this kind of list may need to be expanded, since the query will return only items whose start time falls in the query range. If a server wants to communicate a duration, the `stopDate` should be used.
+
+
+## How to handle duplicate times in file listings or event lists
+
+Repeated time tags are allowed in `fileListing` or `eventList` data schemas.  Equivalently, we could say that data must never be decreasing.
+
+We just noticed that the HAPI spec never actually states that HAPI times must only ever increase. **So we need to add that to the spec!** The definitions for "monotonically increasing: vary, so we will avoid that language. The spec shoudl say that values can only ever icrease, with no duplicates.
+
+
+
