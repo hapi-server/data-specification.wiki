@@ -233,4 +233,5 @@ Other options: `datasetSchema` - this means keywords outside the parameters have
 Could `datsetSchema` be an array?
 So far, these potential values are envisioned:
 
+Should it just be called "dataType"?  Do we need to worry about other usage of "schema"?  We have "stringType" already.
 
