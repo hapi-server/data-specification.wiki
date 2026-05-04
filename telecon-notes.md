@@ -7,6 +7,98 @@ https://github.com/hapi-server/tasks
   * How do we develop a SunPy-like community in the long run?
   * White paper for NSF on what it takes to HAPIfy a data provider and why they should support proposals to do this.
 
+# 2026-04-27
+
+<details>
+<summary>Lightly edited AI summary for Apr 27, 2026 meeting</summary>
+
+## Quick recap
+
+The team reviewed progress on multiple projects including tracers, file
+listings, and server maintenance issues, with discussions around
+resource allocation and functionality improvements. They addressed
+challenges with the SuperMag project regarding stability and user
+registration issues while planning to redirect resources to server
+redesign work after implementing current fixes. The team also covered
+technical discussions about checksum algorithms, JSON schema validation,
+and linkages data, while Jon provided updates on upcoming meetings and
+events including a tutorial presentation on event lists.
+
+## Next steps
+
+* Jon to set up a meeting invite for Wednesday 9-11 to discuss file listings
+* Jon to reach out to Eellco about testing linkages and managing large connection info
+* Jon to meet with Ryan Timmons to co-lead the event list group
+* Jeremy to set up a proxy for CDAWeb after fixing the HTTPS/SSH configuration
+* Jon to follow up with HAPI dev list about linkages status
+* Jon to provide report for upcoming PIHC meeting in May
+* Jon to continue developing tutorial materials for the event list group
+* Eric to implement fixes for HAPI server this week before heading out
+* Jon to touch base with Eric about PSP and HAPI before Eric\'s departure
+* Bob to edit the API documentation to remove the parameter requirement for relations
+* Jon to provide input for the COSPAR meeting abstract regarding linkages
+
+## Summary
+
+### Project Status and Server Updates
+
+The team discussed the status of various projects, with Jeremy
+expressing concerns about ramping up work on tracers and considering
+whether to attend a conference in June. Jon mentioned an extended
+discussion on file listings and noted that the server was back up,
+though Eric had been busy with other projects and had not had time to
+address some fixes. Eric indicated that usable functionality should be
+available by the end of the week.
+
+### SuperMag Project Resource Challenges
+
+The team discussed the ongoing challenges with the SuperMag project,
+where Jon expressed concerns about the high resource usage and limited
+remaining funds on the grant. Eric reported that he had made progress by
+fixing data validation issues and implementing code to handle duplicate
+columns, though Jon noted that the client was still experiencing
+stability problems and user registration errors. The team agreed to
+consider redirecting resources to server redesign work after the current
+fixes are implemented, with Eric confirming he had only charged a few
+hours in recent weeks.
+
+### File Listing Requirements Update Discussion
+
+The team discussed ongoing maintenance issues, including a fixed
+certificate problem with Hilo Viewer and errors on various landing
+pages. They reviewed changes to file listing requirements, which now
+include two mandatory fields (time and file URI) with a specific naming
+schema, and discussed using double precision for file sizes to overcome
+the 2GB limit of integers. The team agreed to create a new branch to
+implement these changes, with Jeremy taking the lead on summarizing the
+discussion for others to review.
+
+### Checksum Algorithm Implementation Planning
+
+The team discussed implementing checksum algorithms and agreed to create
+a new string type that would reference a CSV file containing predefined
+checksum algorithm names. They decided to allow both standard algorithm
+names (like SHA-1024) and custom X-namespace names, with Jeremy noting
+that this would enable comparison of different checksum types even if
+the specific algorithm isn\'t understood. The team scheduled a follow-up
+meeting for Wednesday 9-11 Eastern to continue working on the
+implementation, with Jeremy mentioning that his CDO web server now uses
+the file listings feature.
+
+### JSON Schema and Data Systems
+
+The team discussed progress on JSON schema validation in VS Code, with
+Bob explaining how to use a subdirectory for instructions and Jeremy
+confirming the functionality works for his needs. They reviewed the
+status of linkages data, noting that Ilko needs to test the files and
+determine if he wants to manage large connection info himself or use a
+potential new service. Jon reported on upcoming meetings and events,
+including a PIHC meeting in May and a tutorial presentation, while also
+discussing the development of a two-tiered schema approach for event
+lists that would be applicable across different data systems.
+
+</details>
+
 # 2026-04-20
 
 * Discuss if https://hapi-server.org/search/datasets/#_cols_show=nonempty could be used in GEM demos.
