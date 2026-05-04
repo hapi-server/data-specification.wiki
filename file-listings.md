@@ -355,10 +355,58 @@ For identifying an `info` response, we are settling on `datasetSchema`, since th
 
 List of potential schemas: 
 * `fileListing`
-* 'FAIR`
+* `FAIR`
 * `eventList`
 * `groundMagnetometer` (and other possible measurement types)
 * `spaceMagnetometer`
 
 What about multiple schemas in one `info` response? A file listing schema could 
+
+`info` response:
+```
+{
+   "HAPI": "3.3",
+   "status": { "code": 1200, "message": "OK"},
+   "startDate": "1998-001Z",
+   "stopDate" : "2017-100Z",
+   "coordinateSystemSchema" : { "schemaName": "SPASE", "schemaURI": "TBD"},
+   "datasetSchema": { "fileListing" },
+   "datasetSchema": { "fileListing": { "parameters" : { "startDate" ; "startDate", "uri": "uri" } } },
+
+   "datasetSchema": { "fileListing": { "parameters" : { "startDate" ; "Time", "uri": "fileURL" },
+                                        "dataset":    { "geoLocation" : "x_placeAsLatAndLon" } },
+   # or just give the mappings
+   "datasetSchema": { "fileListing": { "startDate" : " Time", "uri": "fileURL" } }
+   # for ground magnetometers
+   "datasetSchema": { "groundMagnetometer": { "vectorField" : "field" } },
+   "datasetSchema": { "groundMagnetometer": { "vectorField" : [ "bx", "by", "bz"] } },
+   "datasetSchema": { "groundMagnetometer": { "vectorFieldBaselineSubtracted" : "fieldBGSubtr" } },
+   "datasetSchema": { "groundMagnetometer": { "vectorFieldBaselineSubtracted" : [ "bx_b", "by_b", "bz_b"] } },
+
+   "datasetSchema": { "FAIR": { "dataset": {"licenseURL": "x_APL_license_URL" } },
+   "datasetSchema": { "FAIR": { "dataset": {"licenseURL": "x_license_URL" } }
+   # we concluded this is not appropriate (people should use the right HAPI keyword names!
+}
+```
+After discussion, we realized that HAPI server creators control the dataset level keyword names, so we should not allow people to use non-HAPI compliant dataset keywords. I.e., we don't want a separate `parameters` and `dataset` elements - just parameters one, so we don't need a title for it.
+
+So just this then:
+```
+{
+   "HAPI": "3.3",
+   "status": { "code": 1200, "message": "OK"},
+   "startDate": "1998-001Z",
+   "stopDate" : "2017-100Z",
+   "coordinateSystemSchema" : { "schemaName": "SPASE", "schemaURI": "TBD"},
+   "datasetSchema": "fileListing",
+   "datasetSchema": { "fileListing": {} },  # allowed?, but same as above
+   "datasetSchema": { "fileListing": { "parameterMap" : { "startDate" ; "Time", "uri": "fileURL" } } },
+   # or for data:
+   "datasetSchema": { "groundMagnetometer": { "vectorField" : "field" } },
+   "datasetSchema": { "groundMagnetometer": { "vectorField" : [ "bx", "by", "bz"] } },
+   "datasetSchema": { "groundMagnetometer": { "vectorFieldBaselineSubtracted" : "fieldBGSubtr" } },
+   "datasetSchema": { "groundMagnetometer": { "vectorFieldBaselineSubtracted" : [ "bx_b", "by_b", "bz_b"] } },
+}
+```
+
 
