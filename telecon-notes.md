@@ -12,6 +12,7 @@ https://github.com/hapi-server/tasks
 Agenda
 * linkages meeting with Eelco - find some times this week to suggest
 * status update from FileListing meeting last week (AI notes posted on File Listing wiki page)
+  * https://github.com/hapi-server/data-specification/wiki/file-listings
 
 
 # 2026-04-27
