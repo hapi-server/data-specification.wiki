@@ -235,3 +235,115 @@ So far, these potential values are envisioned:
 
 Should it just be called "dataType"?  Do we need to worry about other usage of "schema"?  We have "stringType" already.
 
+
+# AI summary for 2026-04-29
+
+<details>
+<summary> Meeting Summary for HAPI FileListings - working meeting</summary>
+
+## Quick recap
+
+The team established file size representation standards and discussed
+document formatting requirements for file sizes, algorithm names, and
+schema conventions. They explored design considerations for event lists
+and file listings, including the handling of time ranges and the
+potential for shared base classes. The group concluded by addressing
+documentation updates regarding time tags and data schemas, while also
+discussing server-side data constraints and API query requirements.
+
+## Next steps
+
+* Jon to update documentation to allow repeated time tags for event and file listings
+* Jon to modify data section to state \"Data time values must be monotonically increasing unless specified otherwise
+* Bob to update verifier to check for \"not decreasing\" instead of \"increasing\" for time tags
+* Jon to add keyword in info response to indicate parameter schema for file and event listings
+* Team to discourage but allow file listings that mix multiple datasets
+* Team to remove \"file\" from file URI and file size parameter names
+* Team to maintain consistent capitalization across API, metadata, and parameter names
+
+## Summary
+
+### File Size Representation Standards
+
+The team discussed file size representation standards, focusing on units
+and formatting. They agreed that units should always be in bytes, with
+values formatted as integers, unless the file size exceeds 9 petabytes,
+in which case exponential notation should be used. Bob emphasized that
+the verifier would enforce these rules, while Jon captured the decisions
+in the wiki page.
+
+### Document Formatting and Schema Standards
+
+The team discussed and refined text in a document, focusing on
+formatting and content related to file sizes, algorithm names, and
+schema conventions. They agreed to modify certain phrases, including
+replacing specific numbers with tilde symbols and adjusting the
+placement of parenthetical statements. Jeremy suggested listing
+algorithm names directly in the document to avoid external dependencies,
+and the team decided to include examples for clarity. They also
+discussed the handling of user-added columns and emphasized the
+importance of encouraging users to develop their own schemas for
+additional columns while maintaining consistency for file listings.
+
+### Event and File Listing Design
+
+Jon and Jeremy discussed the design of a base class for event lists and
+file listings. They debated whether to have a common base class for
+both, but ultimately decided against it due to the different
+requirements of events and file listings. They also discussed the
+minimal requirements for a VO event, noting that the current structure
+includes RA and deck information which may not be relevant for all use
+cases.
+
+### Event and File Listing Challenges
+
+The team discussed the challenges of listing events and file listings,
+particularly regarding the need for descriptions and the handling of
+time ranges. They explored the possibility of using a base class for
+file listings as a subclass of events lists, but Jeremy expressed
+concerns about the implications of this change. The group agreed that
+additional API flags might be necessary to better communicate the nature
+of different types of listings, such as file listings, event listings,
+or availability listings. They also considered relaxing the rule about
+Happy servers returning exact start and stop times for certain datasets.
+
+### Event Data Schema Overlap Discussion
+
+The team discussed handling event listings and data schemas, focusing on
+how to manage overlapping events and time ranges. Bob proposed allowing
+the start and stop parameters in API queries to refer to different
+columns than the primary time index, which would better accommodate
+events with multiple stop times. Jeremy suggested that some events might
+be described by ranges rather than instances, and Jon agreed that the
+API should be flexible enough to handle both cases. The team also
+considered the potential server load of implementing complex queries and
+agreed that widening queries to include overlapping data might be a
+simpler solution.
+
+### Server Data Constraints and Time Handling
+
+The team discussed implementing constraints on server-side data,
+particularly focusing on handling time-based queries and data with
+intrinsic duration. They agreed to maintain the current approach of
+requiring widened time ranges for event lists and file listings, rather
+than adding server complications. The group also debated whether to
+allow non-monotonic data, with Jeremy suggesting that allowing
+repetitions could be safe while Jon raised concerns about potential hash
+key issues. They concluded that while duplicate times would be allowed,
+they must be accompanied by stop dates to describe durations.
+
+### Documentation Updates for Time Tags
+
+The team discussed changes to the documentation regarding time tags and
+data schemas. They agreed to allow repeated time tags in event lists and
+file listings, though discouraged for file listings. They decided to use
+\"dataset type\" instead of \"dataset schema\" to describe the overall
+constraints for a dataset. The team also aligned on using consistent
+capitalization for parameter names, with \"time\" as an exception to
+maintain consistency with existing usage. They left open the question of
+how to declare a particular dataset type in the info response.
+
+_AI-generated content may be inaccurate or misleading. Always check for
+accuracy._
+
+</details>
