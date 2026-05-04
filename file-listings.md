@@ -347,3 +347,18 @@ _AI-generated content may be inaccurate or misleading. Always check for
 accuracy._
 
 </details>
+
+
+# 2026-05-04
+
+For identifying an `info` response, we are settling on `datasetSchema`, since there may be requirements levied on dataset-level options. For example, if we add a schema for ground-based datasets, we could require the `location` or `geoLocation`.
+
+List of potential schemas: 
+* `fileListing`
+* 'FAIR`
+* `eventList`
+* `groundMagnetometer` (and other possible measurement types)
+* `spaceMagnetometer`
+
+What about multiple schemas in one `info` response? A file listing schema could 
+
