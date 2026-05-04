@@ -15,6 +15,12 @@ Agenda
   * https://github.com/hapi-server/data-specification/wiki/file-listings
 
 
+Topics:
+* meeting times suggested for tag-up with Eelco
+* SuperMAG status - no updates recently; we could ask SuperMAG PI for some support for HAPI regularization
+  * for most recent updates, prob need to wait for Eric's input (request all vars and then subset - this would make verification pass)
+
+
 # 2026-04-27
 
 <details>
