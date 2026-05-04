@@ -7,6 +7,13 @@ https://github.com/hapi-server/tasks
   * How do we develop a SunPy-like community in the long run?
   * White paper for NSF on what it takes to HAPIfy a data provider and why they should support proposals to do this.
 
+# 2026-05-04
+
+Agenda
+* linkages meeting with Eelco - find some times this week to suggest
+* status update from FileListing meeting last week (AI notes posted on File Listing wiki page)
+
+
 # 2026-04-27
 
 <details>
