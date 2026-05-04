@@ -292,7 +292,7 @@ file listings. They debated whether to have a common base class for
 both, but ultimately decided against it due to the different
 requirements of events and file listings. They also discussed the
 minimal requirements for a VO event, noting that the current structure
-includes RA and deck information which may not be relevant for all use
+includes RA and DEC information which may not be relevant for all use
 cases.
 
 ### Event and File Listing Challenges
@@ -305,7 +305,7 @@ concerns about the implications of this change. The group agreed that
 additional API flags might be necessary to better communicate the nature
 of different types of listings, such as file listings, event listings,
 or availability listings. They also considered relaxing the rule about
-Happy servers returning exact start and stop times for certain datasets.
+HAPI servers returning exact start and stop times for certain datasets.
 
 ### Event Data Schema Overlap Discussion
 
