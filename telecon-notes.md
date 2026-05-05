@@ -7,6 +7,11 @@ https://github.com/hapi-server/tasks
   * How do we develop a SunPy-like community in the long run?
   * White paper for NSF on what it takes to HAPIfy a data provider and why they should support proposals to do this.
 
+# 2026-05-11
+
+* Discuss Jeremy's AWS
+* Need to consider connections between schema for FileListing et al. and [relations schema](https://github.com/hapi-server/data-specification-schema/blob/main/relation/base.ttl). We will be defining a type of a dataset. Relations server can be used to query for isAFileListingDataset?  Would need verifier to check that if FileListing declared in /catalog or /info response and relations was capability, that there was consistency.
+
 # 2026-05-04
 
 Agenda
