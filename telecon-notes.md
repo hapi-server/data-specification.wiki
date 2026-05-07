@@ -11,6 +11,9 @@ https://github.com/hapi-server/tasks
 
 * Discuss Jeremy's AWS
 * Need to consider connections between schema for FileListing et al. and [relations schema](https://github.com/hapi-server/data-specification-schema/blob/main/relation/base.ttl). We will be defining a type of a dataset. Relations server can be used to query for isAFileListingDataset?  Would need verifier to check that if FileListing declared in /catalog or /info response and relations was capability, that there was consistency.
+* action items
+  * run the HAPI spec (the .md file) through AI and have it look for inconsistencies and issues
+  * could also run our various codes through AI to look for bugs
 
 # 2026-05-04
 
