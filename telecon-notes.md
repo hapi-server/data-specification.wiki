@@ -16,6 +16,11 @@ https://github.com/hapi-server/tasks
 * action item: check the NOAA NCEI HAPI server to see if it passes our tests
 * action item: add the NOAA NCEI HAPI server to our production list
 * action item: discuss time change to allow European participation
+* Bob: test NCEI server
+* Jon: contact NCEI devs
+* Develop OpenAPI spec for relations endpoint
+* Update relations nightly
+* Send Eelco server diff code
 
 # 2026-05-04
 
