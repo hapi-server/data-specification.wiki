@@ -22,6 +22,14 @@ https://github.com/hapi-server/tasks
 * Update relations nightly
 * Send Eelco server diff code
 
+# 2025-05-07
+
+Notes from meeting with Eelco:
+
+* Parquet HAPI server brom KNMI: https://gitlab.com/KNMI-OSS/spaceweather/parquet-hapi-server
+* DuckDB is fast Python reader for Parquet: https://duckdb.org/docs/current/data/partitioning/hive_partitioning
+
+
 # 2026-05-04
 
 Agenda
