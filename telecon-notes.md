@@ -21,13 +21,50 @@ https://github.com/hapi-server/tasks
 * Develop OpenAPI spec for relations endpoint
 * Update relations nightly
 * Send Eelco server diff code
+* Jon: look at Parquet HAPI server from KNMI for use in HelioCloud: https://gitlab.com/KNMI-OSS/spaceweather/parquet-hapi-server
+* note that DuckDB is a fast Python reader for Parquet files: https://duckdb.org/docs/current/data/partitioning/hive_partitioning
+
+
 
 # 2025-05-07
 
-Notes from meeting with Eelco:
+Meeting with Jon, Ellco, and Bob;  these are AI notes, but heavily edited by Jon, and so represent a curated and more accurate view of today's meeting. Hand edited action items from the meeting were put live into the notes for next Monday's meeting.
 
-* Parquet HAPI server brom KNMI: https://gitlab.com/KNMI-OSS/spaceweather/parquet-hapi-server
-* DuckDB is fast Python reader for Parquet: https://duckdb.org/docs/current/data/partitioning/hive_partitioning
+## Quick recap
+
+Discussed the status and implementation / usage plans for HAPI relations -- an ontology and schema for semantic connections between datasets, including plans for a new API endpoint which could be added as early as HAPI version 3.4 since it only adds things (and is hence backward compatible). The conversation covered status and planned updates on server infrastructure and data pipelines.  KNMI space weather data pipelines are now fully in AWS, and there is a new Parquet HAPI server. The NOAA NCEI HAPI server now has many datasets and it worth another look – likely ready for production.  The Parquet format looks very similar to what the HAIP team defined for their caching mechanism (same conceptual file structure for cached files).
+
+## Next steps
+* Bob to create an open API schema for the new relations API – Eelco could use this soon as he’s got freedom to develop on his new 2.0 server and Timeline Viewer which is not yet in production
+* Bob to test the relations API on client implementations
+* Jon to contact NOAA to find out who the contact is for their Timeline Viewer implementation
+* Bob to check NCEI's server for compliance 
+* Bob to add NCEI's server to production list if it passes the compliance verification
+* Jon to poll HAPI team for new, earlier meeting time (Thu & Fri preferred for Eelco)
+* Eelco will look at implementing the relations endpoint on his new HAPI server
+* Eelco to investigate NCEI's full catalog for potential simplification of his ingest scripts
+* Jon to send Eelco information about the cloud catalog and access details
+* Bob to see if NCEI folks can add links on their file download page to the HAPI server access
+* Bob to look into the DuckDB package for potential use in the HAPI client
+
+## Base Relation Ontology Development
+
+Bob explained the development of a base relation ontology and schema in collaboration with Elsa and Baptiste, defining terms for semantic connections between datasets. Jon clarified that the extensive data structure was designed to enable semantic relationships beyond simple dataset linkages, requiring replication of info response data. Bob demonstrated an example from Intermagnet for a single ground magnetometer station, and how the schema defines relations between datasets and parameters, including parameters and resampling methods, and discussed plans for an API to manage these relations, potentially from hapi-server.org. Eelco acknowledged understanding the concept but noted he had not yet reviewed the details in depth.
+
+## New Endpoint and AI Implementation
+
+Bob proposed adding a new endpoint called "relations" in version 3.4 or 3.5, which would allow data providers like Intermagnet to use either their own or a default implementation if they lack the endpoint. 
+
+## HAPI Spec Feature Implementation
+
+Bob and Eelco discussed implementing the new relations endpoint for the HAPI spec, likely in version 3.4, and since it only adds features, the new version will be backward compatible. Eelco agreed to implement the feature on his new server and use it in the Timeline Viewer client, using JSON-LD and existing relations in Python. Bob suggested creating an OpenAPI schema for the linkages API. Eelco asked if the description of the new API could be gathered either in the HAPI spec or at least contained in a single addendum document. They agreed to come up with an API agreement soon since there is an opportunity to have Eelco test this quickly since his 2.0 server is still in development.
+
+## Server Infrastructure and Data Pipeline Updates
+
+The team discussed updates on server infrastructure and data pipelines. Eelco shared progress on AWS deployment and space weather data pipelines, including the use of orchestration software for automated data processing. They discussed the NCEI portal's API capabilities and the need to encourage more institutions to adopt standardized APIs instead of continuing to use and even create new, bespoke APIs. The group also talked about the use of Parquet files for efficient data storage and retrieval. Eelco is using them already on AWS and explained the benefits of DuckDB for querying these files. DuckDB provides a fast, SQL-like query capability, but you don’t have to pay to maintain a database. All the info for fulfilling the queries is rapidly accessible in the Parquet files.
+
+Action items included contacting NCEI about their API implementation, testing the NCEI server with the verifier, and considering a change in the regular meeting time to accommodate Eelco's schedule.
+
 
 
 # 2026-05-04
