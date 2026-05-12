@@ -7,6 +7,11 @@ https://github.com/hapi-server/tasks
   * How do we develop a SunPy-like community in the long run?
   * White paper for NSF on what it takes to HAPIfy a data provider and why they should support proposals to do this.
 
+# 2026-05-18
+
+* Update on https://hapi-server.org/meta/relations/INTERMAGNET-aae.jsonld
+  * Previously, we were reading the TTL file, and I thought there was extra info added mistakenly. This content makes more sense.
+
 # 2026-05-11
 
 * Discuss Jeremy's AWS
