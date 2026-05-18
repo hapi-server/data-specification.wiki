@@ -17,7 +17,120 @@ https://github.com/hapi-server/tasks
 * new meeting time: we will move this meeting to Thu, 9am Eastern and see how it goes; better time for Europeans
 * ideas for future growth of HAPI:
   * look for other funding avenues: NSF opportunities, other foundations, lunar opportunities - especially Heliophysics related ones for lunar surface monitoring (CLPS missions, moon-base layered comms network)
- 
+
+<details>
+
+<summary>Lightly edited AI Summary for May 18, 2026 meeting</summary>
+
+## Quick recap
+
+The team discussed several technical issues with NOAA servers and data
+catalog systems, including problems with dataset access and API
+functionality that required troubleshooting and further exploration.
+They reviewed progress on various data projects, including a large-scale
+magnetometer dataset compliance check and the development of a new data
+search and retrieval system for HAPI, with discussions about metadata
+conversion and space records. The conversation ended with administrative
+matters including a schedule change to better accommodate European
+participants, review of a data access survey, and exploration of lunar
+mission opportunities with focus on communications and data
+infrastructure development.
+
+## Next steps
+
+* Bob to contact NOAA regarding missing data sets in catalog
+* Bob to add new data center (the Belgian JHelioviewer site) to dev list
+* Bob to write email to William Roller about CETA web server
+* Jon to move meeting time from Monday noon to Thursday 9am
+* Jon to send email to HAPI-news and dev group about new meeting time
+* Group -- find way to engage with Alex Fletcher
+* Bob to help verify NOAA catalog data sets
+
+## Summary
+
+### NOAA Server Data Access Issues
+
+Jon and Bob discussed issues with a NOAA server that was supposed to add
+47 new data sets but is not functioning properly. Jon mentioned that
+some data sets are missing or produce errors when accessed, and he
+has not contacted server developers. Bob offered to help by running the
+data through a verifier and provided an email address for further
+inquiry. Jon planned to update his slides for an upcoming PIHC meeting
+and invited others to provide feedback or join the presentation. Jon and
+Bob discussed issues with the datasets in the NOAA / NCEI catalog. They
+found that the server caused the verifier to crash. Jon noted that the
+NOAA instance is a significant adaptation of the system to meet
+NOAA-specific needs, so there is a chance to learn about how people
+tried to deal with HAPI. They agreed that this was an exciting
+development but a work in progress that requires further exploration and
+handling.
+
+### Dataset Catalog System Integration Discussion
+
+Bob and Jon discussed a catalog containing approximately 1400 datasets
+from a Belgian site for JHelioViewer. It uses an older version of the
+hapi-serer.org/servers mechanism. They identified a need to meet with
+the team responsible for this server to understand its purpose and
+relationship to existing systems like JHelioViewer and HelioViewer.
+JHelioViewer is a Java client, while HelioViewer is a web app, and they
+discussed the potential for collaboration and clarification of these
+tools\' roles.
+
+### Data Compliance Project Progress Review
+
+Bob and Jon discussed the progress of the HamSCI project, which needs to
+generate metadata from 200 terabytes of data from 18 ground magnetometer
+stations. Bob explained that the data includes magnetometer and Doppler
+shift data, and mentioned working with Bill E. to generate metadata for
+the files. Jon inquired about new data sources, and Bob mentioned
+Madrigal and HamSCI, though he clarified that these sources are not yet
+active. Bob also noted that HamSCI's progress is being monitored by the
+PI (or someone at Univ, of Alabama), who is asking about the timeline
+for completion.
+
+### HAPI Data Search Development Update
+
+Jon and Bob discussed the development of a data search system for HAPI.
+They mentioned that basic search functionality would be available in a
+month or two, and they are working on creating space records for all
+HAPI datasets. The metadata conversion process is nearly complete, with
+mapping being the final step. They also discussed the new HelioCloud
+API, which will allow users to find data through SPASE records. The team
+plans to communicate that the current search feature is intended for
+power users and is currently in development. Bob explained the
+functionality of the search interface is like SQL, noting its lack of a
+GUI layer and adequate documentation. He emphasized the need to enhance
+the interface by adding features that allow users to constrain search
+results and understand the provenance of datasets. Jon acknowledged the
+importance of these features and suggested labeling the current version
+as a prototype to reflect its preliminary nature.
+
+### Ontologies, AI, and Data Standards
+
+Jon discussed the use of standard ontologies in Turtle files and
+mentioned that PyHC, a Python-based system, may not require this
+information. He explained the concept of schemas and their role in
+providing a standardized representation of data types. Jon also touched
+on the use of AI in coding, mentioning that an MCP server could be
+helpful for this purpose. Jon concluded by mentioning upcoming events,
+including the GEM meeting and the IHDEA Data Access Working Group, and
+mentioned that a HAPI-to-SPASE converter is being developed.
+
+### Meeting Rescheduling and Survey Review
+
+The team discussed rescheduling their regular meeting from Monday noon
+to Thursday 9am to better accommodate European participants, with
+agreement to proceed with this change. They reviewed a survey being
+developed for the data access working group to assess interoperability
+needs and barriers. The team agreed to meet in-person if possible on the
+Sunday before DASH, with 3-5 people possibly attending. The group also
+discussed potential lunar mission opportunities, including the
+development of a layered communications and data infrastructure for
+moon-based instruments, with APL\'s involvement in delay-tolerant
+networking protocols mentioned as a relevant technical foundation.
+
+</details>
+
 
 # 2026-05-11
 
