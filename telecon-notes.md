@@ -11,8 +11,10 @@ https://github.com/hapi-server/tasks
 
 * Update on https://hapi-server.org/meta/relations/INTERMAGNET-aae.jsonld
   * Previously, we were reading the TTL file, and I thought there was extra info added mistakenly. This content makes more sense.
-* Do we want to meet with the IHDEA Data Access WG on Oct 4 in Dublin (Sunday afternoon before DASH); need to decide soo to be able to ask for a meeting space;
+* Do we want to meet with the IHDEA Data Access WG on Oct 4 in Dublin (Sunday afternoon before DASH); need to decide soon to be able to ask for a meeting space;
+  * answer: yes, probably 3-5 people for a Sunday WG meeting; would like WG meetings in series not all in parallel
 * brief description of IHDEA Data Access WG plans:  survey and more official meetings, seminars to get people on the same page with standard access mechanisms
+* new meeting time: we will move this meeting to Thu, 9am Eastern and see how it goes; better time for Europeans
 
 
 # 2026-05-11
