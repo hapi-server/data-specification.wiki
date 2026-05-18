@@ -15,7 +15,9 @@ https://github.com/hapi-server/tasks
   * answer: yes, probably 3-5 people for a Sunday WG meeting; would like WG meetings in series not all in parallel
 * brief description of IHDEA Data Access WG plans:  survey and more official meetings, seminars to get people on the same page with standard access mechanisms
 * new meeting time: we will move this meeting to Thu, 9am Eastern and see how it goes; better time for Europeans
-
+* ideas for future growth of HAPI:
+  * look for other funding avenues: NSF opportunities, other foundations, lunar opportunities - especially Heliophysics related ones for lunar surface monitoring (CLPS missions, moon-base layered comms network)
+ 
 
 # 2026-05-11
 
