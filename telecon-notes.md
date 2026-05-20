@@ -13,7 +13,11 @@ Others:
 
 # 2026-06-01
 
-Andrew from NCEI
+* Andrew from NCEI
+* Review metadata about Python hapiclient in HSSI: https://github.com/Heliophysics-Software-Search-Interface/hssi-claude-agents/blob/main/repos/client-python/hssi_metadata.md
+   * fill out HSSI survey? https://tinyurl.com/HSSIFeedback2026
+
+
 
 # 2026-05-18
 
