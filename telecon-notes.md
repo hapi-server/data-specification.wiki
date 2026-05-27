@@ -9,7 +9,79 @@ https://github.com/hapi-server/tasks
   * See if we can get HAPI development into NASA AOs for Heliophysics tools (Alex Fletcher?). Only route now is not sustainable and relies on connections.
   * White paper for NSF on what it takes to HAPI-fy a data provider and why they should support proposals to do this; this could jump start more NSF involvement; might need new NSF folks who want to support it more...
 
-Others:
+Others / Eventually:
+* talk about USGS variometer data - maybe add a pass through server? SPEADS folks are already ingesting and CDF'ing the data; see details
+<details>
+Email to Jon about this from SPEDAS developer:
+
+<code>
+Here's the base URL we're downloading from:
+        $base_url="https://geomag.usgs.gov/ws/algorithms/filter/elements=X&elements=Y&elements=Z&format=iaga2002&type=variation&output_sampling_period=";
+
+And here's the list of variometer sites we're using:
+
+anmo_anmo
+casy_casy
+ccm_ccm
+cola_cola
+cor_cor
+dgmt_dgmt
+dwpf_dwpf
+ecsd_ecsd
+eymn_eymn
+e46a_e46a
+e62a_e62a
+goga_goga
+hrv_hrv
+j47a_j47a
+kbs_kbs
+kev_kevo
+kono_kono
+ksu1_ksu1
+k30b_k30b
+k50a_k50a
+mbwa_mbwa
+mstx_mstx
+m63a_m63a
+o20a_o20a
+pab_pab
+p57a_p57a
+qspa_qspa
+rssd_rssd
+r49a_r49a
+sba_sba
+sfjd_sfjd
+spmn_spmn
+sspa_sspa
+s61a_s61a
+t47a_t47a
+u38b_u38b
+wci_wci
+whtx_whtx
+wvt_wvt
+352a_352a
+k62a_k62a
+n51a_n51a
+n53a_n53a
+bouv_bouv
+s39b_s39b
+t57a_t57a
+x48a_x48a
+y49a_y49a
+154a_154a
+456a_456a
+midw_midw
+
+We have a cron job at Berkeley that ingests USGS variometer data nightly, converts it to CDF format, and makes it available here:
+
+https://themis.ssl.berkeley.edu/data/themis/thg/l2/variometers/
+
+Hope that helps!
+
+Cheers,
+</code>
+
+</details>
 
 # 2026-06-01
 
