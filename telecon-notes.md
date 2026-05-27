@@ -10,7 +10,8 @@ https://github.com/hapi-server/tasks
   * White paper for NSF on what it takes to HAPI-fy a data provider and why they should support proposals to do this; this could jump start more NSF involvement; might need new NSF folks who want to support it more...
 
 Others / Eventually:
-* talk about USGS variometer data - maybe add a pass through server? SPEADS folks are already ingesting and CDF'ing the data; see details
+* talk about USGS variometer data - maybe add a pass through server? SPEADS folks are already ingesting and CDF'ing the data; see details below
+  * USGS main site is here: https://geomag.usgs.gov/ws/docs
 <details>
 Email to Jon about this from SPEDAS developer:
 
