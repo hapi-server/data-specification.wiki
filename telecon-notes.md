@@ -84,6 +84,13 @@ Cheers,
 
 </details>
 
+
+# 2026-06-18
+
+* SuperMAG - availability is manual and has 1-year granularity only; chunked to percentages by month, somewhere; Bob has inventory analysis code that can update nightly
+* [need to add AI notes...]
+
+
 # 2026-06-01
 
 * Andrew from NCEI
