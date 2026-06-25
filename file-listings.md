@@ -8,6 +8,8 @@ in HAPI.  This document explores this.
 Events lists are more generally just a time stamp and a message associated with the time stamp.  Often events
 lists will have a time range with a start and end time.  
 
+Recommended dataset naming is to include "/source" at the end, to indicate that this file listing gives the file sources of a corresponding numeric HAPI dataset.
+
 We start with a base class which is just a "Listing of Times":
 * time isotime
 
