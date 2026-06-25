@@ -1,3 +1,5 @@
+See also See also https://github.com/hapi-server/data-specification/wiki/file-listing
+
 Recommended dataset naming is to end it with "DATASET/filelist", e.g., "MyDataset/filelist" (not "filelist/MyDataset"), and also add "x_parameterSchema="filelist" in the info response.
 
 We start with a base class which is just a "Listing of Times":
