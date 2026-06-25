@@ -1,5 +1,7 @@
 See also [dataset schema](https://github.com/hapi-server/data-specification/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22dataset%20schema%22) issue tag.
 
+See also https://github.com/hapi-server/data-specification/wiki/availability
+
 File listings and events lists are similar types of data which can be represented in HAPI.  For a while HAPI 
 has been able to represent files, using the "stringType" metadata to identify strings as URIs.  File listings were
 then colloquially just a time and a URI.  But we would like to represent file listings as a specific schema 
