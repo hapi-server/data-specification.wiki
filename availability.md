@@ -1,4 +1,4 @@
-See also See also https://github.com/hapi-server/data-specification/wiki/file-listing
+See also https://github.com/hapi-server/data-specification/wiki/file-listings
 
 Recommended dataset naming is to end it with "DATASET/filelist", e.g., "MyDataset/filelist" (not "filelist/MyDataset"), and also add "x_parameterSchema="filelist" in the info response.
 
