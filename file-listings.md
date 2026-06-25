@@ -24,7 +24,7 @@ Optional elements (if present, use these keywords):
 * `checksum` (stringType used to constrain checkSumAlgorithm)
 * `creationDate` (isotime)
 * `accessDate` (isotime)
-* `stopDate` - (isotime) stop date/time of coverage
+* `stopDate` - (isotime) stop date/time of coverage; exclusive (like HAPI request end times)
 
 Comment on column names:  we tried to be consistent with the names used in the `info` response.
 
