@@ -8,11 +8,10 @@ in HAPI.  This document explores this.
 Events lists are more generally just a time stamp and a message associated with the time stamp.  Often events
 lists will have a time range with a start and end time.  
 
-Recommended dataset naming is to include "/source" or "/files" or "/filelist" at the end, to indicate that this file listing gives the file sources of a corresponding numeric HAPI dataset.
+Recommended dataset naming is to end it with "DATASET/filelist", e.g., "MyDataset/filelist" (not "filelist/MyDataset"), and also add "x_parameterSchema="filelist" in the info response.
 
 We start with a base class which is just a "Listing of Times":
 * time isotime
-
 
 "File Listing" required elements:
 * `startDate` - start date/time of coverage (isotime, required)
@@ -27,6 +26,7 @@ Optional elements (if present, use these keywords):
 * `creationDate` (isotime)
 * `accessDate` (isotime)
 * `stopDate` - (isotime) stop date/time of coverage; exclusive (like HAPI request end times)
+* `version`
 
 Comment on column names:  we tried to be consistent with the names used in the `info` response.
 
