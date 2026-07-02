@@ -84,6 +84,10 @@ Cheers,
 
 </details>
 
+# 2026-07-02
+
+* SuperMAG - Bob has list of things we have noticed about the native SuperMAG API - a list of FYI things we've noticed or tweaks that might be useful; some little science things (e.g., declination from IGRF or from data?)
+
 
 # 2026-06-18
 
