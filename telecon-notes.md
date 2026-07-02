@@ -86,8 +86,69 @@ Cheers,
 
 # 2026-07-02
 
-* SuperMAG - Bob has list of things we have noticed about the native SuperMAG API - a list of FYI things we've noticed or tweaks that might be useful; some little science things (e.g., declination from IGRF or from data?)
+* main content of this meeting was continued discussion about File Listings in HAPI; decided to cal it Resource Listing, and emphasizing URIs must be data-centric only (not `mailto:` etc); also Resource Listing and the related Availability Info don't need to inherit from a common base; more discussion to follow on Monday at noon Eastern (meeting at old time for next week)
+* we accepted Shawn's PR from Feb about PHEP 3 from PyHC, which introduces a YAML file that does a dependency compliance with PyHC at every check-in; if this gets annoying, we can simply delete the YAML file; Jon endeavours to keep up with this in support of PyHC compliance
+* SuperMAG - Bob has list of things we have noticed about the native SuperMAG API - a list of FYI things we've noticed or tweaks that might be useful; some crunchy science topics could also be discussed with PI (e.g., declination from IGRF or from data?)
 
+
+<details>
+
+<summary>More heavily edited than usual AI Summary for July 2, 2026 meeting</summary>
+
+## Quick recap
+
+The team discussed the need to clean up and reorganize tutorial materials developed for the 2024 PyHC Summer School and now available in HelioCloud (as part of the science_tutorials content made available to all new HelioCloud users). Jon and Sandy want to remove cached data files to reduce the footprint of the HAPI content. Bob mentioned that removing cache files won't break anything (but save the .txt file in the hapicache directory or rename it, since it has solutions to the tutorial exercises!) The team reviewed and approved a pull request from Shawn for PyHC compliance checking, agreeing it would provide informative alerts about dependency conflicts without requiring immediate action, and the now-present YAML file that does compliance checking can just be removed if the compliance checks get too noisy. Much of the meeting was an extensive discussion about the specification / requirements for a File Listing capability, which is linked to the desired Data Availability capability. There was discussion about how to properly define and constrain URI references to ensure they only apply to data-centric resources rather than general URIs (which can include even email addresses). The conversation ended with plans to continue the file listing and availability discussions in a follow-up meeting scheduled for Monday.
+
+## Action items
+
+Jon: Meet with SuperMAG devs and leader discuss SuperMag issues and provide feedback on their ongoing re-mastering of SuperMAG; Bob to send a list of lightly edited SuperMAG issues we have noticed
+
+Bob: Send Jon a list of issues found with SuperMag's API that they should consider
+
+Jon: Review the AI-generated fix for the HAPI client which supposedly stumbled on nanosecond timing for EPI-Lo data from CDAWeb (Bob tried this with the regular hapuiclient and had no issues, so likely this is the AI not using the right HAPI library for time parsing)
+
+Jon: Clean up the HelioCloud tutorial repository by removing unnecessary cache files while preserving solution notebooks
+
+Jon: Update the file listing documentation to clarify that URIs must point to data-centric resources, not arbitrary URIs like email addresses
+
+Jeremy: Implement catch-all error logging for exceptions in the metadata code to control where error logs are sent
+
+Jon: look at Shawn's approach to making PDFs and / or use AI to improve how we make PDFs for releases of the spec, and in general, to speed up the CI/CD and release process for the spec.
+
+
+## Summary
+
+
+### File Listing Feature Implementation Discussion
+
+_(moved this first since it was the most substantial topic of the meeting))_
+
+The team discussed implementing a file listing/resource listing feature with optional fields including start date, stop date, version, size, and modification date. They debated whether to use "file listing" or "resource listing" terminology and agreed to clarify that URIs should only reference data-centric resources rather than general URIs like email addresses. The group decided to constrain the URI field to data-centric resources and make version an optional field for file listings. They scheduled their next meeting for Monday at noon to continue working on the file listing and availability features.
+
+
+### HAPI Client Made with AI could not parse EPI-Lo data timestamps
+
+Jon will look at the AI generated code to see if there are any updates needed to the hapiclient. Probably not, since a quick check by Bob using the client to read WPI-Lo data was successful.
+
+### Connecting with Grant
+
+A person at APL has a grant to make their mag model for Earth more accessible. We should talk to them about getting that model in HelioCloud and also about making a HAPI interface to the mode output, which is a time-series of mag data around the Earth.
+
+
+### SuperMAG Issues
+
+Bob and Jon discussed sending a list of issues to the SuperMAG team, as they are engaged in a revamp of SuperMAG capabilities. Bob identified several issues including incorrect data returns, max data request limitations, and HTTP error handling, though most major issues were found to be on their end rather than at SuperMAG. The discussion ended with questions about magnetometer data expertise, since Bob has questions about a specific issue (declination) with the data, and will try to talk to Rafael about it at some point, maybe at a future science meeting like CEDAR.
+
+
+### HelioCloud Tutorial Content Organization
+
+On organizing tutorial content in HelioCloud, Jon plans to use a branch (created by Peter) in a HC git repo for checking in GEM 2026 tutorial materials. The large (300+ MB) binary files in the HAPI cache directory will not be checked in. A pre-populated cache is useful for summer schools, when lots of students will run the exercises all at once, but not for individual users logging into HC for the first time. Leaving out the binary files addresses concerns about Git repository best practices, particularly regarding large binary files and notebooks. Bob pointed out that notebooks too actually aren't great for Git, since running them adds images and changes, so we are really just using Git as a file storing service anyway, so why worry about it. Ultimately it was decided to remove cached files before checking in to Git.
+
+### FEP Compliance Workflow Update
+
+Sandy proposed accepting a pull request for FEP compliance that would add PyHC actions to the workflow to check for compliance without blocking development work. The team discussed the benefits of catching dependency conflicts early and the balance between maintaining up-to-date Python versions versus supporting older versions. Sandy moved to accept the PR with the condition that if it causes issues for developers (too many notifications, etc), they can easily remove the YAML file.
+
+</details>
 
 # 2026-06-18
 
