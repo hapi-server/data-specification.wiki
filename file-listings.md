@@ -16,16 +16,15 @@ We start with a base class which is just a "Listing of Times":
 * time isotime
 
 The File Listing concept being presented here is first of a generic operating system view of a file list, but also contains some optional elements often needed when dealing with lists of scientific data files. The core OS items are modDate, size, etc, and the science-data-specific concepts are startTime, endTime, and version. These are optional (except startDate since this is HAPI which required time column first) on purpose so that a File Listing is still useful in a very generic context.
+
 Should we call this a URI Listing, since we really aren't listing just plain files
 This is a network-based access mechanism, which is focused on URIs instead of files.
 We could call it a Resource Listing
 
-Resource (File, etc) Listing capability
-For data-centric URIs (files, S3 buckets, service endpoints,
+# Resource (File, etc) Listing capability
+For time-ordered lists of data-centric URIs (files, S3 buckets, service endpoints,
 
-However, URI can also capture mailto:, and other non-data entities!
-Do we have constraints on MIMI-types?
-We are using URI syntax, but only a subset of URIs are relevant for this kind of resource listing. The URI should point to some kind of data-centered content.
+Note that the widest possible use of URIs is not supported here, because URIs can also capture `mailto:` and other non-data entities! This listing capability uses URI syntax, but only a subset of URIs are relevant for this kind of resource listing. The URI should point to some kind of data-centered content.
 
 The verifier could check for odd-ball URI types!
 
