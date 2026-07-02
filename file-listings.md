@@ -15,6 +15,21 @@ Recommended dataset naming is to end it with "DATASET/filelist", e.g., "MyDatase
 We start with a base class which is just a "Listing of Times":
 * time isotime
 
+The File Listing concept being presented here is first of a generic operating system view of a file list, but also contains some optional elements often needed when dealing with lists of scientific data files. The core OS items are modDate, size, etc, and the science-data-specific concepts are startTime, endTime, and version. These are optional (except startDate since this is HAPI which required time column first) on purpose so that a File Listing is still useful in a very generic context.
+Should we call this a URI Listing, since we really aren't listing just plain files
+This is a network-based access mechanism, which is focused on URIs instead of files.
+We could call it a Resource Listing
+
+Resource (File, etc) Listing capability
+For data-centric URIs (files, S3 buckets, service endpoints,
+
+However, URI can also capture mailto:, and other non-data entities!
+Do we have constraints on MIMI-types?
+We are using URI syntax, but only a subset of URIs are relevant for this kind of resource listing. The URI should point to some kind of data-centered content.
+
+The verifier could check for odd-ball URI types!
+
+
 "File Listing" required elements:
 * `startDate` - start date/time of coverage (isotime, required)
 * `uri` (string, required, stringType used for base URI)
@@ -28,7 +43,7 @@ Optional elements (if present, use these keywords):
 * `creationDate` (isotime)
 * `accessDate` (isotime)
 * `stopDate` - (isotime) stop date/time of coverage; exclusive (like HAPI request end times)
-* `version`
+* `version` - if there are multiple version of files over the life of a project, it may be desirable to offer a version indicator to distinguish between subsequent revisions (better calibration, background subtraction, etc)
 
 Comment on column names:  we tried to be consistent with the names used in the `info` response.
 
