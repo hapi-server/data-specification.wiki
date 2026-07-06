@@ -24,7 +24,7 @@ We could call it a Resource Listing
 # Resource (File, etc) Listing capability
 For time-ordered lists of data-centric URIs (files, S3 buckets, service endpoints,
 
-Note that the widest possible use of URIs is not supported here, because URIs can also capture `mailto:` and other non-data entities! This listing capability uses URI syntax, but only a subset of URIs are relevant for this kind of resource listing. The URI should point to some kind of data-centered content.
+Note that the widest possible use of URIs is not supported here, because URIs can also capture `mailto:` and other non-data entities! This listing capability uses URI syntax, but only a subset of URIs are relevant for this kind of resource listing. The URI should point to an actionable, downloadable, data-centered content that is publicly accessible. The MIME type should indicate content that data users or systems could reasonably be expected to ingest.
 
 The verifier could check for odd-ball URI types!
 
