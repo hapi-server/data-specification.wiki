@@ -144,9 +144,9 @@ Bob and Jon discussed sending a list of issues to the SuperMAG team, as they are
 
 On organizing tutorial content in HelioCloud, Jon plans to use a branch (created by Peter) in a HC git repo for checking in GEM 2026 tutorial materials. The large (300+ MB) binary files in the HAPI cache directory will not be checked in. A pre-populated cache is useful for summer schools, when lots of students will run the exercises all at once, but not for individual users logging into HC for the first time. Leaving out the binary files addresses concerns about Git repository best practices, particularly regarding large binary files and notebooks. Bob pointed out that notebooks too actually aren't great for Git, since running them adds images and changes, so we are really just using Git as a file storing service anyway, so why worry about it. Ultimately it was decided to remove cached files before checking in to Git.
 
-### FEP Compliance Workflow Update
+### PHEP Compliance Workflow Update
 
-Sandy proposed accepting a pull request for FEP compliance that would add PyHC actions to the workflow to check for compliance without blocking development work. The team discussed the benefits of catching dependency conflicts early and the balance between maintaining up-to-date Python versions versus supporting older versions. Sandy moved to accept the PR with the condition that if it causes issues for developers (too many notifications, etc), they can easily remove the YAML file.
+Sandy proposed accepting a pull request for PHEP compliance that would add PyHC actions to the workflow to check for compliance without blocking development work. The team discussed the benefits of catching dependency conflicts early and the balance between maintaining up-to-date Python versions versus supporting older versions. Sandy moved to accept the PR with the condition that if it causes issues for developers (too many notifications, etc), they can easily remove the YAML file.
 
 </details>
 
