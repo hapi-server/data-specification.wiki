@@ -84,6 +84,22 @@ Cheers,
 
 </details>
 
+# 2026-07-16
+
+## agenda items
+
+* datasets that came up at GEM
+  * AMPERE PI has a HAPI server in development; wants to serve data from Zenodo so that each data has a DOI; told him to try the validator, which he had not heard of
+  * Aurorasuarus developer (L. MacDonald) wants a HAPI server
+  * dataset of combined mag data at L1 (from many S/C) by S. Raptis; he is open to having it served by HAPI
+  * SuperMAG PI was told by some:  "keep that HAPI server up!"
+  * ELFIN data (CubeSat from Berkeley) is in CDAWeb but not HAPI; make contact about serving data?
+  * ESCAPADE (Heliophysics mission to study Mars magnetosphere) Project Scientist is S. Curry)
+* Other GEM notes
+  * think about starting to host more tutorial activities showing how to leverage HAPI
+  * still need killer clients - compelling capabilities enabled by HAPI (data amalgamator, image filtering)
+
+
 # 2026-07-02
 
 * main content of this meeting was continued discussion about File Listings in HAPI; decided to cal it Resource Listing, and emphasizing URIs must be data-centric only (not `mailto:` etc); also Resource Listing and the related Availability Info don't need to inherit from a common base; more discussion to follow on Monday at noon Eastern (meeting at old time for next week)
