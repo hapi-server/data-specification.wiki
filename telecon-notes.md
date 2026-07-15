@@ -95,9 +95,14 @@ Cheers,
   * SuperMAG PI was told by some:  "keep that HAPI server up!"
   * ELFIN data (CubeSat from Berkeley) is in CDAWeb but not HAPI; make contact about serving data?
   * ESCAPADE (Heliophysics mission to study Mars magnetosphere) Project Scientist is S. Curry)
+  * multiple students asked about data from the PPI node:  MESSENGER, and also 
 * Other GEM notes
+  * gave a HAPI overview  at my poster to M. Sharma, NSF Space Weather Program Director; also talked to her after her agency presentation
   * think about starting to host more tutorial activities showing how to leverage HAPI
   * still need killer clients - compelling capabilities enabled by HAPI (data amalgamator, image filtering)
+  * had some intermittent errors trying to plot on hapi-server.org/servers when getting MESSENGER MAG data from CDAWeb (date: 2012-02-11)
+  * need a lot of HAPI demos ready to go for various types of people that I end up talkig to
+  * need to track and pursue a lot more proposal opportunities; could start pursuing other NSF GEO areas, like earthquakes and streamflow; could make a mechanism for stuffing data into a cloud environment, and serving it via HAPI (could be good for small projects)
 
 
 # 2026-07-02
