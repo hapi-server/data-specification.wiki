@@ -42,7 +42,7 @@ Optional elements (if present, use these keywords):
 * `creationDate` (isotime)
 * `accessDate` (isotime)
 * `stopDate` - (isotime) stop date/time of coverage; exclusive (like HAPI request end times)
-* `version` - if there are multiple version of files over the life of a project, it may be desirable to offer a version indicator to distinguish between subsequent revisions (better calibration, background subtraction, etc)
+* `version` - (string) if there are multiple version of files over the life of a project, it may be desirable to offer a version indicator to distinguish between subsequent revisions (better calibration, background subtraction, etc)
 
 Comment on column names:  we tried to be consistent with the names used in the `info` response.
 
