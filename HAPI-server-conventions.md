@@ -46,11 +46,11 @@ Misconfig of server (cat cmd does not exist, exit(not zero)) => Server creates a
 "info_command": "python info.py --dataset {DATASET}" 
 // Same error behavior as above
 // startDate and stopDate may be
-```
-now
-now-DURATION
-```
-etc. See https://github.com/hapi-server/server-java/wiki (discouraged, unless computing takes a long time)
+
+//now
+//now-DURATION
+
+//etc. See https://github.com/hapi-server/server-java/wiki (discouraged, unless computing takes a long time)
 
 "data_command": "python data.py --dataset {DATASET}" // Server subsets parameters and on time
 "data_command": "python data.py --dataset {DATASET} --parameters {PARAMETERS}" // Server subsets on time
