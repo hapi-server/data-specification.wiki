@@ -84,6 +84,33 @@ Cheers,
 
 </details>
 
+# 2026-08-13
+
+Updates:
+
+* COSPAR:
+  * SWE server
+  * additional HAPI server for non-public data
+* SuperMAG - working intermittently; project in middle of semi-extended re-vamp
+* Madrigal - Bob showed his new generic server;l they need sub-chunking (some files are 4 GB); they are spending a lot of time on metadata still
+* UCalgary server - has HAPI up and running, and we've added to production server list
+
+Actions:
+* Jon: reach out to SWE folks to see if they are willing for us to advertise their publically accessible HAPI Server; also, that server needs a tweak since it defaults to JSON whereas the spec says CSV should be the default
+
+
+Topics:
+
+* images at UCalgary server - let's explore with them how they do this; could they use the FileListing mechanism?
+* need for file-saving (chunking or caching?) HAPI client to assist with people who want to save data only available via HAPI
+  * the Eurpoan SWE team needs this - they like to ingest data for their own use, and when data they need is only available via HAPI, they have to request chunks (usually daily) and then they save it out in their own formats for continued, internal, efficient use
+* file listing - need to keep this going - people would find this useful
+* IHDEA event list standard - also slowing down waiting for funding to come through
+* IHDEA semantics working group - intermittent meetings so my tracking of progress is intermittent
+* added text to spec to resolve issue # 289 about not being able to reach the last data point since stop is exclusive
+
+
+
 # 2026-07-16
 
 ## agenda items
