@@ -84,6 +84,13 @@ Cheers,
 
 </details>
 
+# 2026-08-20
+
+## Discussion
+* testing - more needed for SPEDAS and PySPEDAS (UCalgary server is revealing that not all data structures are supported)
+* testing of clients could be more systematic; HAPI team could take up some testing roles to help clarify client issues; maybe some language specific test codes for clients (Python, Java, IDL, JavaScript, Julia, R); PySPEDAS has an automated test suite, so they just need a few more HAPI tests in there; issue is that many clients do only CSV; note: our Python client only recently supported gzip streams and Autoplot supports that definitely
+
+
 # 2026-08-13
 
 Updates:
