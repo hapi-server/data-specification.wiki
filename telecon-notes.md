@@ -101,6 +101,10 @@ Updates:
 * SuperMAG - working intermittently; project in middle of semi-extended re-vamp
 * Madrigal - Bob showed his new generic server;l they need sub-chunking (some files are 4 GB); they are spending a lot of time on metadata still
 * UCalgary server - has HAPI up and running, and we've added to production server list
+* heat map code could be extracted from HAPI plot
+* new NSF proposal opportunity; could include MCP server and more automated ways to add HAPI to existing data
+* CDAWeb almost working now - about ready for an SPA newsletter announcement
+* next week - finish pull request from last week
 
 Actions:
 * Jon: reach out to SWE folks to see if they are willing for us to advertise their publically accessible HAPI Server; also, that server needs a tweak since it defaults to JSON whereas the spec says CSV should be the default
