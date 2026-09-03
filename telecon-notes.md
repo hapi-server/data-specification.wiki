@@ -84,6 +84,19 @@ Cheers,
 
 </details>
 
+
+# 2026-09-03
+* for an in-person tag-up at DASH, we will not request a specific room at the conference (probably meeting in a restaurant or hotel lobby)and will make sure to have WiFi for remote people 
+* SuperMAG: need to check on HAPI server status; our Python side-by-side pass-through server is ready to drop in! There are still issues:  all baseline options return same data, though - this needs to be fixed; also, there is the password issues; HAPI server needs to build start / stop dates eery night (to be able to do better than just start year); current HAPI server inventory only goes through ~2024
+* Eelco demonstrated a use of the file listing mechanism he's using in his new HAPI server
+* Jeremy reports that their HAPI Server is being put into service soon at GSFC; uses Bob's metadata; some hiccups but shouydl be done soon
+
+
+Action items:
+* Jon - talk to Rafael about HAPI server on the side - we have one ready and have some issues identified; suggest to use web logs for HAPI usage to give usage info to data providers; if they go to passwords only, the HAPI is not an option
+* Eelco - add new server in development to the all-dev.json file; see if instructions for adding a new server to this list of development servers makes sense
+* Jon - prep some slides about HAPI for DASH so the team can review
+
 # 2026-08-20
 
 ## Discussion
