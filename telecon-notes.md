@@ -84,6 +84,19 @@ Cheers,
 
 </details>
 
+# 2026-09-10
+
+* SuperMAG - we have drop-in replacement for the existing python server; HAPI server mechanism; needs to be pip installed and set up to start automatically whenever the main server comes up - needs to be part of whatever is starting their primary server; for continuing - need to know when they update the list of stations - we need to detect this or get notified
+* Bill E. will be in Dublin - discuss his server and ZIP files there
+* Jon will find a pub and a time for us to meet in Dublin (needs wifi)
+* HAPI to SPASE - we can now make records;  up to SPASE community to deal with them
+* IHDEA executive committee has draft process for establishing a standard; should be adopted soon (maybe at the fall meeting); will require HAPI versions to go through IHDEA approval and add some constraints for us
+* Jeremy and Bob will work on an automated way to capture dataset counts at each production server; current counts may be lower due to SuperMAG not being listed
+* on ISTP standards telecon: Andriy will be invited to come talk to us so that ISTP vectors and tensors can be represented; HAPI could be expanded to include tensors?
+  * see this issue on the ISTP discussion: https://github.com/IHDE-Alliance/ISTP_metadata/issues/35
+  * some existing HAPI metadata has tensors: see: MMS2_FPI_FAST_L2_DIS-MOMS
+
+
 
 # 2026-09-03
 * for an in-person tag-up at DASH, we will not request a specific room at the conference (probably meeting in a restaurant or hotel lobby)and will make sure to have WiFi for remote people 
