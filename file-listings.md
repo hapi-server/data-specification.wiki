@@ -1,3 +1,7 @@
+
+See the distillation of this page at: https://github.com/hapi-server/data-specification/wiki/Resource-Listing-Distillation
+
+
 See also [dataset schema](https://github.com/hapi-server/data-specification/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22dataset%20schema%22) issue tag.
 
 See also https://github.com/hapi-server/data-specification/wiki/availability
