@@ -84,6 +84,10 @@ Cheers,
 
 </details>
 
+# 2026-10-15
+
+* Discuss Sandy's S3 listing
+
 # 2026-09-10
 
 * SuperMAG - we have drop-in replacement for the existing python server; HAPI server mechanism; needs to be pip installed and set up to start automatically whenever the main server comes up - needs to be part of whatever is starting their primary server; for continuing - need to know when they update the list of stations - we need to detect this or get notified
