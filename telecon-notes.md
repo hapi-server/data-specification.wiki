@@ -87,6 +87,8 @@ Cheers,
 # 2026-10-15
 
 * Discuss Sandy's S3 listing
+* https://github.com/hapi-server/data-specification/issues/292
+* https://github.com/hapi-server/data-specification/issues/293
 
 # 2026-09-10
 
