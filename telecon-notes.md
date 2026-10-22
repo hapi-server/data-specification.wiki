@@ -1,5 +1,6 @@
 https://github.com/hapi-server/tasks
 
+
 # Outstanding action items
 
 (These from Bob's meeting with Brian)
@@ -84,9 +85,13 @@ Cheers,
 
 </details>
 
+# 2026-10-22
+* Discuss Sandy's S3 listing. He will modify the cloud catalog response to support a response that is /catalog with info embedded.
+* Bob send stub for pass through using new generic python server code
+
 # 2026-10-15
 
-* Discuss Sandy's S3 listing
+* Discuss Sandy's S3 listing.
 * https://github.com/hapi-server/data-specification/issues/292
 * https://github.com/hapi-server/data-specification/issues/293
 
