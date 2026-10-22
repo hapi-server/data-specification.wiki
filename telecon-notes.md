@@ -88,6 +88,12 @@ Cheers,
 # 2026-10-22
 * Discuss Sandy's S3 listing. He will modify the cloud catalog response to support a response that is /catalog with info embedded.
 * Bob send stub for pass through using new generic python server code
+* Target HamSCI 2027 demo of their data in HAPI
+* Jon contact about SuperMag
+* Bob repo for s3 listing pass through
+* Bob email Alexis
+* Jon - set up meeting for finishing file listing
+* Sandy - modify s3 response so it send /catalog response with info embedded
 
 # 2026-10-15
 
