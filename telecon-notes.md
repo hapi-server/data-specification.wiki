@@ -89,7 +89,25 @@ Cheers,
 
 Topics:
 * Draft NOTE submitted to SPASE group that proposes SPASE as an IHDEA standard; HAPI needs to do this
-* Spoke briefly with one SuperMAG person, will meet with Rafael next week
+* Jon: Spoke briefly with one SuperMAG person, will meet with Rafael next week
+* Catherine: Madrigal HAPI server live!  (will be visible today on main hapi-server.org site)
+* Bob: Alexis invited to next week's meeting
+* Eelco: two interesting apps with timeline viewer:
+  * https://viewer.spaceweather.knmi.nl/?layout=tests/layout_hapi_spectrogram_test.json
+  * https://viewer.spaceweather.knmi.nl/?layout=layout_gle77.json
+  * (in this server - there is a way to use JSOON citation info to link the data and the paper to what you are looking at)
+* Jeremy and Eelco: David Miles interested in HAPI and timeline viewer; meeting tomorrow
+* Concentrated HAPI meetings: Nov 10, 9am to 11am ET; Nov 13, 1-3pm ET; focus is getting File Listings across the finish line
+* Other HAPI topics (after file listings done!):
+  * linkages
+  * amalgamator 1:  Bob's student has HAPI to DataFrame:
+  * Sandy wrote one too: https://github.com/hapi-server/tools-python
+  * additional numeric types:  `float32`; see this discussion: https://github.com/hapi-server/data-specification/issues/285
+  * zarr-like features to indicate compression formats in the binary data; one example: compression by specific parameter (each param in it's own block) can make a performance difference (2 sec vs 5 sec, which is significant for interactive clients); we need some tests to try performance benefits; would likely make more difference for higher volume datset
+  * homework for anyone interested:  read the existing discussion
+* update on HamSCI demo and PSWS data - Bob made some code edits and is prepping to hand to Jon to carry forward to Bill; done: data delivery and metadata collection; still needed: conversion of metadata into HAPI catalog and info responses; target is sample HAPI Server for HamSCI 2027 conference; goals: getting metadata right AND getting more folks invested in the HAPI part working generally for HamSCI (need others engaged or at least using it)
+* make a push for NASA to support proposal calls centered on leveraging HAPI for interoperable tools and apps; example: SpaceTrack web API for TLE-based orbits of lots of spacecraft -- this could be a HAPI server (Eelco has a trial one but did not finish - licensing! and Bob's student did some of this); could we talk to the SpaceTrack person / people 
+
 
 
 # 2026-10-22
