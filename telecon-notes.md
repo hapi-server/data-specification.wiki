@@ -106,7 +106,8 @@ Topics:
   * zarr-like features to indicate compression formats in the binary data; one example: compression by specific parameter (each param in it's own block) can make a performance difference (2 sec vs 5 sec, which is significant for interactive clients); we need some tests to try performance benefits; would likely make more difference for higher volume datset
   * homework for anyone interested:  read the existing discussion
 * update on HamSCI demo and PSWS data - Bob made some code edits and is prepping to hand to Jon to carry forward to Bill; done: data delivery and metadata collection; still needed: conversion of metadata into HAPI catalog and info responses; target is sample HAPI Server for HamSCI 2027 conference; goals: getting metadata right AND getting more folks invested in the HAPI part working generally for HamSCI (need others engaged or at least using it)
-* make a push for NASA to support proposal calls centered on leveraging HAPI for interoperable tools and apps; example: SpaceTrack web API for TLE-based orbits of lots of spacecraft -- this could be a HAPI server (Eelco has a trial one but did not finish - licensing! and Bob's student did some of this); could we talk to the SpaceTrack person / people 
+* make a push for NASA to support proposal calls centered on leveraging HAPI for interoperable tools and apps; example: SpaceTrack web API for TLE-based orbits of lots of spacecraft -- this could be a HAPI server (Eelco has a trial one but did not finish - licensing! and Bob's student did some of this); could we talk to the SpaceTrack person / people; here is Eelco's code for ingesting SpaceTrack TLEs: https://gitlab.com/KNMI-OSS/spaceweather/spaceweather-data-pipelines/-/blob/main/src/sources/spacetrack/tle_orbit.py?ref_type=heads
+
 
 
 
