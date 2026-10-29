@@ -108,7 +108,11 @@ Topics:
 * update on HamSCI demo and PSWS data - Bob made some code edits and is prepping to hand to Jon to carry forward to Bill; done: data delivery and metadata collection; still needed: conversion of metadata into HAPI catalog and info responses; target is sample HAPI Server for HamSCI 2027 conference; goals: getting metadata right AND getting more folks invested in the HAPI part working generally for HamSCI (need others engaged or at least using it)
 * make a push for NASA to support proposal calls centered on leveraging HAPI for interoperable tools and apps; example: SpaceTrack web API for TLE-based orbits of lots of spacecraft -- this could be a HAPI server (Eelco has a trial one but did not finish - licensing! and Bob's student did some of this); could we talk to the SpaceTrack person / people; here is Eelco's code for ingesting SpaceTrack TLEs: https://gitlab.com/KNMI-OSS/spaceweather/spaceweather-data-pipelines/-/blob/main/src/sources/spacetrack/tle_orbit.py?ref_type=heads
 * CAS interested in Heliophysics Interoperability; hosting a meting March 4-8, 2027 in Beijing
-
+* Layouts for KNMI Timeline viewer: 
+  * content repository: https://gitlab.com/KNMI-OSS/timeline-viewer/content/space-weather
+  * spectrogram layout : https://gitlab.com/KNMI-OSS/timeline-viewer/content/space-weather/-/blob/main/public/layouts/tests/layout_hapi_spectrogram_test.json?ref_type=heads
+  * docs / tutorial on how to do content-layout (needs some updates - use with caution): https://timeline-viewer-2-1dfd0b.gitlab.io/for-developers/local-development-walkthrough/
+  * developer test of API: https://viewer.spaceweather.knmi.nl/standalone.html
 
 
 # 2026-10-22
