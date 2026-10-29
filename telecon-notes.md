@@ -85,6 +85,13 @@ Cheers,
 
 </details>
 
+# 2026-10-29
+
+Topics:
+* Draft NOTE submitted to SPASE group that proposes SPASE as an IHDEA standard; HAPI needs to do this
+* Spoke briefly with one SuperMAG person, will meet with Rafael next week
+
+
 # 2026-10-22
 * Discuss Sandy's S3 listing. He will modify the cloud catalog response to support a response that is /catalog with info embedded.
 * Bob send stub for pass through using new generic python server code
