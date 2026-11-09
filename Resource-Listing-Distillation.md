@@ -10,13 +10,13 @@ See also https://github.com/hapi-server/data-specification/wiki/availability
 
 It would be useful and would enhance interoperability across data systems if certain types of responses from a HAPI server could be standardized.  A schema that gives specific meaning to the contents of a HAPI dataset provides both semantic and syntactic surety to a client, enabling automated treatment of the HAPI content. Low hanging fruit for this kind of standardized expression are simple data types that are not measurements, but commonly experienced entities within a data system. This includes File Listings, Event Lists, and Data Availability Information, all of which are themselves a kind of meta-information about the content at a HAPI server (or other data providers, in the case of event lists).  
 
-This page summarizes our discussion and conclusions about how to implement a File Listing schema for HAPI that would allow a server to emit a standardized expression describing file names and other file properties.  Think of it as a web-based, standardized expression for the Unix `ls -l` command. Many web servers provide file listings, and many programmers have written HTML scraping routines to grab these listings, but what if there could be a semantically solid, syntactically rigid way of expressing this?  Any HAPI client could then get a file listing and know what it was dealing with. This would save so much time and hassle. Even for AI tools, the ability to use a standardized schema for common information will help automate routine tasks. 
+This page summarizes our discussion and conclusions about how to implement a file or uri listing schema for HAPI that would allow a server to emit a standardized expression describing file names and other file properties.  Think of it as a web-based, standardized expression for the Unix `ls -l` command. Many web servers provide file listings, and many programmers have written HTML scraping routines to grab these listings, but what if there could be a semantically solid, syntactically rigid way of expressing this?  Any HAPI client could then get a file listing and know what it was dealing with. This would save so much time and hassle. Even for AI tools, the ability to use a standardized schema for common information will help automate routine tasks. 
 
 HAPI datasets can already represent a file listing. The `stringType` for a parameter will identify that parameter as a retrievable resource if the `stringType` is set to `uri`. An informal file listing is then just a dataset with at least a time and a URI.  But many file listings include other details, and this document describes a nearly complete proposal to create a HAPI `datasetSchema` that will describe and constrain what can be in a HAPI dataset for it to be considered a standardized file listing. 
 
-Events lists are more generally just a time stamp and a message associated with the time stamp.  Often events lists will have a time range with a start and end time.  There is a separate group working on an event list standard, and once that group has a schema, the HAPI team will be bery quick to create a HAPI-based expression of that standard. For now, this document does not address Event Lists.
+Events lists are more generally just a time stamp and a message associated with the time stamp.  Often events lists will have a time range with a start and end time.  There is a separate group working on an event list standard, and once that group has a schema, the HAPI team will be very quick to create a HAPI-based expression of that standard. For now, this document does not address Event Lists.
 
-Recommended dataset naming for a listing of files is to end the dataset identifier string with "filelist", e.g., "MyDataset/filelist" (not "filelist/MyDataset"), and also add "x_parameterSchema="filelist" in the info response.
+Recommended dataset naming for a listing of files is to end the dataset identifier string with "filelist", e.g., "MyDataset/filelist" (not "filelist/MyDataset"), and also add "datasetSchema="filelist" in the info response.
 
 One option is to start with a base schema class which is just a "Listing of Times". But there seems to be little benefit to this, since every HAPI dataset has this property anyway.
 
@@ -56,19 +56,18 @@ The verifier could check for odd-ball URI types!
 Units must be in `B` and values formatted as an integer, unless the `size` is greater than `9,007,199,254,740,991` (~9 PB), in which case scientific notation should be used. Note that with this approach, a `size` is greater than ~9 PB cannot be represented with an exact number of bytes.
 
 ### about version numbers
-There are no constraints on the version strings. If there are multiple version of files over the life of a project, it may be desirable to offer a version indicator to distinguish between subsequent revisions (better calibration, background subtraction, etc). 
-
+There are no constraints on the version strings. If there are multiple version of files over the life of a project, it may be desirable to offer a version indicator to distinguish between subsequent revisions (better calibration, revised background subtraction, etc). 
 
 Comment on column names:  we tried to be consistent with the names used in the `info` response.
 
-Ordering of "fileListing" columns:
+Ordering of "resourceListing" columns:
 
 * required columns must be present in the order given (`startDate`, then `uri`)
 * recommended and/or optional columns must follow required columns and can be in any order
 * any number of user-added columns can be present (other than the listed recommended / optional columns) and these can be interleaved among the optional columns
 
-HAPI will need to define a new `stringType` for checksum (see ticket #273 in the HAPI specification GitHub repo). There are curated lists of hash algorithm names (on use case: HTTP
-headers). Consdier these lists of has algorithm names:
+HAPI will need to define a new `stringType` for checksum (see ticket #273 in the HAPI specification GitHub repo). There are curated lists of hash algorithm names (one use case: HTTP
+headers). Consider these lists of has algorithm names:
 
 * https://www.iana.org/assignments/http-digest-hash-alg/http-digest-hash-alg.xhtml
   * CSV file with names: https://www.iana.org/assignments/http-digest-hash-alg/digest-fields.csv
@@ -76,11 +75,11 @@ headers). Consdier these lists of has algorithm names:
 
 The first link has a CSV file with agreed on names - the algorithm name must be one of the items in the first column of that CSV file.
 
-A `long` would be helpful here, but that should be a separate discussion (and maybe we also add `float` too, for HAPI 4.0; also complex numbers? The scope of adding more numeric types to HAPI is beyind the scope of this discussion so we are going with `integer` for now.
+A `long` would be helpful here, but that should be a separate discussion, because maybe we also add `float` too, for HAPI 4.0, and also complex numbers? Adding more numeric types to HAPI is beyond the scope of this discussion so we are going with `integer` for now for file size.
 
-Events Lists are also listings and a basic representation coudl have these lements:
+Events Lists are also listings and a basic representation could have these elements:
 
-* `startDate` of time coverage (required,isotime)
+* `startDate` of time coverage (required, isotime)
 * `stopDate` of time coverage (isotime, required)  (Documentation acknowledges that this should be the same for an event that is just an instant, i.e., has no duration)
 * `label` required string label or name for this  event
 
@@ -89,16 +88,17 @@ Some example extensions to Event List:
 * latitude
 * longitude
 
-There will be lots of extensions to the event list, and these will be domain-specific. The Solar communithy within Heliophysics already has a ery rich set of event characteristics for thigns that happen on (and now around) the Sun. See the event properties as described at the HEK site maintained by LMSAL.
+There will be lots of extensions to the event list, and these will be domain-specific. The Solar community within Heliophysics already has a very rich set of event characteristics for things that happen on (and now around) the Sun. See the event properties as described at the HEK site maintained by LMSAL.
 
+We still need to talk about names for values of the `datasetSchema` entry, since this is the first of several potential schemas (availability or good-time intervals, event lists, and then also science types, like ground magnetometer data, space mag data, energetic particles, plasma parameters, plasma waves, etc).
 
-# Example proposed output, note x_parameterSchema
+# Example proposed output, note `datasetSchema`
 ```
 {
     "HAPI": "3.2",
     "x_createdAt": "2017-02-21T17:27Z",
     "modificationDate": "2026-01-01T00:00Z",
-    "x_parameterSchema": "list>resourceList>jpgFileList",
+    "datasetSchema": "list>resourceList>jpgFileList",
     "parameters": [
         {
             "length": 20,
@@ -163,14 +163,14 @@ There will be lots of extensions to the event list, and these will be domain-spe
 
 How to handle the fact that event listing and file listings involve content that has an intrinsic time range. Regular HAPI data content has each row associated with a point in time, at least with respect to the query for data.  
 
-We decided to keep the query mechanism and rules the same, and will just add a statement about the need to expand a query time range to include potential edge cases, something like thies: "Because event lists and file listings refer to items with an implied durations, a HAPI query for items in this kind of list may need to be expanded, since the query will return only items whose start time falls in the query range. If a server wants to communicate a duration for a file or event, the `stopDate` should be used."
+We decided to keep the query mechanism and rules the same, and will just add a statement about the need to expand a query time range to include potential edge cases, something like this: "Because event lists and file listings refer to items with an implied durations, a HAPI query for items in this kind of list may need to be expanded, since the query will return only items whose start time falls in the query range. If a server wants to communicate a duration for a file or event (in a Resource Listing or, eventually, an Event List), the `stopDate` should be used."
 
 
 ## How to handle duplicate times in file listings or event lists
 
 Repeated time tags are allowed in `fileListing` or `eventList` data schemas.  Equivalently, we could say that data must never be decreasing.
 
-We just noticed that the HAPI spec never actually states that HAPI times must only ever increase. **So we need to add that to the spec!** The definitions for "monotonically increasing: vary, so we will avoid that language. The spec shoudl say that values can only ever increase, with no duplicates.
+We just noticed that the HAPI spec never actually states that HAPI times must only ever increase. **So we need to add that to the spec!** The definitions for "monotonically increasing: vary, so we will avoid that language. The spec should say that values can only ever increase, with no duplicates.
 
 ## Comments on case and capitalization
 
@@ -209,9 +209,9 @@ List of potential schemas:
 
 What about multiple schemas in one `info` response? We should design the current mechanism to allow for this in the future, but not include it now. 
 
-What about the ability to map non-standard names of parameters into the standard ones needed to fulfill a specific `datasetSchema`? After discussion, we realized that HAPI server creators control the dataset level keyword names, so if a server wants to be compliant with a certain `datasetSchema`, that server shoudl do the mapping of the names internally, and not express that mapping in HAPI `info` metadata. This saves HAPI from having to include syntax for renaming things, which if the server knows about that, it could just do it anyway.  Although, having the name mapping block in HAPI woudl allow existing dataset to be merely augmented in a backward compatible way to become compliant with a new `datasetSchema`, and old code could still refere to the legacy names of the `parameters` and new code could leverage the name mapping to grab the standardized (via the `datasetSchema`) version of the data.  This may still be worth considering.
+What about the ability to map non-standard names of parameters into the standard ones needed to fulfill a specific `datasetSchema`? After discussion, we realized that HAPI server creators control the dataset level keyword names, so if a server wants to be compliant with a certain `datasetSchema`, that server should do the mapping of the names internally, and not express that mapping in HAPI `info` metadata. This saves HAPI from having to include syntax for renaming things, which if the server knows about that, it could just do it anyway.  Although, having the name mapping block in HAPI would allow existing dataset to be merely augmented in a backward compatible way to become compliant with a new `datasetSchema`, and old code could still refer to the legacy names of the `parameters` and new code could leverage the name mapping to grab the standardized (via the `datasetSchema`) version of the data.  This may still be worth considering.
 
-The name mapping element could look like some of these options. Note that this is a mishmash `info` response with multiple illustrations of possibilities for the mapping (including no mapping), whereas a real `info` reponse woudl just have one mapping (or none). And it has comments (using `#`) which are illegal in real JSON.
+The name mapping element could look like some of these options. Note that this is a mishmash `info` response with multiple illustrations of possibilities for the mapping (including no mapping), whereas a real `info` response would just have one mapping (or none). And it has comments (using `#`) which are illegal in real JSON.
 
 ```
 {
