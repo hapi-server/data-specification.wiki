@@ -2,6 +2,16 @@
 
 This is a distillation of the previous wiki page on file listings, which we now want to call Resource Listing.
 
+Here is what is left to do in order to add this into the spec:
+1. add to the spec: statement that HAPI times in the primary time column must never decrease (and that duplicates are OK in some cases, like resource listings?)
+1. add to the spec: the new `checksum` type as one of the valid `stringType` options:
+   - make branch; use content from here to describe enumerated algorithm types
+   - see below for link to existing algorithm list online that we should reference
+   - are we absolutely sure there is not already a JSON spec for this somewhere (maybe we check Andriy's stack of standards?)
+1. decide on `datasetSchema` versus `parameterSchema`
+1. decide on what *value* to use for `datasetSchema`, realizing there will soon be more; candidates: `ResourceListing` (case needs deciding); `listing>files` to allow for `listing>availability` and `listing>events`
+1. possibly revisit:  why are mod date and size optional?
+
 The previous wiki had a lot of outdated and inconsistent info, and this page has just what I think we have decided to pursue, and is also designed to explain it in terms digestible by new contributors, and also by AI.
 
 See also [dataset schema](https://github.com/hapi-server/data-specification/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22dataset%20schema%22) issue tag.
