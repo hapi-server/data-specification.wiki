@@ -10,6 +10,7 @@ Here is what is left to do in order to add this into the spec:
    - are we absolutely sure there is not already a JSON spec for this somewhere (maybe we check Andriy's stack of standards?)
 1. decide on `datasetSchema` versus `parameterSchema`
 1. decide on what *value* to use for `datasetSchema`, realizing there will soon be more; candidates: `ResourceListing` (case needs deciding); `listing>files` to allow for `listing>availability` and `listing>events`
+1. how accurate should the `startDate` and `stopDate` be?  Are the day boundary times good enough, or should the server open up the file to get actual times (and thus have to save those out somewhere!!)?
 1. possibly revisit:  why are mod date and size optional?
 
 The previous wiki had a lot of outdated and inconsistent info, and this page has just what I think we have decided to pursue, and is also designed to explain it in terms digestible by new contributors, and also by AI.
