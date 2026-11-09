@@ -10,6 +10,7 @@ Here is what is left to do in order to add this into the spec:
    - are we absolutely sure there is not already a JSON spec for this somewhere (maybe we check Andriy's stack of standards?)
 1. decide on `datasetSchema` versus `parameterSchema`
 1. decide on what *value* to use for `datasetSchema`, realizing there will soon be more; candidates: `ResourceListing` (case needs deciding); `listing>files` to allow for `listing>availability` and `listing>events`
+1. figure out how to clarify `modificationDate` versus concept of "new data added" as mentioned in this ticket: https://github.com/hapi-server/data-specification/issues/218
 1. how accurate should the `startDate` and `stopDate` be?  Are the day boundary times good enough, or should the server open up the file to get actual times (and thus have to save those out somewhere!!)?
 1. possibly revisit:  why are mod date and size optional?
 
