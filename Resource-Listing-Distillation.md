@@ -1,6 +1,6 @@
 # Resource Listings in HAPI
 
-This is a distillation of the previous wiki page on File Listings, which we now want to call Resource Listing.
+This is a distillation of the previous wiki page on file listings, which we now want to call Resource Listing.
 
 The previous wiki had a lot of outdated and inconsistent info, and this page has just what I think we have decided to pursue, and is also designed to explain it in terms digestible by new contributors, and also by AI.
 
@@ -8,27 +8,29 @@ See also [dataset schema](https://github.com/hapi-server/data-specification/issu
 
 See also https://github.com/hapi-server/data-specification/wiki/availability
 
-It would be useful and enhance interoperability across data systems if certain types of responses from a HAPI server could be standardized.  A schema that gives specific meaning to the contents of a HAPI dataset provides both semantic and syntactic surety to a client, enabling automated treatment of the HAPI content. Low hanging fruit for this kind of standardized expression are simple data types that are not measurements, but commonly experienced entities within a data system. This cinludes File Listings, Event Lists, and Data Availability Information, all of which are themselves a kind of meta-information about the content at a HAPI server (or other data providers, in the case of event lists).  
+It would be useful and would enhance interoperability across data systems if certain types of responses from a HAPI server could be standardized.  A schema that gives specific meaning to the contents of a HAPI dataset provides both semantic and syntactic surety to a client, enabling automated treatment of the HAPI content. Low hanging fruit for this kind of standardized expression are simple data types that are not measurements, but commonly experienced entities within a data system. This includes File Listings, Event Lists, and Data Availability Information, all of which are themselves a kind of meta-information about the content at a HAPI server (or other data providers, in the case of event lists).  
 
-This page summarizes our discussion and conclusions about how to implement a File Listing schema for HAPI that would allow a server to emit a standardized expression describing file names and other file properties.  Think of it as a web-based, standardized expression for the Unis `ls -l` command. Many web servers provide file listings, and many programmers have written HTML scraping routines to grab these listings, but what if there could be a semantically solid, syntactically rigid way of expressing this?  Any HAPI client coudl then get a file listing and know what it was dealing with. This woudl save so much time. Even for AI tools, the ability to use a standardized schema for common information will help automate routine tasks. 
+This page summarizes our discussion and conclusions about how to implement a File Listing schema for HAPI that would allow a server to emit a standardized expression describing file names and other file properties.  Think of it as a web-based, standardized expression for the Unix `ls -l` command. Many web servers provide file listings, and many programmers have written HTML scraping routines to grab these listings, but what if there could be a semantically solid, syntactically rigid way of expressing this?  Any HAPI client could then get a file listing and know what it was dealing with. This would save so much time and hassle. Even for AI tools, the ability to use a standardized schema for common information will help automate routine tasks. 
 
-HAPI datasets can already represent a file listing. The `stringType` for a parameter will identify that parameter as a retrievable resource if the `stringType` is set to `uri`. An informal file listing is then just a dataset with at least a time and a URI.  But many file listings include other details, and this document describes a not-quite-complete proposal create a schema that will describe and constrain what can be in an official, standardized file listing. 
+HAPI datasets can already represent a file listing. The `stringType` for a parameter will identify that parameter as a retrievable resource if the `stringType` is set to `uri`. An informal file listing is then just a dataset with at least a time and a URI.  But many file listings include other details, and this document describes a nearly complete proposal to create a HAPI `datasetSchema` that will describe and constrain what can be in a HAPI dataset for it to be considered a standardized file listing. 
 
 Events lists are more generally just a time stamp and a message associated with the time stamp.  Often events lists will have a time range with a start and end time.  There is a separate group working on an event list standard, and once that group has a schema, the HAPI team will be bery quick to create a HAPI-based expression of that standard. For now, this document does not address Event Lists.
 
-Recommended dataset naming is to end it with "DATASET/filelist", e.g., "MyDataset/filelist" (not "filelist/MyDataset"), and also add "x_parameterSchema="filelist" in the info response.
+Recommended dataset naming for a listing of files is to end the dataset identifier string with "filelist", e.g., "MyDataset/filelist" (not "filelist/MyDataset"), and also add "x_parameterSchema="filelist" in the info response.
 
-One option is to start with a base schema class which is just a "Listing of Times":
+One option is to start with a base schema class which is just a "Listing of Times". But there seems to be little benefit to this, since every HAPI dataset has this property anyway.
 
 ### Resource Listing Basics
 
-The File Listing schema should capture basic file characteristics from a generic operating system, and make them avilable in a maximally interoperable way. The schema shoudl contain minimal reuiqred elements, but allow optional elements that cna provide more details about the files, especially those characteristics that are often needed when dealing with lists of scientific data files. The core items are of course the time and the file name, but here the time has a special scientific meaning, namely the start time of the data in the file.  Becuase HAPI already has this concept, the label `startDate` will be used for this parameter. The URI parameter will just be `uri`. Optional but important items are modification date and size (both normal characteristics from the OS) and optional science-specific concepts are `stopDate`, `checksum` and `version`. 
+We decided to call it Resource Listing since URIs are more general than just files (maybe S3 contents, DOI's, etc).
 
-There was some debate about calling it a File Lsting or URI Listing and we setteld on Resource Listing since since we really aren't listing just plain files because this is a network-based access mechanism, which is focused on URIs instead of filesm and those URIs can point to a variety of resources, mostly files, but possibly other things.
+The Resource Listing schema should capture basic file characteristics from a generic operating system, and make them available in a maximally interoperable way. The schema should contain minimal required elements, but allow optional elements that can provide more details about the files, especially those characteristics that are often needed when dealing with lists of scientific data files. The core items are of course the time and the file name, but here the time has a special scientific meaning, namely the start time of the data in the file.  Because HAPI already has this concept, the label `startDate` will be used for this parameter. The URI parameter will just be `uri`. Optional but important items are modification date and size (both normal characteristics from the OS) and optional science-specific concepts are `stopDate`, `checksum` and `version`. 
+
+There was some debate about calling it a File Lsting or URI Listing and we setteld on Resource Listing since since we really aren't listing just plain files because this is a network-based access mechanism, which is focused on URIs instead of files, and those URIs can point to a variety of resources, mostly files, but possibly other things.
 
 ### Resource Listing Schema 
 
-So a Resource Listing schema needs to be able to describe time-ordereds list of data-centric URIs (files, S3 buckets, service endpoints, etc).
+So a Resource Listing schema needs to be able to describe time-ordered lists of data-centric URIs (files, S3 buckets, service endpoints, etc).
 
 Note that the widest possible use of URIs is not supported here, because URIs can also capture `mailto:` and other non-data entities! This listing capability uses URI syntax, but only a subset of URIs are relevant for this kind of resource listing. The URI should point to an actionable, downloadable, data-centered content that is publicly accessible. The MIME type should indicate content that data users or systems could reasonably be expected to ingest.
 
