@@ -12,6 +12,7 @@ Here is what is left to do in order to add this into the spec:
 1. decide on what *value* to use for `datasetSchema`, realizing there will soon be more; candidates: `ResourceListing` (case needs deciding); `listing>files` to allow for `listing>availability` and `listing>events`
 1. figure out how to clarify `modificationDate` versus concept of "new data added" as mentioned in this ticket: https://github.com/hapi-server/data-specification/issues/218
 1. how accurate should the `startDate` and `stopDate` be?  Are the day boundary times good enough, or should the server open up the file to get actual times (and thus have to save those out somewhere!!)?
+1. make sure we are OK with the interaction of HAPI queries with the inherent time ranges presented in a Resource Listing (returned dataset rows included only if start time is within request time - some users might not expect this, but it's standard HAPI behavior which ends up being somewhat non-intuitive for these listing datasets)
 1. possibly revisit:  why are mod date and size optional?
 
 The previous wiki had a lot of outdated and inconsistent info, and this page has just what I think we have decided to pursue, and is also designed to explain it in terms digestible by new contributors, and also by AI.
