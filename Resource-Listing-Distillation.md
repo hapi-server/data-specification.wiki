@@ -234,8 +234,26 @@ The name mapping element could look like some of these options. Note that this i
    "startDate": "1998-001Z",
    "stopDate" : "2017-100Z",
    "coordinateSystemSchema" : { "schemaName": "SPASE", "schemaURI": "TBD"},
-   "datasetSchema": "fileListing", # no name mapping needed!
-   "datasetSchema": { "fileListing": {} },  # allowed?, but same as above
+   "datasetSchema": "resourceListing", # no name mapping needed!
+   "datasetSchema": { "resourceListing": {} },  # allowed?, but same as above
+
+   "datasetSchema": { "resourceListing": {}, "FAIR": {} },  # can have more than one schema that is applicable; order not important
+
+   "datasetSchema": { "resourceListing": { "schemaVersion": "1.0" }, "FAIR": { "schemaVersion":2.0} },  # can have more than one schema that is applicable; order not important
+
+   # to be consistent with coordinateSystemSchema, each schema should be an object
+   # any hierarchy could be expressed within the JSON schema itself
+   "datasetSchema": [ { "schemaName": "resourceListing", "schemaURI": "<location of JSON for this schema"  },
+                      { "schemaName": "FAIR", "schemaURI": "<uriLocation>" } 
+                    ]
+
+   # This allows for expansion if we ever want to define mappings:
+   "datasetSchema": [ { "schemaName": "x_resourceListing", "schemaURI": "<location of JSON for this schema",
+                              "x_paramNameMappings" : { "startDate" : "some_crazy_time_label", "uri": "epilo_filename" }
+                    ]
+
+
+   "datasetSchema": [ "fileListing": {}, "FAIR": {} ],  # allowed?, but same as above
    "datasetSchema": { "fileListing": { "parameterMap" : { "startDate" : "Time", "uri": "fileURL" } } },
    # or for data:
    "datasetSchema": { "groundMagnetometer": { "vectorField" : "field" } },
@@ -244,3 +262,21 @@ The name mapping element could look like some of these options. Note that this i
    "datasetSchema": { "groundMagnetometer": { "vectorFieldBaselineSubtracted" : [ "bx_b", "by_b", "bz_b"] } },
 }
 ```
+This contains a lot of ideas.
+
+### Here is what we settled on for how to structure the `datasetSchema`:
+```
+   # to be consistent with coordinateSystemSchema, each schema should be an object
+   # any hierarchy could be expressed within the JSON schema itself
+   "datasetSchema": [ { "schemaName": "resourceListing", "schemaURI": "<location of JSON for this schema"  },
+                      { "schemaName": "FAIR", "schemaURI": "<uriLocation>" } 
+                    ]
+
+   # This allows for expansion if we ever want to define mappings:
+   "datasetSchema": [ { "schemaName": "x_resourceListing", "schemaURI": "<location of JSON for this schema",
+                              "x_paramNameMappings" : { "startDate" : "some_crazy_time_label", "uri": "epilo_filename" }
+                    ]
+```
+
+We still need to make sure that a JSON schema can express the constraints we are placing on the `info` response.
+
