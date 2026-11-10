@@ -1,5 +1,7 @@
 # Resource Listings in HAPI
 
+See this ticket: https://github.com/hapi-server/data-specification/issues/218
+
 This is a distillation of the previous wiki page on file listings, which we now want to call Resource Listing.
 
 Here is what is left to do in order to add this into the spec:
