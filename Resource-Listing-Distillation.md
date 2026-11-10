@@ -5,6 +5,7 @@ This is a distillation of the previous wiki page on file listings, which we now 
 Here is what is left to do in order to add this into the spec:
 1. add to the spec: statement that HAPI times in the primary time column must never decrease (and that duplicates are OK in some cases, like resource listings?)
 1. add to the spec: the new `checksum` type as one of the valid `stringType` options:
+   - https://github.com/hapi-server/data-specification/issues/291
    - make branch; use content from here to describe enumerated algorithm types
    - see below for link to existing algorithm list online that we should reference
    - are we absolutely sure there is not already a JSON spec for this somewhere (maybe we check Andriy's stack of standards?)
