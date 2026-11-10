@@ -13,6 +13,12 @@ Here is what is left to do in order to add this into the spec:
 1. decide on what *value* to use for `datasetSchema`, realizing there will soon be more; candidates: `ResourceListing` (case needs deciding); `listing>files` to allow for `listing>availability` and `listing>events`
 1. figure out how to clarify `modificationDate` versus concept of "new data added" as mentioned in this ticket: https://github.com/hapi-server/data-specification/issues/218
 1. how accurate should the `startDate` and `stopDate` be?  Are the day boundary times good enough, or should the server open up the file to get actual times (and thus have to save those out somewhere!!)?
+   - Recommendations:
+   - Use case:  "I want all the files that contain data in this time range."
+   - Response of server: It is OK to report more files (that have data outside the requested range, so that the data in the listed files needs to be trimmed if needed), but it is not OK to report fewer files so that some of the data in the requested time range comes from files that did not get returned in the list.
+   - The best solution is to have the file listing report exact start and stop times for the content of each file.
+   - Ok solutions are to report nominal times for files, as long as the main use case is met (all files with data in given time range are returned).
+   - Example: Burst data - it is ok to report whole day; better to report just the burst hour;
 1. make sure we are OK with the interaction of HAPI queries with the inherent time ranges presented in a Resource Listing (returned dataset rows included only if start time is within request time - some users might not expect this, but it's standard HAPI behavior which ends up being somewhat non-intuitive for these listing datasets)
 1. possibly revisit:  why are mod date and size optional?
 
