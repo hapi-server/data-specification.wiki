@@ -11,6 +11,7 @@ Here is what is left to do in order to add this into the spec:
    - are we absolutely sure there is not already a JSON spec for this somewhere (maybe we check Andriy's stack of standards?)
 1. for `datasetSchema`, we will use a list of objects
 1. Bob: draft a document that will end up in the spec to describe the `datasetSchema` for a `ResourceListing` (see coord schema for capitalization)
+   - See this initial sub-schema verifier: https://github.com/hapi-server/data-specification-schema
 1. notes on how accurate should the `startDate` and `stopDate` should be?  Are the day boundary times good enough, or should the server open up the file to get actual times (and thus have to save those out somewhere!!)?
    - Recommendations:
    - Use case:  "I want all the files that contain data in this time range."
