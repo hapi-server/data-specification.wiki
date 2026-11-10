@@ -3,16 +3,15 @@
 This is a distillation of the previous wiki page on file listings, which we now want to call Resource Listing.
 
 Here is what is left to do in order to add this into the spec:
-1. add to the spec: statement that HAPI times in the primary time column must never decrease (and that duplicates are OK in some cases, like resource listings?)
-1. add to the spec: the new `checksum` type as one of the valid `stringType` options:
+1. Bob: add PR to the spec: statement that HAPI times in the primary time column must never decrease (and that duplicates are OK in some cases, like resource listings?)
+1. Jon:  add PR to the spec: the new `checksum` type as one of the valid `stringType` options:
    - https://github.com/hapi-server/data-specification/issues/291
    - make branch; use content from here to describe enumerated algorithm types
    - see below for link to existing algorithm list online that we should reference
    - are we absolutely sure there is not already a JSON spec for this somewhere (maybe we check Andriy's stack of standards?)
-1. decide on `datasetSchema` versus `parameterSchema`
-1. decide on what *value* to use for `datasetSchema`, realizing there will soon be more; candidates: `ResourceListing` (case needs deciding); `listing>files` to allow for `listing>availability` and `listing>events`
-1. figure out how to clarify `modificationDate` versus concept of "new data added" as mentioned in this ticket: https://github.com/hapi-server/data-specification/issues/218
-1. how accurate should the `startDate` and `stopDate` be?  Are the day boundary times good enough, or should the server open up the file to get actual times (and thus have to save those out somewhere!!)?
+1. for `datasetSchema`, we will use a list of objects
+1. Bob: draft a document that will end up in the spec to describe the `datasetSchema` for a `ResourceListing` (see coord schema for capitalization)
+1. notes on how accurate should the `startDate` and `stopDate` should be?  Are the day boundary times good enough, or should the server open up the file to get actual times (and thus have to save those out somewhere!!)?
    - Recommendations:
    - Use case:  "I want all the files that contain data in this time range."
    - Response of server: It is OK to report more files (that have data outside the requested range, so that the data in the listed files needs to be trimmed if needed), but it is not OK to report fewer files so that some of the data in the requested time range comes from files that did not get returned in the list.
