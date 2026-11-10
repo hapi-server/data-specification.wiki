@@ -280,3 +280,11 @@ This contains a lot of ideas.
 
 We still need to make sure that a JSON schema can express the constraints we are placing on the `info` response.
 
+The schema must inherit from the `info` response schema.
+Create a JSON schema based on the table above.
+The JSON schema is to be used that can validate a HAPI `info` response that has additional constraints beyond what is stated in the HAPI spec
+ * this schema should describe an `info` response that contains FAIR data, as defined by the section in the HAPI spec on 
+read HAPI spec and follow steps in section on how to make data FAIR
+ * use the table of required and optional features 
+8 create a datset schema table
+
