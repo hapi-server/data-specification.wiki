@@ -209,6 +209,7 @@ We settled on `datasetSchema`, since this ties the schema to the whole dataset, 
 List of potential schemas: 
 
 * `resourceListing`
+* `availability`  (or good time intervals)
 * `FAIR`
 * `eventList`
 * `groundMagnetometer` (and other possible measurement types)
