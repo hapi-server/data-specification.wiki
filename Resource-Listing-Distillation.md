@@ -2,6 +2,9 @@
 
 See this ticket: https://github.com/hapi-server/data-specification/issues/218
 
+See also [dataset schema](https://github.com/hapi-server/data-specification/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22dataset%20schema%22) issue tag.
+
+See also https://github.com/hapi-server/data-specification/wiki/availability
 This is a distillation of the previous wiki page on file listings, which we now want to call Resource Listing.
 
 Here is what is left to do in order to add this into the spec:
@@ -26,9 +29,6 @@ Here is what is left to do in order to add this into the spec:
 
 The previous wiki had a lot of outdated and inconsistent info, and this page has just what I think we have decided to pursue, and is also designed to explain it in terms digestible by new contributors, and also by AI.
 
-See also [dataset schema](https://github.com/hapi-server/data-specification/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22dataset%20schema%22) issue tag.
-
-See also https://github.com/hapi-server/data-specification/wiki/availability
 
 It would be useful and would enhance interoperability across data systems if certain types of responses from a HAPI server could be standardized.  A schema that gives specific meaning to the contents of a HAPI dataset provides both semantic and syntactic surety to a client, enabling automated treatment of the HAPI content. Low hanging fruit for this kind of standardized expression are simple data types that are not measurements, but commonly experienced entities within a data system. This includes File Listings, Event Lists, and Data Availability Information, all of which are themselves a kind of meta-information about the content at a HAPI server (or other data providers, in the case of event lists).  
 
