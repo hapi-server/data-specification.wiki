@@ -89,7 +89,7 @@ Cheers,
 # 2026-11-12
 * Madrigal server live; we have suggestions for dataset names and data layout since it is ground mag data
 * need to revisit use of "tasks" repo for priority task tracking
-* Jeremy has Javascript for nice landing page that uses `about` content
+* Jeremy has Javascript for a landing page that uses `about` content and offers a nice search interface
 
 # 2026-10-29
 
