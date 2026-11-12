@@ -18,6 +18,7 @@ Here is what is left to do in order to add this into the spec:
 1. Bob: draft a document that will end up in the spec to describe the `datasetSchema` for a `ResourceListing` (see coord schema for capitalization)
    - Jeremy and Jon: See this initial sub-schema verifier: https://github.com/hapi-server/data-specification-schema
    - see the schema project dir where this is being worked: https://github.com/hapi-server/data-specification-schema/tree/main/python/resourceListing
+   - add list of exact algorithm names (from ticket on cheksums) to the JSON schema
 1. notes on how accurate should the `startDate` and `stopDate` should be?  Are the day boundary times good enough, or should the server open up the file to get actual times (and thus have to save those out somewhere!!)?
    - Recommendations:
    - Use case:  "I want all the files that contain data in this time range."
