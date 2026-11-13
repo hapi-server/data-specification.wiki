@@ -50,7 +50,7 @@ We decided to call it Resource Listing since URIs are more general than just fil
 
 The Resource Listing schema should capture basic file characteristics from a generic operating system, and make them available in a maximally interoperable way. The schema should contain minimal required elements, but allow optional elements that can provide more details about the files, especially those characteristics that are often needed when dealing with lists of scientific data files. The core items are of course the time and the file name, but here the time has a special scientific meaning, namely the start time of the data in the file.  Because HAPI already has this concept, the label `startDate` will be used for this parameter. The URI parameter will just be `uri`. Optional but important items are modification date and size (both normal characteristics from the OS) and optional science-specific concepts are `stopDate`, `checksum` and `version`. 
 
-There was some debate about calling it a File Lsting or URI Listing and we setteld on Resource Listing since since we really aren't listing just plain files because this is a network-based access mechanism, which is focused on URIs instead of files, and those URIs can point to a variety of resources, mostly files, but possibly other things.
+There was some debate about calling it a File Listing or URI Listing and we settled on Resource Listing since since we really aren't listing just plain files because this is a network-based access mechanism, which is focused on URIs instead of files, and those URIs can point to a variety of resources, mostly files, but possibly other things.
 
 ### Resource Listing Schema 
 
@@ -297,5 +297,5 @@ The JSON schema is to be used that can validate a HAPI `info` response that has 
  * this schema should describe an `info` response that contains FAIR data, as defined by the section in the HAPI spec on 
 read HAPI spec and follow steps in section on how to make data FAIR
  * use the table of required and optional features 
-8 create a datset schema table
+8 create a dataset schema table
 
