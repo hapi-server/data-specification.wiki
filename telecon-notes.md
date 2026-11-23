@@ -85,6 +85,19 @@ Cheers,
 
 </details>
 
+# 2026-12-03
+
+Updates:
+* 11/23 - met with Madrigal HAPI implementor to discuss metadata specifics, standard conventions for ground mag data, and dataset naming
+* 11/23 - Jon attended IHDEA Semantics WG
+  * Baptiste presented his work on an ontology effort about to be released with a list of Heliophysics regions
+  * https://w3id.org/ihdea/semantics/regions
+  * Also, here is the list of SPASE3.0 external entities they are referencing:
+  * https://github.com/HDRLHub/SPASELists
+  * Andriy was in attendance and was interested in collaborating on our `datasetSchema` concept
+  * I offered to present our schemas to the Semantics WG when we have something ready
+
+
 
 # 2026-11-12
 * Madrigal server live; we have suggestions for dataset names and data layout since it is ground mag data
