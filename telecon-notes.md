@@ -92,6 +92,7 @@ Updates:
 * 11/23 - Jon attended IHDEA Semantics WG
   * Baptiste presented his work on an ontology effort about to be released with a list of Heliophysics regions
   * https://w3id.org/ihdea/semantics/regions
+  * The list will be referenced using a w3id URL (such as the previous line) and then each item in the list (the different region names) also gets a URL which is human readable and machine actionable and interpretable
   * Also, here is the list of SPASE3.0 external entities they are referencing:
   * https://github.com/HDRLHub/SPASELists
   * Andriy was in attendance and was interested in collaborating on our `datasetSchema` concept
