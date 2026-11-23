@@ -94,6 +94,7 @@ Updates:
   * https://w3id.org/ihdea/semantics/regions
   * The list will be referenced using a w3id URL (such as the previous line) and then each item in the list (the different region names) also gets a URL which is human readable and machine actionable and interpretable
   * the w3id.org site is really a kind of near-DOI designed fro just such semi-permanent references/links, and it is does a redirect to your standards set
+  * **COULD WE USE THIS for our `datasetSchema` definitions?**
   * Also, here is the list of SPASE3.0 external entities they are referencing:
   * https://github.com/HDRLHub/SPASELists
   * Andriy was in attendance and was interested in collaborating on our `datasetSchema` concept
